@@ -179,5 +179,33 @@
   "truco": "Diferencia de plantilla: Cardiología +0; Traumatología +5; Urgencias -14; Pediatría +3. El mayor aumento es el de Traumatología.",
   "imagen": null,
   "tiempo": 75
+ },
+ {
+  "id": "1930875f37",
+  "test": "psicotecnico_033_media.pdf",
+  "numero": 33,
+  "fecha": "2026-11-29",
+  "modo": "diario",
+  "n": 10,
+  "subtipo": "reglas",
+  "dificultad": "dificil",
+  "enunciado": "¿A cuántas de las cuatro solicitudes se les concederá la tarifa reducida?",
+  "texto": [
+   "El gimnasio municipal aplica la tarifa reducida a las personas de 65 años o más y a las que llevan más de 10 años en el centro. Quien tenga recibos pendientes no puede acogerse a la tarifa reducida, sea cual sea su situación.",
+   "Se recibieron cuatro solicitudes. Hugo tiene 41 años, lleva 5 años en el gimnasio. Nuria tiene 69 años, lleva 12 años en el gimnasio. Luis tiene 77 años, lleva 1 años en el gimnasio y tiene recibos pendientes. Lucía tiene 74 años, lleva 12 años en el gimnasio.",
+   "Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "2",
+   "3",
+   "0",
+   "1"
+  ],
+  "correcta": "A",
+  "truco": "Comprueba cada caso con la norma: Hugo: no (ni edad ni antigüedad suficientes); Nuria: sí (65 o más años o antigüedad suficiente); Luis: no (tiene recibos pendientes); Lucía: sí (65 o más años o antigüedad suficiente).",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

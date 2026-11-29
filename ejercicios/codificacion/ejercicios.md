@@ -1,6 +1,6 @@
 # Codificación
 
-69 ejercicios · fácil: 27 · media: 32 · difícil: 10
+74 ejercicios · fácil: 29 · media: 34 · difícil: 11
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -829,3 +829,63 @@ En un código, HGOP = 1682 y POBD = 2835. Con el mismo código, ¿cómo se escri
 - D) 5658
 
 **Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=3, D=5, G=6, H=1, O=8, P=2.
+
+## 004f9bd0f9 · media · digitos
+*Test 033 (2026-11-29), ejercicio 2*
+
+En un código, BPAG = 6549 y GPSL = 9517. Con el mismo código, ¿cómo se escribe ALAP?
+
+- A) 7445
+- B) 4745
+- C) 4746
+- D) 5474
+
+**Respuesta: B.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: A=4, B=6, G=9, L=7, P=5, S=1.
+
+## ee5ffa24dd · media · vocales
+*Test 033 (2026-11-29), ejercicio 3*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe LIBRETA?
+
+- A) 321
+- B) 1T2RB3L
+- C) L3BR4T5
+- D) L3BR2T1
+
+**Respuesta: D.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 4892d42662 · fácil · cesar
+*Test 033 (2026-11-29), ejercicio 4*
+
+En un código, LIBRO se escribe MJCSP. Con el mismo código, ¿cómo se escribe MANO?
+
+- A) MANO
+- B) ÑCOQ
+- C) NBÑP
+- D) NBOP
+
+**Respuesta: C.** Cada letra se desplaza +1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 811aa0c515 · fácil · valor_palabra
+*Test 033 (2026-11-29), ejercicio 18*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra PAN?
+
+- A) 35
+- B) 31
+- C) 33
+- D) 32
+
+**Respuesta: D.** Posiciones: 17(P) + 1(A) + 14(N) = 32. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 4e3dee7448 · difícil · renombrar
+*Test 033 (2026-11-29), ejercicio 21*
+
+Llamamos negro al verde, blanco al negro y verde al blanco. Con esos nombres, ¿de qué color es la nieve?
+
+- A) verde
+- B) azul
+- C) rojo
+- D) amarillo
+
+**Respuesta: A.** La nieve es blanco de verdad, y a ese color ahora lo llamamos verde.

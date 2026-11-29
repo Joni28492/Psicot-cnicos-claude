@@ -2112,5 +2112,101 @@
   "truco": "16/20 se simplifica a 4/5 = 80%.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "20f383cda6",
+  "test": "psicotecnico_033_media.pdf",
+  "numero": 33,
+  "fecha": "2026-11-29",
+  "modo": "diario",
+  "n": 1,
+  "subtipo": "variacion",
+  "dificultad": "media",
+  "enunciado": "Un valor pasa de 56 a 84. ¿En qué porcentaje aumenta?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "25%",
+   "33⅓%",
+   "50%",
+   "100%"
+  ],
+  "correcta": "C",
+  "truco": "Diferencia 28 sobre el valor de partida (56): 1/2 = 50%. Siempre se divide entre el valor inicial.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "88d03fe7cf",
+  "test": "psicotecnico_033_media.pdf",
+  "numero": 33,
+  "fecha": "2026-11-29",
+  "modo": "diario",
+  "n": 6,
+  "subtipo": "descuentos",
+  "dificultad": "media",
+  "enunciado": "Una chaqueta de 40 € tiene un 20% de descuento y, sobre el nuevo precio, otro 50%. ¿Cuánto cuesta?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "16 €",
+   "20 €",
+   "12 €",
+   "32 €"
+  ],
+  "correcta": "A",
+  "truco": "No se suman (70%): se multiplican 80% × 50% = 40% del precio ⇒ 16 €.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "79c8860180",
+  "test": "psicotecnico_033_media.pdf",
+  "numero": 33,
+  "fecha": "2026-11-29",
+  "modo": "diario",
+  "n": 14,
+  "subtipo": "variacion",
+  "dificultad": "media",
+  "enunciado": "Un valor pasa de 32 a 56. ¿En qué porcentaje aumenta?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "150%",
+   "37,5%",
+   "75%",
+   "42,86%"
+  ],
+  "correcta": "C",
+  "truco": "Diferencia 24 sobre el valor de partida (32): 3/4 = 75%. Siempre se divide entre el valor inicial.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "a1850779e7",
+  "test": "psicotecnico_033_media.pdf",
+  "numero": 33,
+  "fecha": "2026-11-29",
+  "modo": "diario",
+  "n": 17,
+  "subtipo": "sube_y_baja",
+  "dificultad": "media",
+  "enunciado": "Un precio baja un 40% y después sube un 40%. ¿Cuál es el efecto total?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "Baja un 16%",
+   "Baja un 40%",
+   "Sube un 16%",
+   "Se queda igual"
+  ],
+  "correcta": "A",
+  "truco": "Los porcentajes no se compensan: (1+2/5)·(1−2/5) = 1 − 4/25 ⇒ pierde 16%.",
+  "imagen": null,
+  "tiempo": 20
  }
 ]

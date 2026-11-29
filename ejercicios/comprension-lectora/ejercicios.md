@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-7 ejercicios · fácil: 2 · media: 1 · difícil: 4
+8 ejercicios · fácil: 2 · media: 1 · difícil: 5
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -117,3 +117,21 @@ Según el texto, ¿cuántos profesionales tenía el área de Traumatología en 2
 - D) Urgencias
 
 **Respuesta: B.** Diferencia de plantilla: Cardiología +0; Traumatología +5; Urgencias -14; Pediatría +3. El mayor aumento es el de Traumatología.
+
+## 1930875f37 · difícil · reglas
+*Test 033 (2026-11-29), ejercicio 10*
+
+> El gimnasio municipal aplica la tarifa reducida a las personas de 65 años o más y a las que llevan más de 10 años en el centro. Quien tenga recibos pendientes no puede acogerse a la tarifa reducida, sea cual sea su situación.
+
+> Se recibieron cuatro solicitudes. Hugo tiene 41 años, lleva 5 años en el gimnasio. Nuria tiene 69 años, lleva 12 años en el gimnasio. Luis tiene 77 años, lleva 1 años en el gimnasio y tiene recibos pendientes. Lucía tiene 74 años, lleva 12 años en el gimnasio.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A cuántas de las cuatro solicitudes se les concederá la tarifa reducida?
+
+- A) 2
+- B) 3
+- C) 0
+- D) 1
+
+**Respuesta: A.** Comprueba cada caso con la norma: Hugo: no (ni edad ni antigüedad suficientes); Nuria: sí (65 o más años o antigüedad suficiente); Luis: no (tiene recibos pendientes); Lucía: sí (65 o más años o antigüedad suficiente).

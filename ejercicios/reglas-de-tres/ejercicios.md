@@ -1,6 +1,6 @@
 # Reglas de tres
 
-91 ejercicios · fácil: 32 · media: 37 · difícil: 22
+95 ejercicios · fácil: 33 · media: 39 · difícil: 23
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1093,3 +1093,51 @@ Un grifo llena un depósito en 15 h y otro en 10 h. ¿Cuánto tardan abriendo lo
 - D) 12 h
 
 **Respuesta: A.** Suma lo que hace cada uno en una hora: 1/15 + 1/10 = 25/150 ⇒ tardan 150/25 = 6. Atajo: producto ÷ suma.
+
+## a611e092d5 · difícil · trabajo_conjunto
+*Test 033 (2026-11-29), ejercicio 9*
+
+Un grifo llena un depósito en 12 h y otro en 4 h. ¿Cuánto tardan abriendo los dos a la vez?
+
+- A) 16 h
+- B) 5 h
+- C) 8 h
+- D) 3 h
+
+**Respuesta: D.** Suma lo que hace cada uno en una hora: 1/12 + 1/4 = 16/48 ⇒ tardan 48/16 = 3. Atajo: producto ÷ suma.
+
+## 77c45119d7 · fácil · directa
+*Test 033 (2026-11-29), ejercicio 12*
+
+En un mapa, 7 cm equivalen a 28 km. ¿A cuántos km equivalen 3 cm?
+
+- A) 56 km
+- B) 12 km
+- C) 13 km
+- D) 24 km
+
+**Respuesta: B.** Busca el valor de una unidad: 28 ÷ 7 = 4; luego ×3. No sumes la diferencia (-4) al resultado.
+
+## 1def1c1b69 · media · inversa
+*Test 033 (2026-11-29), ejercicio 13*
+
+5 bombas vacían una piscina en 12 horas. ¿Cuántas horas tardarían 6 bombas?
+
+- A) 12 horas
+- B) 13 horas
+- C) 10 horas
+- D) 20 horas
+
+**Respuesta: C.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 12 = 60; 60 ÷ 6 = 10.
+
+## 385d44a813 · media · compuesta
+*Test 033 (2026-11-29), ejercicio 15*
+
+3 máquinas fabrican 168 piezas en 8 horas. ¿Cuántas piezas fabrican 2 máquinas en 4 horas?
+
+- A) 112
+- B) 58
+- C) 84
+- D) 56
+
+**Respuesta: D.** Piezas por máquina y hora: 168 ÷ (3×8) = 7. Luego 2×4×7 = 56.

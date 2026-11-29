@@ -1,6 +1,6 @@
 # Problemas
 
-130 ejercicios · fácil: 47 · media: 55 · difícil: 28
+137 ejercicios · fácil: 50 · media: 58 · difícil: 29
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -1561,3 +1561,87 @@ La suma de tres números consecutivos es 39. ¿Cuál es el mayor?
 - D) 19
 
 **Respuesta: B.** El de en medio es la media: 39 ÷ 3 = 13. El mayor es 14.
+
+## 92ee7d8fef · media · combinatoria
+*Test 033 (2026-11-29), ejercicio 5*
+
+En una reunión hay 12 personas y todas se saludan con un apretón de manos. ¿Cuántos apretones hay?
+
+- A) 132
+- B) 72
+- C) 66
+- D) 12
+
+**Respuesta: C.** 12×11/2 = 66 (cada pareja una sola vez).
+
+## 77a9c0f7b9 · fácil · mas_que
+*Test 033 (2026-11-29), ejercicio 7*
+
+Ana tiene 20 euros más que Luis, y entre los dos suman 68. ¿Cuántos tiene Ana?
+
+- A) 34
+- B) 48
+- C) 54
+- D) 44
+
+**Respuesta: D.** Quita la diferencia al total: 68 − 20 = 48, a medias = 24 (el menor). El mayor es 24 + 20 = 44.
+
+## 7a319bdf32 · media · veces
+*Test 033 (2026-11-29), ejercicio 8*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 42. ¿Cuántos años tiene el padre?
+
+- A) 40
+- B) 14
+- C) 21
+- D) 28
+
+**Respuesta: D.** El total son 2+1 = 3 partes iguales: 42 ÷ 3 = 14 (hijo). Padre: 2×14 = 28.
+
+## 38b558ec77 · fácil · cabezas_patas
+*Test 033 (2026-11-29), ejercicio 11*
+
+Se venden 15 entradas, unas de 5 € y otras de 3 €, y se recaudan 55 €. ¿Cuántas entradas de 5 € se vendieron?
+
+- A) 15
+- B) 10
+- C) 11
+- D) 5
+
+**Respuesta: D.** Supón que todos son del tipo menor (3): 15×3 = 45. Sobran 10, y cada cambio añade 2. 10 ÷ 2 = 5 entradas de 5 €.
+
+## bed0adff62 · media · ecuacion
+*Test 033 (2026-11-29), ejercicio 16*
+
+Si 7x + 5 = 3x + 57, ¿cuánto vale x?
+
+- A) 14
+- B) 13
+- C) 15
+- D) 18
+
+**Respuesta: B.** Pasa las x a un lado: 4x = 52 ⇒ x = 13.
+
+## 0315410c32 · fácil · mas_que
+*Test 033 (2026-11-29), ejercicio 19*
+
+Juan tiene 12 libros más que Sara, y entre los dos suman 66. ¿Cuántos tiene Sara?
+
+- A) 27
+- B) 21
+- C) 54
+- D) 33
+
+**Respuesta: A.** Quita la diferencia al total: 66 − 12 = 54, a medias = 27 (el menor). El mayor es 27 + 12 = 39.
+
+## 89e5985011 · difícil · encuentro
+*Test 033 (2026-11-29), ejercicio 20*
+
+Dos trenes salen a la vez de dos ciudades separadas 200 km y avanzan el uno hacia el otro a 60 y 40 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 1 h
+- B) 2 h
+- C) 5 h
+- D) 3 h
+
+**Respuesta: B.** Se acercan a 60+40 = 100 km/h: 200 ÷ 100 = 2 h.

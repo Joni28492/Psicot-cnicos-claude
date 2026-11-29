@@ -1,6 +1,6 @@
 # Porcentajes
 
-95 ejercicios · fácil: 28 · media: 56 · difícil: 11
+99 ejercicios · fácil: 28 · media: 60 · difícil: 11
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1141,3 +1141,51 @@ El 83⅓% de un número es 135. ¿Cuál es el número?
 - D) 80%
 
 **Respuesta: D.** 16/20 se simplifica a 4/5 = 80%.
+
+## 20f383cda6 · media · variacion
+*Test 033 (2026-11-29), ejercicio 1*
+
+Un valor pasa de 56 a 84. ¿En qué porcentaje aumenta?
+
+- A) 25%
+- B) 33⅓%
+- C) 50%
+- D) 100%
+
+**Respuesta: C.** Diferencia 28 sobre el valor de partida (56): 1/2 = 50%. Siempre se divide entre el valor inicial.
+
+## 88d03fe7cf · media · descuentos
+*Test 033 (2026-11-29), ejercicio 6*
+
+Una chaqueta de 40 € tiene un 20% de descuento y, sobre el nuevo precio, otro 50%. ¿Cuánto cuesta?
+
+- A) 16 €
+- B) 20 €
+- C) 12 €
+- D) 32 €
+
+**Respuesta: A.** No se suman (70%): se multiplican 80% × 50% = 40% del precio ⇒ 16 €.
+
+## 79c8860180 · media · variacion
+*Test 033 (2026-11-29), ejercicio 14*
+
+Un valor pasa de 32 a 56. ¿En qué porcentaje aumenta?
+
+- A) 150%
+- B) 37,5%
+- C) 75%
+- D) 42,86%
+
+**Respuesta: C.** Diferencia 24 sobre el valor de partida (32): 3/4 = 75%. Siempre se divide entre el valor inicial.
+
+## a1850779e7 · media · sube_y_baja
+*Test 033 (2026-11-29), ejercicio 17*
+
+Un precio baja un 40% y después sube un 40%. ¿Cuál es el efecto total?
+
+- A) Baja un 16%
+- B) Baja un 40%
+- C) Sube un 16%
+- D) Se queda igual
+
+**Respuesta: A.** Los porcentajes no se compensan: (1+2/5)·(1−2/5) = 1 − 4/25 ⇒ pierde 16%.
