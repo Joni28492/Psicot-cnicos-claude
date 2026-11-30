@@ -1,6 +1,6 @@
 # Combinatoria
 
-93 ejercicios · fácil: 33 · media: 42 · difícil: 18
+100 ejercicios · fácil: 33 · media: 48 · difícil: 19
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1117,3 +1117,87 @@ Hay 8 elementos distintos y 3 espacios en fila. Se coloca un elemento en cada es
 - D) 120
 
 **Respuesta: D.** Se fija a una persona y las demás se ordenan: (6−1)! = 120.
+
+## ce351cac8a · media · variaciones
+*Test 034 (2026-11-30), ejercicio 7*
+
+¿Cuántos códigos de 3 cifras distintas se pueden formar con las cifras del 1 al 8?
+
+- A) 336
+- B) 40.320
+- C) 512
+- D) 56
+
+**Respuesta: A.** 8 elementos en 3 espacios sin repetir, importa el orden: 8×7×6 = 336 (empiezas con 8 opciones y cada espacio tiene una menos).
+
+## dd362de927 · media · combinaciones
+*Test 034 (2026-11-30), ejercicio 20*
+
+De un grupo de 6 agentes hay que elegir 3 para una patrulla. ¿Cuántas patrullas distintas se pueden formar?
+
+- A) 18
+- B) 216
+- C) 120
+- D) 20
+
+**Respuesta: D.** El orden no importa: 6×5×4 ÷ 3! = 120 ÷ 6 = 20.
+
+## ab75ddc54f · media · variaciones
+*Test 034 (2026-11-30), ejercicio 23*
+
+Hay 7 elementos distintos y 4 espacios en fila. Se coloca un elemento en cada espacio sin repetir ninguno. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 2.401
+- B) 5.040
+- C) 35
+- D) 840
+
+**Respuesta: D.** 7 elementos en 4 espacios sin repetir, importa el orden: 7×6×5×4 = 840 (empiezas con 7 opciones y cada espacio tiene una menos).
+
+## fcd06f12d5 · difícil · permutaciones
+*Test 034 (2026-11-30), ejercicio 25*
+
+¿De cuántas formas se pueden sentar 6 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 24
+- B) 120
+- C) 720
+- D) 36
+
+**Respuesta: B.** Se fija a una persona y las demás se ordenan: (6−1)! = 120.
+
+## db2b6d5807 · media · variaciones
+*Test 034 (2026-11-30), ejercicio 28*
+
+Hay 4 elementos distintos y 2 espacios en fila. Se coloca un elemento en cada espacio sin repetir ninguno. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 16
+- B) 12
+- C) 6
+- D) 24
+
+**Respuesta: B.** 4 elementos en 2 espacios sin repetir, importa el orden: 4×3 = 12 (empiezas con 4 opciones y cada espacio tiene una menos).
+
+## afdbaf9a84 · media · variaciones
+*Test 034 (2026-11-30), ejercicio 30*
+
+Con 6 libros distintos se llenan 3 huecos de una estantería, uno por hueco. ¿De cuántas formas distintas?
+
+- A) 20
+- B) 120
+- C) 216
+- D) 720
+
+**Respuesta: B.** 6 elementos en 3 espacios sin repetir, importa el orden: 6×5×4 = 120 (empiezas con 6 opciones y cada espacio tiene una menos).
+
+## 45a075e442 · media · combinaciones
+*Test 034 (2026-11-30), ejercicio 31*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 8 puntos de un círculo de 3 en 3?
+
+- A) 56
+- B) 512
+- C) 24
+- D) 336
+
+**Respuesta: A.** El orden no importa: 8×7×6 ÷ 3! = 336 ÷ 6 = 56.

@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-8 ejercicios · fácil: 2 · media: 1 · difícil: 5
+10 ejercicios · fácil: 3 · media: 1 · difícil: 6
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -135,3 +135,39 @@ Según el texto, ¿cuántos profesionales tenía el área de Traumatología en 2
 - D) 1
 
 **Respuesta: A.** Comprueba cada caso con la norma: Hugo: no (ni edad ni antigüedad suficientes); Nuria: sí (65 o más años o antigüedad suficiente); Luis: no (tiene recibos pendientes); Lucía: sí (65 o más años o antigüedad suficiente).
+
+## 1e9e2b7aee · difícil · reglas
+*Test 034 (2026-11-30), ejercicio 15*
+
+> El gimnasio municipal aplica la tarifa reducida a las personas de 65 años o más y a las que llevan más de 5 años en el centro. Quien tenga recibos pendientes no puede acogerse a la tarifa reducida, sea cual sea su situación.
+
+> Se recibieron cuatro solicitudes. Iván tiene 42 años, lleva 9 años en el gimnasio y tiene recibos pendientes. Raúl tiene 64 años, lleva 1 años en el gimnasio. Lucía tiene 52 años, lleva 6 años en el gimnasio. Ana tiene 65 años, lleva 14 años en el gimnasio y tiene recibos pendientes.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A quién se le concederá la tarifa reducida?
+
+- A) Raúl
+- B) Ana
+- C) Lucía
+- D) Iván
+
+**Respuesta: C.** Comprueba cada caso con la norma: Iván: no (tiene recibos pendientes); Raúl: no (ni edad ni antigüedad suficientes); Lucía: sí (65 o más años o antigüedad suficiente); Ana: no (tiene recibos pendientes).
+
+## 9115d734a0 · fácil · orden
+*Test 034 (2026-11-30), ejercicio 18*
+
+> En la oficina de turismo se atiende por orden de llegada. Ayer cuatro personas esperaron para pedir información sobre rutas y horarios. Se trata de Ana, Iván, Pedro y Sara.
+
+> Sara llegó justo antes de Pedro. Ana abrió la fila.
+
+> Iván llegó justo antes de Sara. Pedro llegó después de Ana. El registro lo llevó una única persona, que anotó el orden con cuidado.
+
+¿Quién ocupó la cuarta posición?
+
+- A) Ana
+- B) Pedro
+- C) Iván
+- D) Sara
+
+**Respuesta: B.** Encadena las pistas hasta ordenar a todos: Ana → Iván → Sara → Pedro. La cuarta posición es la de Pedro.

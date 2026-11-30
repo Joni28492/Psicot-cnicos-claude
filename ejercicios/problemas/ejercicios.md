@@ -1,6 +1,6 @@
 # Problemas
 
-137 ejercicios · fácil: 50 · media: 58 · difícil: 29
+146 ejercicios · fácil: 52 · media: 63 · difícil: 31
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -1645,3 +1645,111 @@ Dos trenes salen a la vez de dos ciudades separadas 200 km y avanzan el uno haci
 - D) 3 h
 
 **Respuesta: B.** Se acercan a 60+40 = 100 km/h: 200 ÷ 100 = 2 h.
+
+## 76e762f25e · fácil · cabezas_patas
+*Test 034 (2026-11-30), ejercicio 2*
+
+En una caja hay monedas de 1 € y de 2 €. Hay 10 monedas que suman 13 €. ¿Cuántas monedas de 2 € hay?
+
+- A) 8
+- B) 6
+- C) 3
+- D) 7
+
+**Respuesta: C.** Supón que todos son del tipo menor (1): 10×1 = 10. Sobran 3, y cada cambio añade 1. 3 ÷ 1 = 3 monedas de 2 €.
+
+## a6eafec968 · media · ecuacion
+*Test 034 (2026-11-30), ejercicio 8*
+
+Si 4x + 9 = 1x + 48, ¿cuánto vale x?
+
+- A) 18
+- B) 14
+- C) 26
+- D) 13
+
+**Respuesta: D.** Pasa las x a un lado: 3x = 39 ⇒ x = 13.
+
+## 15de775f73 · difícil · encuentro
+*Test 034 (2026-11-30), ejercicio 9*
+
+Dos trenes salen a la vez de dos ciudades separadas 300 km y avanzan el uno hacia el otro a 40 y 20 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 3 h
+- B) 7 h
+- C) 5 h
+- D) 15 h
+
+**Respuesta: C.** Se acercan a 40+20 = 60 km/h: 300 ÷ 60 = 5 h.
+
+## 7ebb8b7df7 · fácil · mas_que
+*Test 034 (2026-11-30), ejercicio 11*
+
+Ana tiene 12 euros más que Luis, y entre los dos suman 36. ¿Cuántos tiene Luis?
+
+- A) 24
+- B) 12
+- C) 18
+- D) 6
+
+**Respuesta: B.** Quita la diferencia al total: 36 − 12 = 24, a medias = 12 (el menor). El mayor es 12 + 12 = 24.
+
+## 2f87e3ce8e · difícil · edades
+*Test 034 (2026-11-30), ejercicio 13*
+
+Ahora una madre tiene 5 veces la edad de su hija. Dentro de 12 años tendrá 2 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 16
+- B) 20
+- C) 4
+- D) 12
+
+**Respuesta: C.** Con x = edad de la hija: 5x + 12 = 2(x + 12) ⇒ 3x = 12 ⇒ x = 4. Comprobación: madre 20, dentro de 12 años 32 = 2×16.
+
+## 8e9f6a55d5 · media · veces
+*Test 034 (2026-11-30), ejercicio 16*
+
+Un padre tiene 4 veces los años de su hijo y entre los dos suman 70. ¿Cuántos años tiene el padre?
+
+- A) 56
+- B) 66
+- C) 35
+- D) 14
+
+**Respuesta: A.** El total son 4+1 = 5 partes iguales: 70 ÷ 5 = 14 (hijo). Padre: 4×14 = 56.
+
+## 3aa656e624 · media · combinatoria
+*Test 034 (2026-11-30), ejercicio 21*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden escribir con todas las letras de SOL?
+
+- A) 3
+- B) 9
+- C) 12
+- D) 6
+
+**Respuesta: D.** Cada letra se usa una vez: 3! = 6.
+
+## 507d7ea1e3 · media · ecuacion
+*Test 034 (2026-11-30), ejercicio 24*
+
+Si 5x + 2 = 2x + 47, ¿cuánto vale x?
+
+- A) 5
+- B) 12
+- C) 15
+- D) 25
+
+**Respuesta: C.** Pasa las x a un lado: 3x = 45 ⇒ x = 15.
+
+## 2fb6f4e3f4 · media · veces
+*Test 034 (2026-11-30), ejercicio 34*
+
+Un padre tiene 5 veces los años de su hijo y entre los dos suman 36. ¿Cuántos años tiene el padre?
+
+- A) 31
+- B) 30
+- C) 18
+- D) 6
+
+**Respuesta: B.** El total son 5+1 = 6 partes iguales: 36 ÷ 6 = 6 (hijo). Padre: 5×6 = 30.

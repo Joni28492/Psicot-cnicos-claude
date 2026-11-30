@@ -207,5 +207,61 @@
   "truco": "Comprueba cada caso con la norma: Hugo: no (ni edad ni antigüedad suficientes); Nuria: sí (65 o más años o antigüedad suficiente); Luis: no (tiene recibos pendientes); Lucía: sí (65 o más años o antigüedad suficiente).",
   "imagen": null,
   "tiempo": 60
+ },
+ {
+  "id": "1e9e2b7aee",
+  "test": "psicotecnico_034_facil.pdf",
+  "numero": 34,
+  "fecha": "2026-11-30",
+  "modo": "diario",
+  "n": 15,
+  "subtipo": "reglas",
+  "dificultad": "dificil",
+  "enunciado": "¿A quién se le concederá la tarifa reducida?",
+  "texto": [
+   "El gimnasio municipal aplica la tarifa reducida a las personas de 65 años o más y a las que llevan más de 5 años en el centro. Quien tenga recibos pendientes no puede acogerse a la tarifa reducida, sea cual sea su situación.",
+   "Se recibieron cuatro solicitudes. Iván tiene 42 años, lleva 9 años en el gimnasio y tiene recibos pendientes. Raúl tiene 64 años, lleva 1 años en el gimnasio. Lucía tiene 52 años, lleva 6 años en el gimnasio. Ana tiene 65 años, lleva 14 años en el gimnasio y tiene recibos pendientes.",
+   "Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "Raúl",
+   "Ana",
+   "Lucía",
+   "Iván"
+  ],
+  "correcta": "C",
+  "truco": "Comprueba cada caso con la norma: Iván: no (tiene recibos pendientes); Raúl: no (ni edad ni antigüedad suficientes); Lucía: sí (65 o más años o antigüedad suficiente); Ana: no (tiene recibos pendientes).",
+  "imagen": null,
+  "tiempo": 60
+ },
+ {
+  "id": "9115d734a0",
+  "test": "psicotecnico_034_facil.pdf",
+  "numero": 34,
+  "fecha": "2026-11-30",
+  "modo": "diario",
+  "n": 18,
+  "subtipo": "orden",
+  "dificultad": "facil",
+  "enunciado": "¿Quién ocupó la cuarta posición?",
+  "texto": [
+   "En la oficina de turismo se atiende por orden de llegada. Ayer cuatro personas esperaron para pedir información sobre rutas y horarios. Se trata de Ana, Iván, Pedro y Sara.",
+   "Sara llegó justo antes de Pedro. Ana abrió la fila.",
+   "Iván llegó justo antes de Sara. Pedro llegó después de Ana. El registro lo llevó una única persona, que anotó el orden con cuidado."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "Ana",
+   "Pedro",
+   "Iván",
+   "Sara"
+  ],
+  "correcta": "B",
+  "truco": "Encadena las pistas hasta ordenar a todos: Ana → Iván → Sara → Pedro. La cuarta posición es la de Pedro.",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

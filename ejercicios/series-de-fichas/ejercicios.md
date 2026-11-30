@@ -1,6 +1,6 @@
 # Series de fichas
 
-59 ejercicios · fácil: 21 · media: 13 · difícil: 25
+64 ejercicios · fácil: 23 · media: 15 · difícil: 26
 
 ## c8c6dc22f1 · fácil · domino_fila
 *Test 010 (2026-11-06), ejercicio 33*
@@ -532,3 +532,48 @@
 ![ejercicio](img/8151e5eb7d.png)
 
 **Respuesta: B.** Mira cada mitad por separado: la mitad izquierda sube 3 y la derecha sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 1–0.
+
+## db3563df5c · difícil · domino_circulo
+*Test 034 (2026-11-30), ejercicio 35*
+
+¿Qué ficha de dominó continúa la serie? (en círculo, en el sentido de las agujas del reloj desde la ficha de inicio)
+
+![ejercicio](img/db3563df5c.png)
+
+**Respuesta: A.** Mira cada mitad por separado: la mitad izquierda sube 2 y la derecha sube 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 3–6.
+
+## 4d9042f286 · fácil · domino_fila_vertical
+*Test 034 (2026-11-30), ejercicio 36*
+
+¿Qué ficha de dominó continúa la serie? (en fila, con las fichas de pie, de izquierda a derecha)
+
+![ejercicio](img/4d9042f286.png)
+
+**Respuesta: B.** Mira cada mitad por separado: la mitad superior se queda igual y la inferior baja 2 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 1–3.
+
+## 342b7032d8 · media · domino_dos_filas
+*Test 034 (2026-11-30), ejercicio 40*
+
+¿Qué ficha de dominó continúa la serie? (en dos filas, de izquierda a derecha y de arriba abajo)
+
+![ejercicio](img/342b7032d8.png)
+
+**Respuesta: B.** Mira cada mitad por separado: la mitad izquierda sube 3 y la derecha sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 2–6.
+
+## f4ca0f999f · fácil · domino_fila
+*Test 034 (2026-11-30), ejercicio 43*
+
+¿Qué ficha de dominó continúa la serie? (en fila)
+
+![ejercicio](img/f4ca0f999f.png)
+
+**Respuesta: A.** Mira cada mitad por separado: la mitad izquierda sube 3 y la derecha se queda igual en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 3–4.
+
+## 56ec65f631 · media · domino_dos_filas
+*Test 034 (2026-11-30), ejercicio 44*
+
+¿Qué ficha de dominó continúa la serie? (en dos filas, de izquierda a derecha y de arriba abajo)
+
+![ejercicio](img/56ec65f631.png)
+
+**Respuesta: B.** Mira cada mitad por separado: la mitad izquierda sube 1 y la derecha sube 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 2–1.

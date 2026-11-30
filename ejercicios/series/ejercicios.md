@@ -1,6 +1,6 @@
 # Series
 
-107 ejercicios · fácil: 29 · media: 57 · difícil: 21
+117 ejercicios · fácil: 33 · media: 62 · difícil: 22
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -1499,3 +1499,143 @@
 - D) 35
 
 **Respuesta: B.** Las diferencias son 1, 3, 5, 7… y crecen 2 cada vez: la siguiente es +9.
+
+## 6adb6d2d88 · media · letras_alternas
+*Test 034 (2026-11-30), ejercicio 5*
+
+¿Qué letra continúa la serie?
+
+**J, D, L, B, N, Z, O, ?**
+
+- A) X
+- B) Q
+- C) Z
+- D) V
+
+**Respuesta: A.** Son dos series entrelazadas: posiciones impares +2 y pares -2. Falta la de las pares. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 8a4a0772f3 · media · letras_alternas
+*Test 034 (2026-11-30), ejercicio 6*
+
+¿Qué letra continúa la serie?
+
+**J, K, L, L, N, M, O, ?**
+
+- A) Q
+- B) M
+- C) Ñ
+- D) N
+
+**Respuesta: D.** Son dos series entrelazadas: posiciones impares +2 y pares +1. Falta la de las pares. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## d69536b994 · media · num_creciente
+*Test 034 (2026-11-30), ejercicio 12*
+
+¿Qué número continúa la serie?
+
+**9, 10, 13, 18, 25, ?**
+
+- A) 32
+- B) 34
+- C) 68
+- D) 44
+
+**Respuesta: B.** Las diferencias son 1, 3, 5, 7… y crecen 2 cada vez: la siguiente es +9.
+
+## 1e911a163f · fácil · num_geometrica
+*Test 034 (2026-11-30), ejercicio 14*
+
+¿Qué número continúa la serie?
+
+**2, 4, 8, 16, 32, ?**
+
+- A) 65
+- B) 63
+- C) 64
+- D) 48
+
+**Respuesta: C.** Cada término se multiplica por 2.
+
+## 5df49f991b · difícil · letras_bloques
+*Test 034 (2026-11-30), ejercicio 17*
+
+¿Qué pareja continúa la serie?
+
+**GH, KL, ÑO, RS, VW, ?**
+
+- A) AB
+- B) ZB
+- C) YZ
+- D) ZA
+
+**Respuesta: D.** Cada pareja son dos letras seguidas y el bloque avanza 4 posiciones. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## d1d162a1bd · media · num_alternas
+*Test 034 (2026-11-30), ejercicio 19*
+
+¿Qué número continúa la serie?
+
+**4, 65, 9, 61, 14, 57, 19, ?**
+
+- A) 53
+- B) 54
+- C) 50
+- D) 24
+
+**Respuesta: A.** Dos series entrelazadas: lugares impares +5, lugares pares -4. Toca un lugar par: 57 -4 = 53.
+
+## 4d123643c9 · fácil · num_geometrica
+*Test 034 (2026-11-30), ejercicio 26*
+
+¿Qué número continúa la serie?
+
+**1, 4, 16, 64, 256, ?**
+
+- A) 1.027
+- B) 1.024
+- C) 448
+- D) 320
+
+**Respuesta: B.** Cada término se multiplica por 4.
+
+## 278cde7977 · fácil · num_cuadrados
+*Test 034 (2026-11-30), ejercicio 29*
+
+¿Qué número continúa la serie?
+
+**18, 27, 38, 51, 66, ?**
+
+- A) 88
+- B) 78
+- C) 83
+- D) 81
+
+**Respuesta: C.** Son cuadrados +2: 4², 5², 6²… El siguiente es 9² +2 = 83.
+
+## fcc3b4262a · media · letras_creciente
+*Test 034 (2026-11-30), ejercicio 32*
+
+¿Qué letra continúa la serie?
+
+**E, G, J, N, R, ?**
+
+- A) A
+- B) X
+- C) W
+- D) V
+
+**Respuesta: B.** Los saltos crecen: +2, +3, +4, +5… el siguiente es +6. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## bc955dd105 · fácil · letras_salto
+*Test 034 (2026-11-30), ejercicio 33*
+
+¿Qué letra continúa la serie?
+
+**B, E, H, K, N, ?**
+
+- A) P
+- B) Q
+- C) R
+- D) S
+
+**Respuesta: A.** Cada letra avanza 3 posiciones. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).

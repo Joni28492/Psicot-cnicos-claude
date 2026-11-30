@@ -1,6 +1,6 @@
 # Porcentajes
 
-99 ejercicios · fácil: 28 · media: 60 · difícil: 11
+105 ejercicios · fácil: 31 · media: 62 · difícil: 12
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1189,3 +1189,75 @@ Un precio baja un 40% y después sube un 40%. ¿Cuál es el efecto total?
 - D) Se queda igual
 
 **Respuesta: A.** Los porcentajes no se compensan: (1+2/5)·(1−2/5) = 1 − 4/25 ⇒ pierde 16%.
+
+## baaec1aadd · difícil · porcentaje_de_porcentaje
+*Test 034 (2026-11-30), ejercicio 1*
+
+En una clase de 240 alumnos, el 25% son chicas y de ellas el 20% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 7
+- B) 12
+- C) 60
+- D) 108
+
+**Respuesta: B.** 1/4 de 240 = 60; 1/5 de eso = 12. Se multiplican las fracciones, no se suman.
+
+## c80e465eac · fácil · porcentaje_de
+*Test 034 (2026-11-30), ejercicio 3*
+
+¿Cuánto es el 16⅔% de 204?
+
+- A) 34
+- B) 68
+- C) 170
+- D) 37
+
+**Respuesta: A.** 16⅔% = 1/6. 204 ÷ 6 × 1 = 34.
+
+## 63d3ed049b · fácil · porcentaje_de
+*Test 034 (2026-11-30), ejercicio 4*
+
+¿Cuánto es el 66⅔% de 96?
+
+- A) 69
+- B) 64
+- C) 32
+- D) 128
+
+**Respuesta: B.** 66⅔% = 2/3. 96 ÷ 3 × 2 = 64.
+
+## f219264dd9 · media · iva
+*Test 034 (2026-11-30), ejercicio 10*
+
+Un producto cuesta 240 € con un IVA del 20%. ¿Cuánto costaba sin IVA?
+
+- A) 210 €
+- B) 200 €
+- C) 190 €
+- D) 192 €
+
+**Respuesta: B.** El precio con IVA es el 120% del original: 240 ÷ 1,2 = 200. Restar el 20% al precio final es el error típico.
+
+## a10cb3b267 · fácil · que_porcentaje
+*Test 034 (2026-11-30), ejercicio 22*
+
+¿Qué porcentaje de 175 es 140?
+
+- A) 20%
+- B) 140%
+- C) 80%
+- D) 25%
+
+**Respuesta: C.** 140/175 se simplifica a 4/5 = 80%.
+
+## 3c794bf629 · media · variacion
+*Test 034 (2026-11-30), ejercicio 27*
+
+Un valor pasa de 56 a 14. ¿En qué porcentaje disminuye?
+
+- A) 37,5%
+- B) 300%
+- C) 75%
+- D) 150%
+
+**Respuesta: C.** Diferencia 42 sobre el valor de partida (56): 3/4 = 75%. Siempre se divide entre el valor inicial.
