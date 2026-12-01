@@ -214,5 +214,77 @@
   "truco": "Coloca cada pieza suelta donde encaje (la 1 en la fila 1, columna 2). El hueco que queda es el de la fila 1, columna 3: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba plano, la derecha plano, abajo entrante, la izquierda saliente.",
   "imagen": "img/2b8ed95e57.png",
   "tiempo": 40
+ },
+ {
+  "id": "09079768cd",
+  "test": "psicotecnico_035_media.pdf",
+  "numero": 35,
+  "fecha": "2026-12-01",
+  "modo": "diario",
+  "n": 33,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "facil",
+  "enunciado": "Puzzle de 2×3. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "D",
+  "truco": "El hueco está en la fila 1, columna 3. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba plano, la derecha plano, abajo entrante, la izquierda saliente.",
+  "imagen": "img/09079768cd.png",
+  "tiempo": 40
+ },
+ {
+  "id": "209c14dbcb",
+  "test": "psicotecnico_035_media.pdf",
+  "numero": 35,
+  "fecha": "2026-12-01",
+  "modo": "diario",
+  "n": 38,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "media",
+  "enunciado": "Puzzle de 3×3. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "El hueco está en la fila 1, columna 2. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba plano, la derecha entrante, abajo saliente, la izquierda saliente.",
+  "imagen": "img/209c14dbcb.png",
+  "tiempo": 40
+ },
+ {
+  "id": "457a47f7df",
+  "test": "psicotecnico_035_media.pdf",
+  "numero": 35,
+  "fecha": "2026-12-01",
+  "modo": "diario",
+  "n": 40,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "media",
+  "enunciado": "Puzzle de 4×4. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "El hueco está en la fila 4, columna 1. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba saliente, la derecha saliente, abajo plano, la izquierda plano.",
+  "imagen": "img/457a47f7df.png",
+  "tiempo": 40
  }
 ]

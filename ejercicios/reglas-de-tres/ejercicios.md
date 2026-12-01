@@ -1,6 +1,6 @@
 # Reglas de tres
 
-95 ejercicios · fácil: 33 · media: 39 · difícil: 23
+100 ejercicios · fácil: 35 · media: 41 · difícil: 24
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1141,3 +1141,63 @@ En un mapa, 7 cm equivalen a 28 km. ¿A cuántos km equivalen 3 cm?
 - D) 56
 
 **Respuesta: D.** Piezas por máquina y hora: 168 ÷ (3×8) = 7. Luego 2×4×7 = 56.
+
+## 2e52e1e35e · fácil · directa
+*Test 035 (2026-12-01), ejercicio 1*
+
+Un grifo vierte 6 litros en 2 minutos. ¿Cuántos litros vierte en 8 minutos?
+
+- A) 24 litros
+- B) 23 litros
+- C) 12 litros
+- D) 25 litros
+
+**Respuesta: A.** Busca el valor de una unidad: 6 ÷ 2 = 3; luego ×8. No sumes la diferencia (6) al resultado.
+
+## 104ea64c83 · media · compuesta
+*Test 035 (2026-12-01), ejercicio 2*
+
+4 máquinas fabrican 48 piezas en 3 horas. ¿Cuántas piezas fabrican 3 máquinas en 4 horas?
+
+- A) 48
+- B) 36
+- C) 43
+- D) 64
+
+**Respuesta: A.** Piezas por máquina y hora: 48 ÷ (4×3) = 4. Luego 3×4×4 = 48.
+
+## 72829ce10f · fácil · directa
+*Test 035 (2026-12-01), ejercicio 3*
+
+2 kg de naranjas cuestan 5 €. ¿Cuánto cuestan 11 kg?
+
+- A) 28,5 €
+- B) 27,5 €
+- C) 10 €
+- D) 14 €
+
+**Respuesta: B.** Busca el valor de una unidad: 5 ÷ 2 = 2,5; luego ×11. No sumes la diferencia (9) al resultado.
+
+## 31e3de4d71 · media · compuesta
+*Test 035 (2026-12-01), ejercicio 4*
+
+6 máquinas fabrican 72 piezas en 3 horas. ¿Cuántas piezas fabrican 7 máquinas en 5 horas?
+
+- A) 140
+- B) 120
+- C) 139
+- D) 84
+
+**Respuesta: A.** Piezas por máquina y hora: 72 ÷ (6×3) = 4. Luego 7×5×4 = 140.
+
+## ad52608b1d · difícil · trabajo_conjunto
+*Test 035 (2026-12-01), ejercicio 29*
+
+Un grifo llena un depósito en 15 h y otro en 10 h. ¿Cuánto tardan abriendo los dos a la vez?
+
+- A) 6 h
+- B) 25 h
+- C) 12 h
+- D) 5 h
+
+**Respuesta: A.** Suma lo que hace cada uno en una hora: 1/15 + 1/10 = 25/150 ⇒ tardan 150/25 = 6. Atajo: producto ÷ suma.

@@ -1,6 +1,6 @@
 # Codificación
 
-74 ejercicios · fácil: 29 · media: 34 · difícil: 11
+79 ejercicios · fácil: 31 · media: 36 · difícil: 12
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -889,3 +889,63 @@ Llamamos negro al verde, blanco al negro y verde al blanco. Con esos nombres, ¿
 - D) amarillo
 
 **Respuesta: A.** La nieve es blanco de verdad, y a ese color ahora lo llamamos verde.
+
+## 81bfe316cd · difícil · renombrar
+*Test 035 (2026-12-01), ejercicio 5*
+
+Llamamos blanco al rojo, verde al blanco y rojo al verde. Con esos nombres, ¿de qué color es la hierba?
+
+- A) azul
+- B) amarillo
+- C) rojo
+- D) verde
+
+**Respuesta: C.** La hierba es verde de verdad, y a ese color ahora lo llamamos rojo.
+
+## b6883019cd · media · espejo
+*Test 035 (2026-12-01), ejercicio 9*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe ROMA?
+
+- A) ZÑLI
+- B) JMOA
+- C) ILÑZ
+- D) ILNZ
+
+**Respuesta: C.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## c30afc09bf · fácil · cesar
+*Test 035 (2026-12-01), ejercicio 24*
+
+En un código, GATO se escribe JDWR. Con el mismo código, ¿cómo se escribe NORTE?
+
+- A) PRUWH
+- B) OQTVG
+- C) QSVXI
+- D) QRUWH
+
+**Respuesta: A.** Cada letra se desplaza +3 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 9b5c97d458 · fácil · valor_palabra
+*Test 035 (2026-12-01), ejercicio 26*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra GATO?
+
+- A) 45
+- B) 46
+- C) 44
+- D) 43
+
+**Respuesta: A.** Posiciones: 7(G) + 1(A) + 21(T) + 16(O) = 45. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 0b50108c84 · media · vocales
+*Test 035 (2026-12-01), ejercicio 30*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe VENTANA?
+
+- A) 1N1TN2V
+- B) V2NT1N1
+- C) V4NT5N5
+- D) 211
+
+**Respuesta: B.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.

@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-10 ejercicios · fácil: 3 · media: 1 · difícil: 6
+19 ejercicios · fácil: 4 · media: 4 · difícil: 11
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -171,3 +171,143 @@ Según el texto, ¿cuántos profesionales tenía el área de Traumatología en 2
 - D) Sara
 
 **Respuesta: B.** Encadena las pistas hasta ordenar a todos: Ana → Iván → Sara → Pedro. La cuarta posición es la de Pedro.
+
+## 29db503a82 · media · texto_largo
+*Test 035 (2026-12-01), ejercicio 13*
+
+> El Hospital Comarcal de Villarrosal, fundado en 1970, organiza su actividad en cuatro áreas: Pediatría, Cardiología, Urgencias y Radiología. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los pacientes, y la edición de 2024 dedica un apartado extenso a explicar qué ha cambiado respecto a 2023. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2023, porque entonces se contabilizaba de otro modo.
+
+> En 2023, el área de Pediatría contaba con 100 profesionales. El área de Cardiología tenía 30 profesionales menos que el área de Pediatría. El área de Urgencias tenía 10 profesionales menos que el área de Cardiología. El área de Radiología tenía tres cuartas partes de los profesionales del área de Urgencias. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2024, la plantilla evolucionó de forma desigual: el área de Pediatría aumentó su plantilla un 25%; el área de Cardiología redujo su plantilla un 20%; el área de Urgencias mantuvo su plantilla; el área de Radiología mantuvo su plantilla. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2024 fue de 48 millones de euros. Su reparto fue el siguiente: el área de Pediatría recibió un octavo, el área de Cardiología recibió la mitad, el área de Urgencias recibió un octavo, y el resto se destinó al área de Radiología. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2024, medida en atenciones, el área de Pediatría alcanzó 1.500, el área de Cardiología alcanzó 336, el área de Urgencias alcanzó 240, el área de Radiología alcanzó 315. En conjunto, la actividad total de 2024 fue un 50% superior a la de 2023. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los profesionales de nueva incorporación se ha retrasado, que el área de Cardiología depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2026, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2024 más de 6 atenciones por cada profesional y contar con un presupuesto inferior a 12 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 1.200 pacientes encuestados: el 70% se declaró satisfecho con la atención recibida y, de entre estos, el 50% la calificó de «excelente». La junta que aprobó la memoria se celebró el lunes 20 de mayo de 2024; la auditoría externa comenzó 45 días después de la junta, y el informe de la auditoría se entregó 15 días después de su comienzo.
+
+¿Cuántos pacientes encuestados no se declararon satisfechos con la atención recibida?
+
+- A) 780
+- B) 360
+- C) 840
+- D) 420
+
+**Respuesta: B.** 70% de 1200 = 840 satisfechos; el resto: 1200 − 840 = 360.
+
+## 1ea7fc26d1 · difícil · texto_largo
+*Test 035 (2026-12-01), ejercicio 14*
+
+*(Pregunta sobre el texto del grupo 52e4fcfb, más arriba.)*
+
+¿Cuántas atenciones se registraron en total en 2023?
+
+- A) 2.391
+- B) 1.594
+- C) 1.195
+- D) 2.341
+
+**Respuesta: B.** El total de 2024 (2.391) es un 50% mayor que el anterior: 2.391 ÷ 1.5 = 1.594.
+
+## 077152d57d · fácil · texto_largo
+*Test 035 (2026-12-01), ejercicio 15*
+
+*(Pregunta sobre el texto del grupo 52e4fcfb, más arriba.)*
+
+Según el texto, ¿cuántos profesionales tenía el área de Cardiología en 2023?
+
+- A) 70
+- B) 100
+- C) 56
+- D) 80
+
+**Respuesta: A.** Cardiología se define a partir de Pediatría (100): resulta 70.
+
+## 41d841d793 · difícil · texto_largo
+*Test 035 (2026-12-01), ejercicio 16*
+
+*(Pregunta sobre el texto del grupo 52e4fcfb, más arriba.)*
+
+Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plantilla?
+
+- A) Cardiología
+- B) Pediatría
+- C) Radiología
+- D) Urgencias
+
+**Respuesta: B.** Hay que cumplir las dos condiciones: más de 6 por profesional y menos de 12 millones. Pediatría: 12 y 6 M€; Cardiología: 6 y 24 M€; Urgencias: 4 y 6 M€; Radiología: 7 y 12 M€. Solo las cumple Pediatría.
+
+## dcd971cc0f · media · texto_largo
+*Test 035 (2026-12-01), ejercicio 17*
+
+*(Pregunta sobre el texto del grupo 52e4fcfb, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es cierta según el texto?
+
+- A) El área de Urgencias tenía más profesionales que el área de Radiología en 2023.
+- B) La memoria atribuye el aumento de actividad a la contratación de más personal.
+- C) La dirección asegura que la formación de los profesionales nuevos se completó sin retrasos.
+- D) Todas las vacantes de plantilla se cubrieron a tiempo.
+
+**Respuesta: A.** Comprobando con las cifras del texto, solo es cierta: «El área de Urgencias tenía más profesionales que el área de Radiología en 2023.»
+
+## 27a5f8f2c4 · media · texto_largo
+*Test 035 (2026-12-01), ejercicio 18*
+
+*(Pregunta sobre el texto del grupo 52e4fcfb, más arriba.)*
+
+¿Cuántos profesionales sumaban las cuatro áreas al terminar 2024?
+
+- A) 276
+- B) 286
+- C) 275
+- D) 306
+
+**Respuesta: B.** Suma de las plantillas actualizadas: 125 + 56 + 60 + 45 = 286.
+
+## 10e0c71914 · difícil · texto_largo
+*Test 035 (2026-12-01), ejercicio 19*
+
+*(Pregunta sobre el texto del grupo 52e4fcfb, más arriba.)*
+
+¿Qué área registró más actividad por cada profesional en el año?
+
+- A) Radiología
+- B) Urgencias
+- C) Cardiología
+- D) Pediatría
+
+**Respuesta: D.** Actividad ÷ plantilla actual: Pediatría 1500÷125 = 12; Cardiología 336÷56 = 6; Urgencias 240÷60 = 4; Radiología 315÷45 = 7.
+
+## aaf01bfae9 · difícil · texto_largo
+*Test 035 (2026-12-01), ejercicio 20*
+
+*(Pregunta sobre el texto del grupo 52e4fcfb, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es FALSA según el texto?
+
+- A) Al terminar 2024, el área de Pediatría tenía más profesionales que el área de Cardiología.
+- B) El área de Pediatría recibió más presupuesto que el área de Cardiología.
+- C) El área de Cardiología registró más atenciones en total que el área de Urgencias.
+- D) Al terminar 2024, el área de Cardiología tenía más profesionales que el área de Radiología.
+
+**Respuesta: B.** Las otras tres se comprueban con las cifras del texto; la falsa es: «El área de Pediatría recibió más presupuesto que el área de Cardiología.»
+
+## f9c8c890bd · difícil · texto_largo
+*Test 035 (2026-12-01), ejercicio 21*
+
+*(Pregunta sobre el texto del grupo 52e4fcfb, más arriba.)*
+
+¿Qué día de la semana se entregó el informe de la auditoría?
+
+- A) lunes
+- B) miércoles
+- C) viernes
+- D) martes
+
+**Respuesta: C.** Junta: lunes 20 de mayo. +45 días = 4 de julio; +15 días = 19 de julio, que cae en viernes.

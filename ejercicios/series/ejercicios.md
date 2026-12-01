@@ -1,6 +1,6 @@
 # Series
 
-117 ejercicios · fácil: 33 · media: 62 · difícil: 22
+124 ejercicios · fácil: 37 · media: 65 · difícil: 22
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -1639,3 +1639,101 @@
 - D) S
 
 **Respuesta: A.** Cada letra avanza 3 posiciones. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 1f948cde8f · fácil · num_geometrica
+*Test 035 (2026-12-01), ejercicio 6*
+
+¿Qué número continúa la serie?
+
+**2, 4, 8, 16, 32, ?**
+
+- A) 48
+- B) 74
+- C) 64
+- D) 62
+
+**Respuesta: C.** Cada término se multiplica por 2.
+
+## 6798eb9dd1 · fácil · letras_salto
+*Test 035 (2026-12-01), ejercicio 8*
+
+¿Qué letra continúa la serie?
+
+**P, Ñ, M, K, I, ?**
+
+- A) F
+- B) H
+- C) G
+- D) E
+
+**Respuesta: C.** Cada letra retrocede 2 posiciones. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 3a96f91a96 · fácil · letras_salto
+*Test 035 (2026-12-01), ejercicio 11*
+
+¿Qué letra continúa la serie?
+
+**S, U, W, Y, A, ?**
+
+- A) C
+- B) E
+- C) B
+- D) A
+
+**Respuesta: A.** Cada letra avanza 2 posiciones.
+
+## 47863116b0 · media · num_fibonacci
+*Test 035 (2026-12-01), ejercicio 12*
+
+¿Qué número continúa la serie?
+
+**5, 3, 8, 11, 19, ?**
+
+- A) 31
+- B) 27
+- C) 30
+- D) 28
+
+**Respuesta: C.** Cada término es la suma de los dos anteriores.
+
+## aad0ef1d34 · media · letras_creciente
+*Test 035 (2026-12-01), ejercicio 25*
+
+¿Qué letra continúa la serie?
+
+**B, C, E, H, L, ?**
+
+- A) Q
+- B) P
+- C) S
+- D) Ñ
+
+**Respuesta: B.** Los saltos crecen: +1, +2, +3, +4… el siguiente es +5. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 51bfe97c41 · fácil · num_aritmetica
+*Test 035 (2026-12-01), ejercicio 27*
+
+¿Qué número continúa la serie?
+
+**29, 34, 39, 44, 49, ?**
+
+- A) 55
+- B) 54
+- C) 53
+- D) 108
+
+**Respuesta: B.** Suma constante: +5 en cada paso.
+
+## bd4ee87036 · media · letras_alternas
+*Test 035 (2026-12-01), ejercicio 31*
+
+¿Qué letra continúa la serie?
+
+**I, Y, J, B, K, E, L, ?**
+
+- A) J
+- B) K
+- C) H
+- D) M
+
+**Respuesta: C.** Son dos series entrelazadas: posiciones impares +1 y pares +3. Falta la de las pares. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).

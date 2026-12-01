@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-50 ejercicios · fácil: 4 · media: 8 · difícil: 38
+53 ejercicios · fácil: 5 · media: 9 · difícil: 39
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -451,3 +451,30 @@
 ![ejercicio](img/9ea9a2b064.png)
 
 **Respuesta: D.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## d678ba8a4c · fácil · figura
+*Test 035 (2026-12-01), ejercicio 32*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/d678ba8a4c.png)
+
+**Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## d508993ade · media · figura
+*Test 035 (2026-12-01), ejercicio 35*
+
+¿Qué desarrollo forma esta figura? (cubo)
+
+![ejercicio](img/d508993ade.png)
+
+**Respuesta: B.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 5c76f56ab7 · difícil · figura
+*Test 035 (2026-12-01), ejercicio 39*
+
+¿Qué figura se forma al plegar este desarrollo? (tetraedro)
+
+![ejercicio](img/5c76f56ab7.png)
+
+**Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.

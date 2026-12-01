@@ -1,6 +1,6 @@
 # Combinatoria
 
-100 ejercicios · fácil: 33 · media: 48 · difícil: 19
+104 ejercicios · fácil: 34 · media: 50 · difícil: 20
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1201,3 +1201,51 @@ Con 6 libros distintos se llenan 3 huecos de una estantería, uno por hueco. ¿D
 - D) 336
 
 **Respuesta: A.** El orden no importa: 8×7×6 ÷ 3! = 336 ÷ 6 = 56.
+
+## 8e373012b6 · media · variaciones
+*Test 035 (2026-12-01), ejercicio 7*
+
+¿Cuántos códigos de 3 cifras distintas se pueden formar con las cifras del 1 al 5?
+
+- A) 125
+- B) 120
+- C) 60
+- D) 10
+
+**Respuesta: C.** 5 elementos en 3 espacios sin repetir, importa el orden: 5×4×3 = 60 (empiezas con 5 opciones y cada espacio tiene una menos).
+
+## b45ba573a4 · fácil · permutaciones
+*Test 035 (2026-12-01), ejercicio 10*
+
+¿De cuántas formas se pueden aparcar 4 coches distintos en 4 plazas contiguas?
+
+- A) 24
+- B) 16
+- C) 12
+- D) 6
+
+**Respuesta: A.** Se usan todos y el orden importa: 4! = 4×3×2×1 = 24.
+
+## 1da054d753 · difícil · permutaciones
+*Test 035 (2026-12-01), ejercicio 22*
+
+¿De cuántas formas se pueden sentar 6 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 36
+- B) 24
+- C) 720
+- D) 120
+
+**Respuesta: D.** Se fija a una persona y las demás se ordenan: (6−1)! = 120.
+
+## 17b53731ac · media · combinaciones
+*Test 035 (2026-12-01), ejercicio 23*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 7 puntos de un círculo de 3 en 3?
+
+- A) 210
+- B) 21
+- C) 343
+- D) 35
+
+**Respuesta: D.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.
