@@ -1442,5 +1442,101 @@
   "truco": "Mira cada mitad por separado: la mitad izquierda sube 1 y la derecha sube 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 2–1.",
   "imagen": "img/56ec65f631.png",
   "tiempo": 30
+ },
+ {
+  "id": "ab2217271e",
+  "test": "psicotecnico_036_dificil.pdf",
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "n": 30,
+  "subtipo": "domino_fila_vertical",
+  "dificultad": "facil",
+  "enunciado": "¿Qué ficha de dominó continúa la serie? (en fila, con las fichas de pie, de izquierda a derecha)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Mira cada mitad por separado: la mitad superior se queda igual y la inferior sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 3–4.",
+  "imagen": "img/ab2217271e.png",
+  "tiempo": 30
+ },
+ {
+  "id": "74a96c1cc7",
+  "test": "psicotecnico_036_dificil.pdf",
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "n": 32,
+  "subtipo": "domino_dos_filas",
+  "dificultad": "media",
+  "enunciado": "¿Qué ficha de dominó continúa la serie? (en dos filas, de izquierda a derecha y de arriba abajo)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Mira cada mitad por separado: la mitad izquierda se queda igual y la derecha baja 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 5–5.",
+  "imagen": "img/74a96c1cc7.png",
+  "tiempo": 30
+ },
+ {
+  "id": "6cca9ed5d7",
+  "test": "psicotecnico_036_dificil.pdf",
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "n": 33,
+  "subtipo": "domino_circulo",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué ficha de dominó continúa la serie? (en círculo, en el sentido de las agujas del reloj desde la ficha de inicio)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "Mira cada mitad por separado: la mitad izquierda sube 2 y la derecha sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 0–4.",
+  "imagen": "img/6cca9ed5d7.png",
+  "tiempo": 30
+ },
+ {
+  "id": "f289157968",
+  "test": "psicotecnico_036_dificil.pdf",
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "n": 36,
+  "subtipo": "domino_circulo",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué ficha de dominó continúa la serie? (en círculo, en el sentido de las agujas del reloj desde la ficha de inicio)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Mira cada mitad por separado: las dos mitades bajan 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 5–6.",
+  "imagen": "img/f289157968.png",
+  "tiempo": 30
  }
 ]

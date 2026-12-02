@@ -1,6 +1,6 @@
 # Problemas
 
-146 ejercicios · fácil: 52 · media: 63 · difícil: 31
+154 ejercicios · fácil: 53 · media: 68 · difícil: 33
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -1753,3 +1753,99 @@ Un padre tiene 5 veces los años de su hijo y entre los dos suman 36. ¿Cuántos
 - D) 6
 
 **Respuesta: B.** El total son 5+1 = 6 partes iguales: 36 ÷ 6 = 6 (hijo). Padre: 5×6 = 30.
+
+## 40ce9a7314 · media · combinatoria
+*Test 036 (2026-12-02), ejercicio 3*
+
+En una reunión hay 9 personas y todas se saludan con un apretón de manos. ¿Cuántos apretones hay?
+
+- A) 40
+- B) 72
+- C) 36
+- D) 9
+
+**Respuesta: C.** 9×8/2 = 36 (cada pareja una sola vez).
+
+## 8c9efeb95a · fácil · cabezas_patas
+*Test 036 (2026-12-02), ejercicio 4*
+
+En una granja hay patos y vacas. En total hay 15 cabezas y 44 patas. ¿Cuántos patos hay?
+
+- A) 11
+- B) 22
+- C) 8
+- D) 7
+
+**Respuesta: C.** Supón que todos son del tipo menor (4): 15×4 = 60. Sobran -16, y cada cambio añade -2. -16 ÷ -2 = 8 patos.
+
+## 2afb8db4a4 · media · veces
+*Test 036 (2026-12-02), ejercicio 7*
+
+Un padre tiene 5 veces los años de su hijo y entre los dos suman 66. ¿Cuántos años tiene el padre?
+
+- A) 11
+- B) 55
+- C) 33
+- D) 61
+
+**Respuesta: B.** El total son 5+1 = 6 partes iguales: 66 ÷ 6 = 11 (hijo). Padre: 5×11 = 55.
+
+## 5b754135af · media · ecuacion
+*Test 036 (2026-12-02), ejercicio 9*
+
+La suma de tres números consecutivos es 24. ¿Cuál es el mayor?
+
+- A) 11
+- B) 4
+- C) 12
+- D) 9
+
+**Respuesta: D.** El de en medio es la media: 24 ÷ 3 = 8. El mayor es 9.
+
+## fb85880873 · media · veces
+*Test 036 (2026-12-02), ejercicio 11*
+
+Un padre tiene 3 veces los años de su hijo y entre los dos suman 12. ¿Cuántos años tiene el padre?
+
+- A) 9
+- B) 6
+- C) 3
+- D) 18
+
+**Respuesta: A.** El total son 3+1 = 4 partes iguales: 12 ÷ 4 = 3 (hijo). Padre: 3×3 = 9.
+
+## cd6545e19f · difícil · edades
+*Test 036 (2026-12-02), ejercicio 17*
+
+Ahora una madre tiene 6 veces la edad de su hija. Dentro de 3 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 5
+- B) 3
+- C) 12
+- D) 2
+
+**Respuesta: D.** Con x = edad de la hija: 6x + 3 = 3(x + 3) ⇒ 3x = 6 ⇒ x = 2. Comprobación: madre 12, dentro de 3 años 15 = 3×5.
+
+## 4cd1d8b0be · difícil · encuentro
+*Test 036 (2026-12-02), ejercicio 21*
+
+Dos trenes salen a la vez de dos ciudades separadas 480 km y avanzan el uno hacia el otro a 70 y 50 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 5 h
+- B) 9 h
+- C) 4 h
+- D) 6 h
+
+**Respuesta: C.** Se acercan a 70+50 = 120 km/h: 480 ÷ 120 = 4 h.
+
+## 6cf3add65b · media · ecuacion
+*Test 036 (2026-12-02), ejercicio 26*
+
+x/2 + x/3 = 30. ¿Cuánto vale x?
+
+- A) 46
+- B) 36
+- C) 31
+- D) 72
+
+**Respuesta: B.** x/2 + x/3 = 5x/6 = 30 ⇒ x = 30×6/5 = 36.

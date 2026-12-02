@@ -286,5 +286,101 @@
   "truco": "El hueco está en la fila 4, columna 1. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba saliente, la derecha saliente, abajo plano, la izquierda plano.",
   "imagen": "img/457a47f7df.png",
   "tiempo": 40
+ },
+ {
+  "id": "63a668e18a",
+  "test": "psicotecnico_036_dificil.pdf",
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "n": 29,
+  "subtipo": "puzzle_sueltas",
+  "dificultad": "media",
+  "enunciado": "Puzzle de 3×3. En el puzzle faltan 2 piezas. Coloca las 1 pieza suelta y elige la pieza que falta por colocar.",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "Coloca cada pieza suelta donde encaje (la 1 en la fila 1, columna 2). El hueco que queda es el de la fila 2, columna 1: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba saliente, la derecha entrante, abajo saliente, la izquierda plano.",
+  "imagen": "img/63a668e18a.png",
+  "tiempo": 40
+ },
+ {
+  "id": "5c43b37cef",
+  "test": "psicotecnico_036_dificil.pdf",
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "n": 35,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "media",
+  "enunciado": "Puzzle de 3×3. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "El hueco está en la fila 3, columna 1. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba entrante, la derecha entrante, abajo plano, la izquierda plano.",
+  "imagen": "img/5c43b37cef.png",
+  "tiempo": 40
+ },
+ {
+  "id": "cf0aa181f3",
+  "test": "psicotecnico_036_dificil.pdf",
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "n": 37,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "facil",
+  "enunciado": "Puzzle de 2×3. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "El hueco está en la fila 1, columna 3. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba plano, la derecha plano, abajo saliente, la izquierda saliente.",
+  "imagen": "img/cf0aa181f3.png",
+  "tiempo": 40
+ },
+ {
+  "id": "66b2fd2c6d",
+  "test": "psicotecnico_036_dificil.pdf",
+  "numero": 36,
+  "fecha": "2026-12-02",
+  "modo": "diario",
+  "n": 40,
+  "subtipo": "puzzle_sueltas",
+  "dificultad": "media",
+  "enunciado": "Puzzle de 2×3. En el puzzle faltan 2 piezas. Coloca las 1 pieza suelta y elige la pieza que falta por colocar.",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Coloca cada pieza suelta donde encaje (la 1 en la fila 1, columna 3). El hueco que queda es el de la fila 1, columna 1: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba plano, la derecha entrante, abajo entrante, la izquierda plano.",
+  "imagen": "img/66b2fd2c6d.png",
+  "tiempo": 40
  }
 ]

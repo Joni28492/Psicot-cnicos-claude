@@ -1,6 +1,6 @@
 # Codificación
 
-79 ejercicios · fácil: 31 · media: 36 · difícil: 12
+85 ejercicios · fácil: 33 · media: 40 · difícil: 12
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -949,3 +949,75 @@ Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonant
 - D) 211
 
 **Respuesta: B.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 680a554b5d · media · vocales
+*Test 036 (2026-12-02), ejercicio 1*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe CAMISA?
+
+- A) 131
+- B) 1S3M1C
+- C) C5M3S5
+- D) C1M3S1
+
+**Respuesta: D.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 556d465703 · fácil · valor_palabra
+*Test 036 (2026-12-02), ejercicio 2*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra ROMA?
+
+- A) 49
+- B) 48
+- C) 50
+- D) 47
+
+**Respuesta: A.** Posiciones: 19(R) + 16(O) + 13(M) + 1(A) = 49. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## cb89fb3bed · media · digitos
+*Test 036 (2026-12-02), ejercicio 15*
+
+En un código, CPSB = 2973 y CSRI = 2764. Con el mismo código, ¿cómo se escribe BRIS?
+
+- A) 7463
+- B) 3648
+- C) 3647
+- D) 6347
+
+**Respuesta: C.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=3, C=2, I=4, P=9, R=6, S=7.
+
+## 12dd15d08e · fácil · cesar
+*Test 036 (2026-12-02), ejercicio 18*
+
+En un código, MUNDO se escribe NVÑEP. Con el mismo código, ¿cómo se escribe NIDO?
+
+- A) OKFQ
+- B) NIDO
+- C) OJEP
+- D) ÑJEP
+
+**Respuesta: D.** Cada letra se desplaza +1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## edf3f35696 · media · espejo
+*Test 036 (2026-12-02), ejercicio 22*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe MESA?
+
+- A) ÑVHZ
+- B) ZHVÑ
+- C) OWIA
+- D) NVHZ
+
+**Respuesta: A.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## f21112e891 · media · digitos
+*Test 036 (2026-12-02), ejercicio 25*
+
+En un código, DOCS = 8297 y PMCD = 6598. Con el mismo código, ¿cómo se escribe OPPC?
+
+- A) 2669
+- B) 6269
+- C) 9662
+- D) 2661
+
+**Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: C=9, D=8, M=5, O=2, P=6, S=7.

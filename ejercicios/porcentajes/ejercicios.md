@@ -1,6 +1,6 @@
 # Porcentajes
 
-105 ejercicios · fácil: 31 · media: 62 · difícil: 12
+111 ejercicios · fácil: 32 · media: 66 · difícil: 13
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1261,3 +1261,75 @@ Un valor pasa de 56 a 14. ¿En qué porcentaje disminuye?
 - D) 150%
 
 **Respuesta: C.** Diferencia 42 sobre el valor de partida (56): 3/4 = 75%. Siempre se divide entre el valor inicial.
+
+## 9ece453cb7 · media · variacion
+*Test 036 (2026-12-02), ejercicio 6*
+
+Un valor pasa de 60 a 90. ¿En qué porcentaje aumenta?
+
+- A) 50%
+- B) 25%
+- C) 33⅓%
+- D) 100%
+
+**Respuesta: A.** Diferencia 30 sobre el valor de partida (60): 1/2 = 50%. Siempre se divide entre el valor inicial.
+
+## c39f8879de · media · iva
+*Test 036 (2026-12-02), ejercicio 8*
+
+Un producto cuesta 500 € con un IVA del 25%. ¿Cuánto costaba sin IVA?
+
+- A) 375 €
+- B) 410 €
+- C) 400 €
+- D) 373 €
+
+**Respuesta: C.** El precio con IVA es el 125% del original: 500 ÷ 1,25 = 400. Restar el 25% al precio final es el error típico.
+
+## bfd8406d83 · media · descuentos
+*Test 036 (2026-12-02), ejercicio 12*
+
+Una chaqueta de 200 € tiene un 25% de descuento y, sobre el nuevo precio, otro 50%. ¿Cuánto cuesta?
+
+- A) 75 €
+- B) 150 €
+- C) 79 €
+- D) 50 €
+
+**Respuesta: A.** No se suman (75%): se multiplican 75% × 50% = 37,5% del precio ⇒ 75 €.
+
+## a79ce97630 · difícil · porcentaje_de_porcentaje
+*Test 036 (2026-12-02), ejercicio 13*
+
+En una clase de 100 alumnos, el 25% son chicas y de ellas el 20% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 2
+- B) 5
+- C) 25
+- D) 45
+
+**Respuesta: B.** 1/4 de 100 = 25; 1/5 de eso = 5. Se multiplican las fracciones, no se suman.
+
+## 688f1da64c · fácil · que_porcentaje
+*Test 036 (2026-12-02), ejercicio 20*
+
+¿Qué porcentaje de 6 es 3?
+
+- A) 50%
+- B) 3%
+- C) 25%
+- D) 100%
+
+**Respuesta: A.** 3/6 se simplifica a 1/2 = 50%.
+
+## 4add874f29 · media · porcentaje_inverso
+*Test 036 (2026-12-02), ejercicio 27*
+
+El 30% de un número es 45. ¿Cuál es el número?
+
+- A) 180
+- B) 105
+- C) 90
+- D) 150
+
+**Respuesta: D.** 30% = 3/10: 45 son 3 partes de 10. Una parte = 15; el total = 150.

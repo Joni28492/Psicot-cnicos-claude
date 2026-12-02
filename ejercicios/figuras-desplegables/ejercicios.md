@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-53 ejercicios · fácil: 5 · media: 9 · difícil: 39
+57 ejercicios · fácil: 5 · media: 11 · difícil: 41
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -478,3 +478,39 @@
 ![ejercicio](img/5c76f56ab7.png)
 
 **Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 8e5243a48d · difícil · figura
+*Test 036 (2026-12-02), ejercicio 31*
+
+¿Qué desarrollo forma esta figura? (pirámide cuadrada)
+
+![ejercicio](img/8e5243a48d.png)
+
+**Respuesta: C.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 4f0b33c817 · media · figura
+*Test 036 (2026-12-02), ejercicio 34*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/4f0b33c817.png)
+
+**Respuesta: C.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 567bab93a0 · difícil · figura
+*Test 036 (2026-12-02), ejercicio 38*
+
+¿Qué desarrollo forma esta figura? (octaedro)
+
+![ejercicio](img/567bab93a0.png)
+
+**Respuesta: D.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 840c8654e8 · media · figura
+*Test 036 (2026-12-02), ejercicio 39*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/840c8654e8.png)
+
+**Respuesta: C.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.

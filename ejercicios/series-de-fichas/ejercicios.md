@@ -1,6 +1,6 @@
 # Series de fichas
 
-64 ejercicios · fácil: 23 · media: 15 · difícil: 26
+68 ejercicios · fácil: 24 · media: 16 · difícil: 28
 
 ## c8c6dc22f1 · fácil · domino_fila
 *Test 010 (2026-11-06), ejercicio 33*
@@ -577,3 +577,39 @@
 ![ejercicio](img/56ec65f631.png)
 
 **Respuesta: B.** Mira cada mitad por separado: la mitad izquierda sube 1 y la derecha sube 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 2–1.
+
+## ab2217271e · fácil · domino_fila_vertical
+*Test 036 (2026-12-02), ejercicio 30*
+
+¿Qué ficha de dominó continúa la serie? (en fila, con las fichas de pie, de izquierda a derecha)
+
+![ejercicio](img/ab2217271e.png)
+
+**Respuesta: C.** Mira cada mitad por separado: la mitad superior se queda igual y la inferior sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 3–4.
+
+## 74a96c1cc7 · media · domino_dos_filas
+*Test 036 (2026-12-02), ejercicio 32*
+
+¿Qué ficha de dominó continúa la serie? (en dos filas, de izquierda a derecha y de arriba abajo)
+
+![ejercicio](img/74a96c1cc7.png)
+
+**Respuesta: A.** Mira cada mitad por separado: la mitad izquierda se queda igual y la derecha baja 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 5–5.
+
+## 6cca9ed5d7 · difícil · domino_circulo
+*Test 036 (2026-12-02), ejercicio 33*
+
+¿Qué ficha de dominó continúa la serie? (en círculo, en el sentido de las agujas del reloj desde la ficha de inicio)
+
+![ejercicio](img/6cca9ed5d7.png)
+
+**Respuesta: B.** Mira cada mitad por separado: la mitad izquierda sube 2 y la derecha sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 0–4.
+
+## f289157968 · difícil · domino_circulo
+*Test 036 (2026-12-02), ejercicio 36*
+
+¿Qué ficha de dominó continúa la serie? (en círculo, en el sentido de las agujas del reloj desde la ficha de inicio)
+
+![ejercicio](img/f289157968.png)
+
+**Respuesta: C.** Mira cada mitad por separado: las dos mitades bajan 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 5–6.

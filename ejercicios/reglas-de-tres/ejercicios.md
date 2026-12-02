@@ -1,6 +1,6 @@
 # Reglas de tres
 
-100 ejercicios · fácil: 35 · media: 41 · difícil: 24
+106 ejercicios · fácil: 36 · media: 46 · difícil: 24
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1201,3 +1201,75 @@ Un grifo llena un depósito en 15 h y otro en 10 h. ¿Cuánto tardan abriendo lo
 - D) 5 h
 
 **Respuesta: A.** Suma lo que hace cada uno en una hora: 1/15 + 1/10 = 25/150 ⇒ tardan 150/25 = 6. Atajo: producto ÷ suma.
+
+## 530b803c71 · media · compuesta
+*Test 036 (2026-12-02), ejercicio 5*
+
+3 máquinas fabrican 216 piezas en 8 horas. ¿Cuántas piezas fabrican 2 máquinas en 3 horas?
+
+- A) 59
+- B) 81
+- C) 144
+- D) 54
+
+**Respuesta: D.** Piezas por máquina y hora: 216 ÷ (3×8) = 9. Luego 2×3×9 = 54.
+
+## 1856572558 · media · compuesta
+*Test 036 (2026-12-02), ejercicio 16*
+
+2 máquinas fabrican 24 piezas en 2 horas. ¿Cuántas piezas fabrican 5 máquinas en 4 horas?
+
+- A) 120
+- B) 60
+- C) 48
+- D) 130
+
+**Respuesta: A.** Piezas por máquina y hora: 24 ÷ (2×2) = 6. Luego 5×4×6 = 120.
+
+## 8786f69ddb · fácil · directa
+*Test 036 (2026-12-02), ejercicio 19*
+
+En un mapa, 4 cm equivalen a 6 km. ¿A cuántos km equivalen 15 cm?
+
+- A) 17 km
+- B) 23,5 km
+- C) 12 km
+- D) 22,5 km
+
+**Respuesta: D.** Busca el valor de una unidad: 6 ÷ 4 = 1,5; luego ×15. No sumes la diferencia (11) al resultado.
+
+## 66ab21eec4 · media · compuesta
+*Test 036 (2026-12-02), ejercicio 23*
+
+5 máquinas fabrican 40 piezas en 4 horas. ¿Cuántas piezas fabrican 2 máquinas en 7 horas?
+
+- A) 29
+- B) 16
+- C) 28
+- D) 70
+
+**Respuesta: C.** Piezas por máquina y hora: 40 ÷ (5×4) = 2. Luego 2×7×2 = 28.
+
+## 82fec0ad63 · media · inversa
+*Test 036 (2026-12-02), ejercicio 24*
+
+8 bombas vacían una piscina en 8 horas. ¿Cuántas horas tardarían 32 bombas?
+
+- A) 3 horas
+- B) 4 horas
+- C) 32 horas
+- D) 2 horas
+
+**Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 8 = 64; 64 ÷ 32 = 2.
+
+## fc6d96fb48 · media · inversa
+*Test 036 (2026-12-02), ejercicio 28*
+
+3 bombas vacían una piscina en 8 horas. ¿Cuántas horas tardarían 4 bombas?
+
+- A) 1 horas
+- B) 6 horas
+- C) 11 horas
+- D) 9 horas
+
+**Respuesta: B.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 3 × 8 = 24; 24 ÷ 4 = 6.

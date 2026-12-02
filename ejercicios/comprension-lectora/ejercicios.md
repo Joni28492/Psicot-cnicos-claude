@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-19 ejercicios · fácil: 4 · media: 4 · difícil: 11
+21 ejercicios · fácil: 5 · media: 5 · difícil: 11
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -311,3 +311,39 @@ Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plant
 - D) martes
 
 **Respuesta: C.** Junta: lunes 20 de mayo. +45 días = 4 de julio; +15 días = 19 de julio, que cae en viernes.
+
+## cbd2ae1901 · fácil · orden
+*Test 036 (2026-12-02), ejercicio 10*
+
+> En la carrera popular del barrio participaron cuatro amigos, y la organización anotó el orden en que cruzó cada uno la línea de meta. Se trata de Hugo, Lucía, Luis y Raúl.
+
+> Luis llegó después de Raúl. Lucía llegó justo antes de Luis.
+
+> Hugo cerró la fila. Nadie abandonó y no hubo ningún empate.
+
+¿Quién ocupó la segunda posición?
+
+- A) Raúl
+- B) Hugo
+- C) Lucía
+- D) Luis
+
+**Respuesta: C.** Encadena las pistas hasta ordenar a todos: Raúl → Lucía → Luis → Hugo. La segunda posición es la de Lucía.
+
+## 36e0050cae · media · condicional
+*Test 036 (2026-12-02), ejercicio 14*
+
+> Una nota de la concejalía de carreteras explica cómo actúa el servicio de nieve.
+
+> Según el documento, si la nevada supera los 20 cm, entonces se cierra el puerto de montaña. Además, siempre que se cierra el puerto de montaña, se suspenden las clases en el valle. No se menciona ninguna otra circunstancia que lleve a esos resultados.
+
+> En la última revisión se constató lo siguiente: no se suspenden las clases en el valle.
+
+A partir de lo anterior, ¿qué se puede afirmar con seguridad?
+
+- A) La nevada supera los 20 cm
+- B) La nevada no supera los 20 cm
+- C) Se cierra el puerto de montaña
+- D) La nevada supera los 20 cm y no se cierra el puerto de montaña
+
+**Respuesta: B.** Si la nevada supera los 20 cm, entonces se suspenden las clases en el valle (por la cadena). Como no se suspenden las clases en el valle, no puede haber ocurrido que la nevada supera los 20 cm: la nevada no supera los 20 cm.
