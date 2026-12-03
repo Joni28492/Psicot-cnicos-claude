@@ -1,6 +1,6 @@
 # Problemas
 
-154 ejercicios · fácil: 53 · media: 68 · difícil: 33
+162 ejercicios · fácil: 56 · media: 71 · difícil: 35
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -1849,3 +1849,99 @@ x/2 + x/3 = 30. ¿Cuánto vale x?
 - D) 72
 
 **Respuesta: B.** x/2 + x/3 = 5x/6 = 30 ⇒ x = 30×6/5 = 36.
+
+## 596bf08105 · fácil · mas_que
+*Test 037 (2026-12-03), ejercicio 4*
+
+Marta tiene 12 años más que Pablo, y entre los dos suman 34. ¿Cuántos tiene Pablo?
+
+- A) 5
+- B) 17
+- C) 22
+- D) 11
+
+**Respuesta: D.** Quita la diferencia al total: 34 − 12 = 22, a medias = 11 (el menor). El mayor es 11 + 12 = 23.
+
+## 84bb3cbe8d · fácil · mas_que
+*Test 037 (2026-12-03), ejercicio 5*
+
+Juan tiene 8 libros más que Sara, y entre los dos suman 72. ¿Cuántos tiene Juan?
+
+- A) 36
+- B) 44
+- C) 40
+- D) 64
+
+**Respuesta: C.** Quita la diferencia al total: 72 − 8 = 64, a medias = 32 (el menor). El mayor es 32 + 8 = 40.
+
+## ccbe3225f9 · media · ecuacion
+*Test 037 (2026-12-03), ejercicio 7*
+
+x/2 + x/3 = 30. ¿Cuánto vale x?
+
+- A) 34
+- B) 36
+- C) 33
+- D) 37
+
+**Respuesta: B.** x/2 + x/3 = 5x/6 = 30 ⇒ x = 30×6/5 = 36.
+
+## f98bc96a44 · media · veces
+*Test 037 (2026-12-03), ejercicio 14*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 24. ¿Cuántos años tiene el padre?
+
+- A) 12
+- B) 16
+- C) 22
+- D) 8
+
+**Respuesta: B.** El total son 2+1 = 3 partes iguales: 24 ÷ 3 = 8 (hijo). Padre: 2×8 = 16.
+
+## 630f76a85c · media · combinatoria
+*Test 037 (2026-12-03), ejercicio 15*
+
+¿Cuántos números de tres cifras distintas se pueden formar con los dígitos 1, 2, 3, 4 y 5?
+
+- A) 15
+- B) 60
+- C) 120
+- D) 125
+
+**Respuesta: B.** 5 opciones para la primera cifra, 4 para la segunda y 3 para la tercera: 5×4×3 = 60.
+
+## ab7a0d0233 · difícil · encuentro
+*Test 037 (2026-12-03), ejercicio 21*
+
+Dos trenes salen a la vez de dos ciudades separadas 240 km y avanzan el uno hacia el otro a 70 y 50 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 3 h
+- B) 7 h
+- C) 4 h
+- D) 2 h
+
+**Respuesta: D.** Se acercan a 70+50 = 120 km/h: 240 ÷ 120 = 2 h.
+
+## f8e27138de · fácil · mas_que
+*Test 037 (2026-12-03), ejercicio 22*
+
+Marta tiene 12 años más que Pablo, y entre los dos suman 80. ¿Cuántos tiene Pablo?
+
+- A) 40
+- B) 28
+- C) 34
+- D) 68
+
+**Respuesta: C.** Quita la diferencia al total: 80 − 12 = 68, a medias = 34 (el menor). El mayor es 34 + 12 = 46.
+
+## 06458efdf9 · difícil · edades
+*Test 037 (2026-12-03), ejercicio 26*
+
+Ahora una madre tiene 5 veces la edad de su hija. Dentro de 10 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 10
+- B) 5
+- C) 20
+- D) 50
+
+**Respuesta: A.** Con x = edad de la hija: 5x + 10 = 3(x + 10) ⇒ 2x = 20 ⇒ x = 10. Comprobación: madre 50, dentro de 10 años 60 = 3×20.

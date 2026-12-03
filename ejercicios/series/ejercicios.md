@@ -1,6 +1,6 @@
 # Series
 
-124 ejercicios · fácil: 37 · media: 65 · difícil: 22
+132 ejercicios · fácil: 38 · media: 69 · difícil: 25
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -1737,3 +1737,115 @@
 - D) M
 
 **Respuesta: C.** Son dos series entrelazadas: posiciones impares +1 y pares +3. Falta la de las pares. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 90b59eac42 · difícil · num_primos_o_triangulares
+*Test 037 (2026-12-03), ejercicio 2*
+
+¿Qué número continúa la serie?
+
+**10, 15, 21, 28, 36, ?**
+
+- A) 44
+- B) 45
+- C) 48
+- D) 50
+
+**Respuesta: B.** Números triangulares: se suma 1 más cada vez a la diferencia anterior (n·(n+1)/2).
+
+## 68af969b0e · media · num_creciente
+*Test 037 (2026-12-03), ejercicio 3*
+
+¿Qué número continúa la serie?
+
+**15, 16, 19, 24, 31, ?**
+
+- A) 40
+- B) 38
+- C) 41
+- D) 42
+
+**Respuesta: A.** Las diferencias son 1, 3, 5, 7… y crecen 2 cada vez: la siguiente es +9.
+
+## 1fb5276c4d · media · num_creciente
+*Test 037 (2026-12-03), ejercicio 13*
+
+¿Qué número continúa la serie?
+
+**14, 15, 19, 26, 36, ?**
+
+- A) 46
+- B) 44
+- C) 52
+- D) 49
+
+**Respuesta: D.** Las diferencias son 1, 4, 7, 10… y crecen 3 cada vez: la siguiente es +13.
+
+## cc9988577f · media · letras_alternas
+*Test 037 (2026-12-03), ejercicio 24*
+
+¿Qué letra continúa la serie?
+
+**H, I, K, K, N, M, P, ?**
+
+- A) P
+- B) Ñ
+- C) S
+- D) O
+
+**Respuesta: B.** Son dos series entrelazadas: posiciones impares +3 y pares +2. Falta la de las pares. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## d001110564 · difícil · num_operaciones
+*Test 037 (2026-12-03), ejercicio 25*
+
+¿Qué número continúa la serie?
+
+**6, 13, 27, 55, 111, ?**
+
+- A) 167
+- B) 225
+- C) 222
+- D) 223
+
+**Respuesta: D.** Cada término = anterior ×2 +1.
+
+## 457ebbea81 · fácil · num_geometrica
+*Test 037 (2026-12-03), ejercicio 27*
+
+¿Qué número continúa la serie?
+
+**3, 6, 12, 24, 48, ?**
+
+- A) 96
+- B) 101
+- C) 94
+- D) 72
+
+**Respuesta: A.** Cada término se multiplica por 2.
+
+## e9f4ef8af8 · difícil · num_operaciones
+*Test 037 (2026-12-03), ejercicio 28*
+
+¿Qué número continúa la serie?
+
+**5, 9, 17, 33, 65, ?**
+
+- A) 130
+- B) 97
+- C) 127
+- D) 129
+
+**Respuesta: D.** Cada término = anterior ×2 -1.
+
+## f3bc455378 · media · letra_numero
+*Test 037 (2026-12-03), ejercicio 29*
+
+¿Qué término continúa la serie?
+
+**L2, Ñ4, Q6, T8, W10, ?**
+
+- A) Z12
+- B) A12
+- C) Z13
+- D) W12
+
+**Respuesta: A.** Dos reglas independientes: las letras avanzan 3 y los números hacen +2. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).

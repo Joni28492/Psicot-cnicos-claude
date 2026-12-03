@@ -544,5 +544,33 @@
   "truco": "Si la nevada supera los 20 cm, entonces se suspenden las clases en el valle (por la cadena). Como no se suspenden las clases en el valle, no puede haber ocurrido que la nevada supera los 20 cm: la nevada no supera los 20 cm.",
   "imagen": null,
   "tiempo": 60
+ },
+ {
+  "id": "dc6b89161d",
+  "test": "psicotecnico_037_dificil.pdf",
+  "numero": 37,
+  "fecha": "2026-12-03",
+  "modo": "diario",
+  "n": 1,
+  "subtipo": "orden",
+  "dificultad": "dificil",
+  "enunciado": "¿Quién ocupó la segunda posición?",
+  "texto": [
+   "En la carrera popular del barrio participaron cinco amigos, y la organización anotó el orden en que cruzó cada uno la línea de meta. Se trata de Elena, Lucía, Luis, Marta y Sara.",
+   "Lucía llegó después de Sara. Elena llegó justo después de Luis. Marta llegó después de Luis. Elena llegó antes que Lucía.",
+   "Marta llegó antes que Lucía. Elena llegó antes que Marta. Marta llegó justo después de Sara. Nadie abandonó y no hubo ningún empate."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "Sara",
+   "Elena",
+   "Lucía",
+   "Luis"
+  ],
+  "correcta": "B",
+  "truco": "Encadena las pistas hasta ordenar a todos: Luis → Elena → Sara → Marta → Lucía. La segunda posición es la de Elena.",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

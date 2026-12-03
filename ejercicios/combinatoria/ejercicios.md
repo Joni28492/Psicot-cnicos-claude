@@ -1,6 +1,6 @@
 # Combinatoria
 
-104 ejercicios · fácil: 34 · media: 50 · difícil: 20
+110 ejercicios · fácil: 38 · media: 51 · difícil: 21
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1249,3 +1249,75 @@ Con 6 libros distintos se llenan 3 huecos de una estantería, uno por hueco. ¿D
 - D) 35
 
 **Respuesta: D.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.
+
+## 4b6d050ab0 · fácil · variaciones
+*Test 037 (2026-12-03), ejercicio 11*
+
+Hay 4 espacios y cada uno se rellena con uno de 4 elementos distintos, pudiendo repetirse. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 256
+- B) 16
+- C) 24
+- D) 1
+
+**Respuesta: A.** Cada espacio tiene 4 opciones, que se repiten: 4×4×4×4 = 4^4 = 256.
+
+## 99360e0b8c · fácil · permutaciones
+*Test 037 (2026-12-03), ejercicio 16*
+
+¿De cuántas formas se pueden ordenar 6 libros distintos en una estantería?
+
+- A) 720
+- B) 36
+- C) 120
+- D) 360
+
+**Respuesta: A.** Se usan todos y el orden importa: 6! = 6×5×4×3×2×1 = 720.
+
+## dc08d4e109 · media · combinaciones
+*Test 037 (2026-12-03), ejercicio 17*
+
+¿Cuántos tríos distintos se pueden formar con 8 amigos?
+
+- A) 56
+- B) 24
+- C) 512
+- D) 336
+
+**Respuesta: A.** El orden no importa: 8×7×6 ÷ 3! = 336 ÷ 6 = 56.
+
+## 84c35aa0a5 · fácil · variaciones
+*Test 037 (2026-12-03), ejercicio 18*
+
+Hay 3 espacios y cada uno se rellena con uno de 4 elementos distintos, pudiendo repetirse. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 4
+- B) 12
+- C) 24
+- D) 64
+
+**Respuesta: D.** Cada espacio tiene 4 opciones, que se repiten: 4×4×4 = 4^3 = 64.
+
+## 74bc131823 · difícil · permutaciones
+*Test 037 (2026-12-03), ejercicio 19*
+
+4 amigos se sientan en una fila de 4 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?
+
+- A) 4
+- B) 12
+- C) 24
+- D) 6
+
+**Respuesta: B.** Ana y Luis forman un bloque: 3 elementos → 3! = 6, y el bloque se puede dar la vuelta (×2): 12.
+
+## 637d746c7e · fácil · variaciones
+*Test 037 (2026-12-03), ejercicio 20*
+
+Se pintan 2 casillas en fila con uno de 3 colores, pudiendo repetir colores. ¿Cuántas formas hay?
+
+- A) 6
+- B) 9
+- C) 4
+- D) 3
+
+**Respuesta: B.** Cada espacio tiene 3 opciones, que se repiten: 3×3 = 3^2 = 9.

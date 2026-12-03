@@ -1,6 +1,6 @@
 # Porcentajes
 
-111 ejercicios · fácil: 32 · media: 66 · difícil: 13
+117 ejercicios · fácil: 32 · media: 71 · difícil: 14
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1333,3 +1333,75 @@ El 30% de un número es 45. ¿Cuál es el número?
 - D) 150
 
 **Respuesta: D.** 30% = 3/10: 45 son 3 partes de 10. Una parte = 15; el total = 150.
+
+## 257277a09a · difícil · porcentaje_de_porcentaje
+*Test 037 (2026-12-03), ejercicio 6*
+
+En una clase de 100 alumnos, el 50% son chicas y de ellas el 10% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 60
+- B) 15
+- C) 50
+- D) 5
+
+**Respuesta: D.** 1/2 de 100 = 50; 1/10 de eso = 5. Se multiplican las fracciones, no se suman.
+
+## 91cc3038ef · media · sube_y_baja
+*Test 037 (2026-12-03), ejercicio 8*
+
+Un precio sube un 25% y después baja un 25%. ¿Cuál es el efecto total?
+
+- A) Se queda igual
+- B) Sube un 6,25%
+- C) Baja un 6,25%
+- D) Baja un 25%
+
+**Respuesta: C.** Los porcentajes no se compensan: (1+1/4)·(1−1/4) = 1 − 1/16 ⇒ pierde 6,25%.
+
+## 16e635b565 · media · porcentaje_inverso
+*Test 037 (2026-12-03), ejercicio 9*
+
+El 62,5% de un número es 135. ¿Cuál es el número?
+
+- A) 216
+- B) 270
+- C) 81
+- D) 540
+
+**Respuesta: A.** 62,5% = 5/8: 135 son 5 partes de 8. Una parte = 27; el total = 216.
+
+## 630d498eef · media · porcentaje_inverso
+*Test 037 (2026-12-03), ejercicio 10*
+
+El 90% de un número es 117. ¿Cuál es el número?
+
+- A) 13
+- B) 234
+- C) 468
+- D) 130
+
+**Respuesta: D.** 90% = 9/10: 117 son 9 partes de 10. Una parte = 13; el total = 130.
+
+## 2ceb860ef8 · media · iva
+*Test 037 (2026-12-03), ejercicio 12*
+
+Un producto cuesta 480 € con un IVA del 20%. ¿Cuánto costaba sin IVA?
+
+- A) 382 €
+- B) 410 €
+- C) 384 €
+- D) 400 €
+
+**Respuesta: D.** El precio con IVA es el 120% del original: 480 ÷ 1,2 = 400. Restar el 20% al precio final es el error típico.
+
+## 2642557b53 · media · descuentos
+*Test 037 (2026-12-03), ejercicio 23*
+
+Una chaqueta de 400 € tiene un 25% de descuento y, sobre el nuevo precio, otro 10%. ¿Cuánto cuesta?
+
+- A) 300 €
+- B) 260 €
+- C) 274 €
+- D) 270 €
+
+**Respuesta: D.** No se suman (35%): se multiplican 75% × 90% = 67,5% del precio ⇒ 270 €.

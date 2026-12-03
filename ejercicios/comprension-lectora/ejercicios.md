@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-21 ejercicios · fácil: 5 · media: 5 · difícil: 11
+22 ejercicios · fácil: 5 · media: 5 · difícil: 12
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -347,3 +347,21 @@ A partir de lo anterior, ¿qué se puede afirmar con seguridad?
 - D) La nevada supera los 20 cm y no se cierra el puerto de montaña
 
 **Respuesta: B.** Si la nevada supera los 20 cm, entonces se suspenden las clases en el valle (por la cadena). Como no se suspenden las clases en el valle, no puede haber ocurrido que la nevada supera los 20 cm: la nevada no supera los 20 cm.
+
+## dc6b89161d · difícil · orden
+*Test 037 (2026-12-03), ejercicio 1*
+
+> En la carrera popular del barrio participaron cinco amigos, y la organización anotó el orden en que cruzó cada uno la línea de meta. Se trata de Elena, Lucía, Luis, Marta y Sara.
+
+> Lucía llegó después de Sara. Elena llegó justo después de Luis. Marta llegó después de Luis. Elena llegó antes que Lucía.
+
+> Marta llegó antes que Lucía. Elena llegó antes que Marta. Marta llegó justo después de Sara. Nadie abandonó y no hubo ningún empate.
+
+¿Quién ocupó la segunda posición?
+
+- A) Sara
+- B) Elena
+- C) Lucía
+- D) Luis
+
+**Respuesta: B.** Encadena las pistas hasta ordenar a todos: Luis → Elena → Sara → Marta → Lucía. La segunda posición es la de Elena.
