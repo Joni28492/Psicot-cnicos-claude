@@ -1,6 +1,6 @@
 # Reglas de tres
 
-106 ejercicios · fácil: 36 · media: 46 · difícil: 24
+112 ejercicios · fácil: 39 · media: 48 · difícil: 25
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1273,3 +1273,75 @@ En un mapa, 4 cm equivalen a 6 km. ¿A cuántos km equivalen 15 cm?
 - D) 9 horas
 
 **Respuesta: B.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 3 × 8 = 24; 24 ÷ 4 = 6.
+
+## 4fb98ec69c · media · inversa
+*Test 038 (2026-12-04), ejercicio 2*
+
+Con 5 cajeros se atiende la cola en 10 minutos. ¿Cuántos minutos con 2 cajeros?
+
+- A) 24 minutos
+- B) 25 minutos
+- C) 35 minutos
+- D) 4 minutos
+
+**Respuesta: B.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 10 = 50; 50 ÷ 2 = 25.
+
+## 24e3f36509 · fácil · directa
+*Test 038 (2026-12-04), ejercicio 16*
+
+En un mapa, 6 cm equivalen a 9 km. ¿A cuántos km equivalen 3 cm?
+
+- A) 4,5 km
+- B) 18 km
+- C) 6 km
+- D) 5,5 km
+
+**Respuesta: A.** Busca el valor de una unidad: 9 ÷ 6 = 1,5; luego ×3. No sumes la diferencia (-3) al resultado.
+
+## ff531caf46 · media · compuesta
+*Test 038 (2026-12-04), ejercicio 22*
+
+6 máquinas fabrican 126 piezas en 3 horas. ¿Cuántas piezas fabrican 3 máquinas en 7 horas?
+
+- A) 149
+- B) 147
+- C) 294
+- D) 63
+
+**Respuesta: B.** Piezas por máquina y hora: 126 ÷ (6×3) = 7. Luego 3×7×7 = 147.
+
+## 7e22ac5051 · difícil · trabajo_conjunto
+*Test 038 (2026-12-04), ejercicio 27*
+
+Ana pinta una pared en 12 h y Luis en 6 h. ¿Cuánto tardan trabajando juntos?
+
+- A) 6 h
+- B) 4 h
+- C) 18 h
+- D) 9 h
+
+**Respuesta: B.** Suma lo que hace cada uno en una hora: 1/12 + 1/6 = 18/72 ⇒ tardan 72/18 = 4. Atajo: producto ÷ suma.
+
+## d6569d90e1 · fácil · directa
+*Test 038 (2026-12-04), ejercicio 28*
+
+Un coche recorre 30 km con 6 litros. ¿Cuántos km recorre con 11 litros?
+
+- A) 60 km
+- B) 55 km
+- C) 56 km
+- D) 35 km
+
+**Respuesta: B.** Busca el valor de una unidad: 30 ÷ 6 = 5; luego ×11. No sumes la diferencia (5) al resultado.
+
+## fae71f0fa3 · fácil · directa
+*Test 038 (2026-12-04), ejercicio 30*
+
+7 kg de naranjas cuestan 21 €. ¿Cuánto cuestan 8 kg?
+
+- A) 42 €
+- B) 25 €
+- C) 24 €
+- D) 22 €
+
+**Respuesta: C.** Busca el valor de una unidad: 21 ÷ 7 = 3; luego ×8. No sumes la diferencia (1) al resultado.

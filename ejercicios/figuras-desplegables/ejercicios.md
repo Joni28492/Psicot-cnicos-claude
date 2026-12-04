@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-57 ejercicios · fácil: 5 · media: 11 · difícil: 41
+61 ejercicios · fácil: 8 · media: 11 · difícil: 42
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -514,3 +514,39 @@
 ![ejercicio](img/840c8654e8.png)
 
 **Respuesta: C.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 261308631a · fácil · figura
+*Test 038 (2026-12-04), ejercicio 36*
+
+¿Qué desarrollo forma esta figura? (cubo)
+
+![ejercicio](img/261308631a.png)
+
+**Respuesta: A.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 44ad513b59 · fácil · figura
+*Test 038 (2026-12-04), ejercicio 37*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/44ad513b59.png)
+
+**Respuesta: D.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## afefe0a780 · fácil · figura
+*Test 038 (2026-12-04), ejercicio 42*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/afefe0a780.png)
+
+**Respuesta: C.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## e701a46b08 · difícil · figura
+*Test 038 (2026-12-04), ejercicio 43*
+
+¿Qué figura se forma al plegar este desarrollo? (prisma triangular)
+
+![ejercicio](img/e701a46b08.png)
+
+**Respuesta: A.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.

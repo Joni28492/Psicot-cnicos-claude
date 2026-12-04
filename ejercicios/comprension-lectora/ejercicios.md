@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-22 ejercicios · fácil: 5 · media: 5 · difícil: 12
+32 ejercicios · fácil: 6 · media: 8 · difícil: 18
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -365,3 +365,157 @@ A partir de lo anterior, ¿qué se puede afirmar con seguridad?
 - D) Luis
 
 **Respuesta: B.** Encadena las pistas hasta ordenar a todos: Luis → Elena → Sara → Marta → Lucía. La segunda posición es la de Elena.
+
+## 4ed0da58a9 · difícil · texto_largo
+*Test 038 (2026-12-04), ejercicio 6*
+
+> La Universidad Politécnica de Villarrosal, fundado en 1969, organiza su actividad en cuatro áreas: Ingeniería Civil, Arquitectura, Telecomunicaciones y Informática. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los estudiantes, y la edición de 2021 dedica un apartado extenso a explicar qué ha cambiado respecto a 2020. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2020, porque entonces se contabilizaba de otro modo.
+
+> En 2020, el área de Ingeniería Civil contaba con 80 docentes. El área de Arquitectura tenía 30 docentes menos que el área de Ingeniería Civil. El área de Telecomunicaciones tenía 10 docentes menos que el área de Ingeniería Civil. El área de Informática tenía 30 docentes menos que el área de Arquitectura. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2021, la plantilla evolucionó de forma desigual: el área de Ingeniería Civil redujo su plantilla un 10%; el área de Arquitectura redujo su plantilla un 20%; el área de Telecomunicaciones aumentó su plantilla un 20%; el área de Informática aumentó su plantilla un 20%. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2021 fue de 24 millones de euros. Su reparto fue el siguiente: el área de Ingeniería Civil recibió tres octavos, el área de Arquitectura recibió un octavo, el área de Telecomunicaciones recibió una cuarta parte, y el resto se destinó al área de Informática. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2021, medida en matrículas, el área de Ingeniería Civil alcanzó 1.008, el área de Arquitectura alcanzó 360, el área de Telecomunicaciones alcanzó 1.092, el área de Informática alcanzó 288. En conjunto, la actividad total de 2021 fue un 50% superior a la de 2020. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los docentes de nueva incorporación se ha retrasado, que el área de Arquitectura depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2023, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2021 más de 12 matrículas por cada profesional y contar con un presupuesto inferior a 9 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 2.000 estudiantes encuestados: el 60% se declaró satisfecho con la docencia y, de entre estos, el 25% la calificó de «excelente». La junta que aprobó la memoria se celebró el domingo 10 de enero de 2021; la auditoría externa comenzó 45 días después de la junta, y el informe de la auditoría se entregó 20 días después de su comienzo.
+
+¿Cuántos estudiantes la calificaron de «excelente»?
+
+- A) 1.200
+- B) 300
+- C) 500
+- D) 800
+
+**Respuesta: B.** El 25% se aplica solo a los satisfechos: 1200 × 25% = 300.
+
+## cf37102be0 · media · texto_largo
+*Test 038 (2026-12-04), ejercicio 7*
+
+*(Pregunta sobre el texto del grupo 16bd01cb, más arriba.)*
+
+¿Cuántos docentes sumaban las cuatro áreas al terminar 2021?
+
+- A) 220
+- B) 210
+- C) 218
+- D) 240
+
+**Respuesta: A.** Suma de las plantillas actualizadas: 72 + 40 + 84 + 24 = 220.
+
+## a427a57978 · media · texto_largo
+*Test 038 (2026-12-04), ejercicio 8*
+
+*(Pregunta sobre el texto del grupo 16bd01cb, más arriba.)*
+
+¿En qué fecha comenzó la auditoría externa?
+
+- A) 24 de febrero
+- B) 3 de marzo
+- C) 17 de febrero
+- D) 23 de febrero
+
+**Respuesta: A.** 10 de enero + 45 días = 24 de febrero.
+
+## 3d9d024928 · fácil · texto_largo
+*Test 038 (2026-12-04), ejercicio 9*
+
+*(Pregunta sobre el texto del grupo 16bd01cb, más arriba.)*
+
+Según el texto, ¿cuántos docentes tenía el área de Informática en 2020?
+
+- A) 24
+- B) 50
+- C) 20
+- D) 30
+
+**Respuesta: C.** Informática se define a partir de Arquitectura (50): resulta 20.
+
+## d60ab975d8 · difícil · texto_largo
+*Test 038 (2026-12-04), ejercicio 10*
+
+*(Pregunta sobre el texto del grupo 16bd01cb, más arriba.)*
+
+¿Qué área registró más actividad por cada profesional en el año?
+
+- A) Informática
+- B) Telecomunicaciones
+- C) Arquitectura
+- D) Ingeniería Civil
+
+**Respuesta: D.** Actividad ÷ plantilla actual: Ingeniería Civil 1008÷72 = 14; Arquitectura 360÷40 = 9; Telecomunicaciones 1092÷84 = 13; Informática 288÷24 = 12.
+
+## 50eb6d4ac1 · difícil · texto_largo
+*Test 038 (2026-12-04), ejercicio 11*
+
+*(Pregunta sobre el texto del grupo 16bd01cb, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es FALSA según el texto?
+
+- A) La memoria atribuye el aumento de actividad a la contratación de más personal.
+- B) La dirección prevé revisar el criterio de refuerzo en 2023, no antes.
+- C) Un cambio de criterio de refuerzo debe comunicarse a las áreas con seis meses de antelación.
+- D) Ninguna de las áreas mantuvo su plantilla igual en 2021.
+
+**Respuesta: A.** Las otras tres se comprueban con las cifras del texto; la falsa es: «La memoria atribuye el aumento de actividad a la contratación de más personal.»
+
+## b5782c185e · difícil · texto_largo
+*Test 038 (2026-12-04), ejercicio 12*
+
+*(Pregunta sobre el texto del grupo 16bd01cb, más arriba.)*
+
+¿Cuántas matrículas se registraron en total en 2020?
+
+- A) 1.832
+- B) 2.748
+- C) 2.698
+- D) 1.374
+
+**Respuesta: A.** El total de 2021 (2.748) es un 50% mayor que el anterior: 2.748 ÷ 1.5 = 1.832.
+
+## f5e800aaba · difícil · texto_largo
+*Test 038 (2026-12-04), ejercicio 13*
+
+*(Pregunta sobre el texto del grupo 16bd01cb, más arriba.)*
+
+¿Qué área aumentó más su plantilla en número de personas (no en porcentaje) durante el año?
+
+- A) Informática
+- B) Arquitectura
+- C) Telecomunicaciones
+- D) Ingeniería Civil
+
+**Respuesta: C.** Diferencia de plantilla: Ingeniería Civil -8; Arquitectura -10; Telecomunicaciones +14; Informática +4. El mayor aumento es el de Telecomunicaciones.
+
+## 8639e195d6 · media · texto_largo
+*Test 038 (2026-12-04), ejercicio 14*
+
+*(Pregunta sobre el texto del grupo 16bd01cb, más arriba.)*
+
+¿Cuántos docentes tenía el área de Informática al terminar 2021?
+
+- A) 16
+- B) 34
+- C) 24
+- D) 20
+
+**Respuesta: C.** En 2020 tenía 20 y su plantilla varió un +20%: 24.
+
+## 9adf6d5fbf · difícil · texto_largo
+*Test 038 (2026-12-04), ejercicio 15*
+
+*(Pregunta sobre el texto del grupo 16bd01cb, más arriba.)*
+
+Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plantilla?
+
+- A) Informática
+- B) Telecomunicaciones
+- C) Ingeniería Civil
+- D) Arquitectura
+
+**Respuesta: B.** Hay que cumplir las dos condiciones: más de 12 por profesional y menos de 9 millones. Ingeniería Civil: 14 y 9 M€; Arquitectura: 9 y 3 M€; Telecomunicaciones: 13 y 6 M€; Informática: 12 y 6 M€. Solo las cumple Telecomunicaciones.

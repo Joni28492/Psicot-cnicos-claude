@@ -1280,5 +1280,101 @@
   "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
   "imagen": "img/840c8654e8.png",
   "tiempo": 30
+ },
+ {
+  "id": "261308631a",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 36,
+  "subtipo": "figura",
+  "dificultad": "facil",
+  "enunciado": "¿Qué desarrollo forma esta figura? (cubo)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.",
+  "imagen": "img/261308631a.png",
+  "tiempo": 30
+ },
+ {
+  "id": "44ad513b59",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 37,
+  "subtipo": "figura",
+  "dificultad": "facil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (cubo)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "D",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/44ad513b59.png",
+  "tiempo": 30
+ },
+ {
+  "id": "afefe0a780",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 42,
+  "subtipo": "figura",
+  "dificultad": "facil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (cubo)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/afefe0a780.png",
+  "tiempo": 30
+ },
+ {
+  "id": "e701a46b08",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 43,
+  "subtipo": "figura",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (prisma triangular)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/e701a46b08.png",
+  "tiempo": 30
  }
 ]

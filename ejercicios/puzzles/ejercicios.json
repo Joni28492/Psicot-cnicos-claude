@@ -382,5 +382,101 @@
   "truco": "Coloca cada pieza suelta donde encaje (la 1 en la fila 1, columna 3). El hueco que queda es el de la fila 1, columna 1: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba plano, la derecha entrante, abajo entrante, la izquierda plano.",
   "imagen": "img/66b2fd2c6d.png",
   "tiempo": 40
+ },
+ {
+  "id": "332d953e90",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 35,
+  "subtipo": "puzzle_sueltas",
+  "dificultad": "media",
+  "enunciado": "Puzzle de 3×3. En el puzzle faltan 2 piezas. Coloca las 1 pieza suelta y elige la pieza que falta por colocar.",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Coloca cada pieza suelta donde encaje (la 1 en la fila 3, columna 3). El hueco que queda es el de la fila 3, columna 1: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba saliente, la derecha entrante, abajo plano, la izquierda plano.",
+  "imagen": "img/332d953e90.png",
+  "tiempo": 40
+ },
+ {
+  "id": "ed0bff2729",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 40,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "facil",
+  "enunciado": "Puzzle de 2×3. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "El hueco está en la fila 2, columna 1. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba entrante, la derecha saliente, abajo plano, la izquierda plano.",
+  "imagen": "img/ed0bff2729.png",
+  "tiempo": 40
+ },
+ {
+  "id": "116a5dd154",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 45,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "media",
+  "enunciado": "Puzzle de 4×4. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "D",
+  "truco": "El hueco está en la fila 4, columna 1. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba entrante, la derecha saliente, abajo plano, la izquierda plano.",
+  "imagen": "img/116a5dd154.png",
+  "tiempo": 40
+ },
+ {
+  "id": "85d47e7e72",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 46,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "media",
+  "enunciado": "Puzzle de 3×3. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "El hueco está en la fila 3, columna 3. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba entrante, la derecha plano, abajo plano, la izquierda saliente.",
+  "imagen": "img/85d47e7e72.png",
+  "tiempo": 40
  }
 ]

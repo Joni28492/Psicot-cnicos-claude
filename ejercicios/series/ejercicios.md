@@ -1,6 +1,6 @@
 # Series
 
-132 ejercicios · fácil: 38 · media: 69 · difícil: 25
+140 ejercicios · fácil: 39 · media: 75 · difícil: 26
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -1849,3 +1849,115 @@
 - D) W12
 
 **Respuesta: A.** Dos reglas independientes: las letras avanzan 3 y los números hacen +2. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 5426aaaa21 · media · num_creciente
+*Test 038 (2026-12-04), ejercicio 4*
+
+¿Qué número continúa la serie?
+
+**6, 8, 12, 18, 26, ?**
+
+- A) 36
+- B) 26
+- C) 31
+- D) 34
+
+**Respuesta: A.** Las diferencias son 2, 4, 6, 8… y crecen 2 cada vez: la siguiente es +10.
+
+## 0b0eb8ae09 · media · letras_alternas
+*Test 038 (2026-12-04), ejercicio 5*
+
+¿Qué letra continúa la serie?
+
+**E, D, G, C, I, B, K, ?**
+
+- A) A
+- B) M
+- C) Z
+- D) D
+
+**Respuesta: A.** Son dos series entrelazadas: posiciones impares +2 y pares -1. Falta la de las pares.
+
+## a7d349da57 · fácil · num_aritmetica
+*Test 038 (2026-12-04), ejercicio 17*
+
+¿Qué número continúa la serie?
+
+**18, 24, 30, 36, 42, ?**
+
+- A) 48
+- B) 51
+- C) 47
+- D) 49
+
+**Respuesta: A.** Suma constante: +6 en cada paso.
+
+## fa9cb5b3d7 · media · num_alternas
+*Test 038 (2026-12-04), ejercicio 18*
+
+¿Qué número continúa la serie?
+
+**15, 59, 19, 65, 23, 71, 27, ?**
+
+- A) 77
+- B) 31
+- C) 78
+- D) 72
+
+**Respuesta: A.** Dos series entrelazadas: lugares impares +4, lugares pares +6. Toca un lugar par: 71 +6 = 77.
+
+## e4ab135c76 · difícil · num_primos_o_triangulares
+*Test 038 (2026-12-04), ejercicio 21*
+
+¿Qué número continúa la serie?
+
+**6, 10, 15, 21, 28, ?**
+
+- A) 36
+- B) 35
+- C) 39
+- D) 37
+
+**Respuesta: A.** Números triangulares: se suma 1 más cada vez a la diferencia anterior (n·(n+1)/2).
+
+## 42ba729593 · media · num_creciente
+*Test 038 (2026-12-04), ejercicio 31*
+
+¿Qué número continúa la serie?
+
+**2, 5, 10, 17, 26, ?**
+
+- A) 37
+- B) 74
+- C) 35
+- D) 42
+
+**Respuesta: A.** Las diferencias son 3, 5, 7, 9… y crecen 2 cada vez: la siguiente es +11.
+
+## 421e0a27a3 · media · num_creciente
+*Test 038 (2026-12-04), ejercicio 33*
+
+¿Qué número continúa la serie?
+
+**10, 13, 18, 25, 34, ?**
+
+- A) 46
+- B) 43
+- C) 45
+- D) 90
+
+**Respuesta: C.** Las diferencias son 3, 5, 7, 9… y crecen 2 cada vez: la siguiente es +11.
+
+## 0826c00672 · media · num_fibonacci
+*Test 038 (2026-12-04), ejercicio 34*
+
+¿Qué número continúa la serie?
+
+**5, 3, 8, 11, 19, ?**
+
+- A) 25
+- B) 27
+- C) 31
+- D) 30
+
+**Respuesta: D.** Cada término es la suma de los dos anteriores.

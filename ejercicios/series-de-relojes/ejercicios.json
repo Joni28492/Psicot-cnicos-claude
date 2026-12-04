@@ -1504,5 +1504,101 @@
   "truco": "La tarta tiene 12 sectores. En cada paso el bloque relleno gira 2 sectores a la izquierda y gana 1 sector relleno.",
   "imagen": "img/c40b1ab03f.png",
   "tiempo": 30
+ },
+ {
+  "id": "6d42842df0",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 38,
+  "subtipo": "puntos",
+  "dificultad": "media",
+  "enunciado": "¿Qué círculo continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Hay 8 posiciones. El punto negro se mueve 3 posiciones en sentido horario y el punto blanco 1 posición en sentido horario en cada paso.",
+  "imagen": "img/6d42842df0.png",
+  "tiempo": 30
+ },
+ {
+  "id": "c90420e409",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 39,
+  "subtipo": "reloj",
+  "dificultad": "media",
+  "enunciado": "¿Qué reloj continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Sigue cada aguja por separado: la corta y gruesa retrocede 3 horas en cada reloj y la larga y fina avanza 4 horas (cada marca es una hora del reloj).",
+  "imagen": "img/c90420e409.png",
+  "tiempo": 30
+ },
+ {
+  "id": "c5ecc70b7b",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 41,
+  "subtipo": "puntos",
+  "dificultad": "media",
+  "enunciado": "¿Qué círculo continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Hay 12 posiciones. El punto negro se mueve 2 posiciones en sentido horario y el punto blanco 1 posición en sentido antihorario en cada paso.",
+  "imagen": "img/c5ecc70b7b.png",
+  "tiempo": 30
+ },
+ {
+  "id": "b27319759e",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 44,
+  "subtipo": "reloj",
+  "dificultad": "media",
+  "enunciado": "¿Qué reloj continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Sigue cada aguja por separado: la corta y gruesa avanza 2 horas en cada reloj y la larga y fina retrocede 2 horas (cada marca es una hora del reloj).",
+  "imagen": "img/b27319759e.png",
+  "tiempo": 30
  }
 ]

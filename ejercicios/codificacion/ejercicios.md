@@ -1,6 +1,6 @@
 # Codificación
 
-85 ejercicios · fácil: 33 · media: 40 · difícil: 12
+90 ejercicios · fácil: 34 · media: 43 · difícil: 13
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1021,3 +1021,63 @@ En un código, DOCS = 8297 y PMCD = 6598. Con el mismo código, ¿cómo se escri
 - D) 2661
 
 **Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: C=9, D=8, M=5, O=2, P=6, S=7.
+
+## 65b61e75a3 · media · digitos
+*Test 038 (2026-12-04), ejercicio 1*
+
+En un código, GNSA = 4271 y GEDA = 4531. Con el mismo código, ¿cómo se escribe NESG?
+
+- A) 2575
+- B) 5274
+- C) 2574
+- D) 4752
+
+**Respuesta: C.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: A=1, D=3, E=5, G=4, N=2, S=7.
+
+## d807a53f52 · media · vocales
+*Test 038 (2026-12-04), ejercicio 23*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe CIUDAD?
+
+- A) C35D1D
+- B) D1D53C
+- C) 351
+- D) C31D5D
+
+**Respuesta: A.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 756f4bb5fd · fácil · cesar
+*Test 038 (2026-12-04), ejercicio 24*
+
+En un código, OJO se escribe ÑIÑ. Con el mismo código, ¿cómo se escribe OSO?
+
+- A) ÑRÑ
+- B) OSO
+- C) NQN
+- D) NRN
+
+**Respuesta: A.** Cada letra se desplaza -1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 9b6e5bc0d9 · media · espejo
+*Test 038 (2026-12-04), ejercicio 25*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe LUNA?
+
+- A) ZNFO
+- B) PGÑA
+- C) OFMZ
+- D) OFNZ
+
+**Respuesta: D.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## d62cd5b229 · difícil · renombrar
+*Test 038 (2026-12-04), ejercicio 29*
+
+Llamamos azul al rojo, negro al azul y rojo al negro. Con esos nombres, ¿de qué color es el carbón?
+
+- A) azul
+- B) rojo
+- C) verde
+- D) amarillo
+
+**Respuesta: B.** El carbón es negro de verdad, y a ese color ahora lo llamamos rojo.

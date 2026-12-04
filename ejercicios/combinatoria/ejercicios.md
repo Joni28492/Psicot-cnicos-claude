@@ -1,6 +1,6 @@
 # Combinatoria
 
-110 ejercicios · fácil: 38 · media: 51 · difícil: 21
+114 ejercicios · fácil: 40 · media: 53 · difícil: 21
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1321,3 +1321,51 @@ Se pintan 2 casillas en fila con uno de 3 colores, pudiendo repetir colores. ¿C
 - D) 3
 
 **Respuesta: B.** Cada espacio tiene 3 opciones, que se repiten: 3×3 = 3^2 = 9.
+
+## d01d7fcf0a · fácil · variaciones
+*Test 038 (2026-12-04), ejercicio 3*
+
+Una cerradura tiene 3 ruedas y cada una tiene las cifras de 1 a 7. ¿Cuántas combinaciones distintas hay?
+
+- A) 210
+- B) 21
+- C) 35
+- D) 343
+
+**Respuesta: D.** Cada espacio tiene 7 opciones, que se repiten: 7×7×7 = 7^3 = 343.
+
+## dfb55241f1 · media · combinaciones
+*Test 038 (2026-12-04), ejercicio 20*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 6 puntos de un círculo de 3 en 3?
+
+- A) 18
+- B) 216
+- C) 20
+- D) 120
+
+**Respuesta: C.** El orden no importa: 6×5×4 ÷ 3! = 120 ÷ 6 = 20.
+
+## 71d1d2f381 · fácil · permutaciones
+*Test 038 (2026-12-04), ejercicio 26*
+
+¿De cuántas formas se pueden ordenar 5 libros distintos en una estantería?
+
+- A) 60
+- B) 24
+- C) 120
+- D) 25
+
+**Respuesta: C.** Se usan todos y el orden importa: 5! = 5×4×3×2×1 = 120.
+
+## 10b9c602af · media · combinaciones
+*Test 038 (2026-12-04), ejercicio 32*
+
+De un grupo de 8 agentes hay que elegir 3 para una patrulla. ¿Cuántas patrullas distintas se pueden formar?
+
+- A) 24
+- B) 336
+- C) 512
+- D) 56
+
+**Respuesta: D.** El orden no importa: 8×7×6 ÷ 3! = 336 ÷ 6 = 56.

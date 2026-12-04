@@ -2464,5 +2464,101 @@
   "truco": "Cada espacio tiene 3 opciones, que se repiten: 3×3 = 3^2 = 9.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "d01d7fcf0a",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 3,
+  "subtipo": "variaciones",
+  "dificultad": "facil",
+  "enunciado": "Una cerradura tiene 3 ruedas y cada una tiene las cifras de 1 a 7. ¿Cuántas combinaciones distintas hay?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "210",
+   "21",
+   "35",
+   "343"
+  ],
+  "correcta": "D",
+  "truco": "Cada espacio tiene 7 opciones, que se repiten: 7×7×7 = 7^3 = 343.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "dfb55241f1",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 20,
+  "subtipo": "combinaciones",
+  "dificultad": "media",
+  "enunciado": "¿Cuántos triángulos distintos se pueden dibujar uniendo 6 puntos de un círculo de 3 en 3?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "18",
+   "216",
+   "20",
+   "120"
+  ],
+  "correcta": "C",
+  "truco": "El orden no importa: 6×5×4 ÷ 3! = 120 ÷ 6 = 20.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "71d1d2f381",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 26,
+  "subtipo": "permutaciones",
+  "dificultad": "facil",
+  "enunciado": "¿De cuántas formas se pueden ordenar 5 libros distintos en una estantería?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "60",
+   "24",
+   "120",
+   "25"
+  ],
+  "correcta": "C",
+  "truco": "Se usan todos y el orden importa: 5! = 5×4×3×2×1 = 120.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "10b9c602af",
+  "test": "psicotecnico_038_media.pdf",
+  "numero": 38,
+  "fecha": "2026-12-04",
+  "modo": "diario",
+  "n": 32,
+  "subtipo": "combinaciones",
+  "dificultad": "media",
+  "enunciado": "De un grupo de 8 agentes hay que elegir 3 para una patrulla. ¿Cuántas patrullas distintas se pueden formar?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "24",
+   "336",
+   "512",
+   "56"
+  ],
+  "correcta": "D",
+  "truco": "El orden no importa: 8×7×6 ÷ 3! = 336 ÷ 6 = 56.",
+  "imagen": null,
+  "tiempo": 20
  }
 ]
