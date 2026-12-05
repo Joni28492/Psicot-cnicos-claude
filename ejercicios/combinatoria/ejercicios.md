@@ -1,6 +1,6 @@
 # Combinatoria
 
-114 ejercicios · fácil: 40 · media: 53 · difícil: 21
+135 ejercicios · fácil: 47 · media: 60 · difícil: 28
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1369,3 +1369,255 @@ De un grupo de 8 agentes hay que elegir 3 para una patrulla. ¿Cuántas patrulla
 - D) 56
 
 **Respuesta: D.** El orden no importa: 8×7×6 ÷ 3! = 336 ÷ 6 = 56.
+
+## 0187f4816d · fácil · permutaciones
+*Test 039 (2026-12-05), ejercicio 1*
+
+¿De cuántas formas se pueden aparcar 6 coches distintos en 6 plazas contiguas?
+
+- A) 720
+- B) 360
+- C) 36
+- D) 120
+
+**Respuesta: A.** Se usan todos y el orden importa: 6! = 6×5×4×3×2×1 = 720.
+
+## 20db54a502 · fácil · variaciones
+*Test 039 (2026-12-05), ejercicio 2*
+
+Una cerradura tiene 4 ruedas y cada una tiene las cifras de 1 a 3. ¿Cuántas combinaciones distintas hay?
+
+- A) 16
+- B) 81
+- C) 12
+- D) 91
+
+**Respuesta: B.** Cada espacio tiene 3 opciones, que se repiten: 3×3×3×3 = 3^4 = 81.
+
+## eb87131899 · fácil · combinaciones
+*Test 039 (2026-12-05), ejercicio 3*
+
+Se quieren trazar rectas que unan 7 puntos de un círculo, tomados de dos en dos. ¿Cuántas rectas salen (sin tres puntos alineados)?
+
+- A) 42
+- B) 14
+- C) 21
+- D) 49
+
+**Respuesta: C.** El orden no importa: 7×6 ÷ 2! = 42 ÷ 2 = 21. (atajo: 7×6/2)
+
+## fbe0361d77 · fácil · permutaciones
+*Test 039 (2026-12-05), ejercicio 4*
+
+4 corredores llegan a meta sin empates. ¿De cuántas formas distintas puede quedar la clasificación?
+
+- A) 12
+- B) 6
+- C) 24
+- D) 16
+
+**Respuesta: C.** Se usan todos y el orden importa: 4! = 4×3×2×1 = 24.
+
+## 6866dff6f1 · fácil · variaciones
+*Test 039 (2026-12-05), ejercicio 5*
+
+Se pintan 4 casillas en fila con uno de 3 colores, pudiendo repetir colores. ¿Cuántas formas hay?
+
+- A) 81
+- B) 16
+- C) 80
+- D) 12
+
+**Respuesta: A.** Cada espacio tiene 3 opciones, que se repiten: 3×3×3×3 = 3^4 = 81.
+
+## 130b821c9e · fácil · combinaciones
+*Test 039 (2026-12-05), ejercicio 6*
+
+En un torneo juegan 6 equipos y todos juegan contra todos una sola vez. ¿Cuántos partidos hay?
+
+- A) 36
+- B) 15
+- C) 30
+- D) 12
+
+**Respuesta: B.** El orden no importa: 6×5 ÷ 2! = 30 ÷ 2 = 15. (atajo: 6×5/2)
+
+## ca59d2a67b · fácil · combinaciones
+*Test 039 (2026-12-05), ejercicio 7*
+
+En un torneo juegan 10 equipos y todos juegan contra todos una sola vez. ¿Cuántos partidos hay?
+
+- A) 100
+- B) 90
+- C) 45
+- D) 20
+
+**Respuesta: C.** El orden no importa: 10×9 ÷ 2! = 90 ÷ 2 = 45. (atajo: 10×9/2)
+
+## 11d93fef19 · media · variaciones
+*Test 039 (2026-12-05), ejercicio 8*
+
+5 corredores compiten y se reparten medallas a los 3 primeros puestos. ¿De cuántas formas pueden quedar los puestos del podio?
+
+- A) 120
+- B) 60
+- C) 125
+- D) 10
+
+**Respuesta: B.** 5 elementos en 3 espacios sin repetir, importa el orden: 5×4×3 = 60 (empiezas con 5 opciones y cada espacio tiene una menos).
+
+## 14b624ff16 · media · combinaciones
+*Test 039 (2026-12-05), ejercicio 9*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 9 puntos de un círculo de 3 en 3?
+
+- A) 504
+- B) 84
+- C) 27
+- D) 729
+
+**Respuesta: B.** El orden no importa: 9×8×7 ÷ 3! = 504 ÷ 6 = 84.
+
+## f47484b941 · media · variaciones
+*Test 039 (2026-12-05), ejercicio 10*
+
+Un club tiene 9 socios y hay que elegir presidente, secretario y tesorero entre ellos, sin que nadie ocupe dos cargos. ¿De cuántas formas?
+
+- A) 729
+- B) 362.880
+- C) 504
+- D) 84
+
+**Respuesta: C.** 9 elementos en 3 espacios sin repetir, importa el orden: 9×8×7 = 504 (empiezas con 9 opciones y cada espacio tiene una menos).
+
+## 737aa5b293 · media · permutaciones
+*Test 039 (2026-12-05), ejercicio 11*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden formar reordenando todas las letras de ROMA?
+
+- A) 24
+- B) 16
+- C) 48
+- D) 12
+
+**Respuesta: A.** 4! dividido entre las repeticiones (): 24 ÷ 1 = 24.
+
+## b1e331707f · media · variaciones
+*Test 039 (2026-12-05), ejercicio 12*
+
+¿Cuántos códigos de 3 cifras distintas se pueden formar con las cifras del 1 al 7?
+
+- A) 35
+- B) 210
+- C) 343
+- D) 5.040
+
+**Respuesta: B.** 7 elementos en 3 espacios sin repetir, importa el orden: 7×6×5 = 210 (empiezas con 7 opciones y cada espacio tiene una menos).
+
+## aa3fb2e4a1 · media · combinaciones
+*Test 039 (2026-12-05), ejercicio 13*
+
+¿Cuántos tríos distintos se pueden formar con 9 amigos?
+
+- A) 27
+- B) 504
+- C) 84
+- D) 729
+
+**Respuesta: C.** El orden no importa: 9×8×7 ÷ 3! = 504 ÷ 6 = 84.
+
+## f284a61f3f · media · variaciones
+*Test 039 (2026-12-05), ejercicio 14*
+
+Un club tiene 5 socios y hay que elegir presidente, secretario y tesorero entre ellos, sin que nadie ocupe dos cargos. ¿De cuántas formas?
+
+- A) 125
+- B) 10
+- C) 60
+- D) 120
+
+**Respuesta: C.** 5 elementos en 3 espacios sin repetir, importa el orden: 5×4×3 = 60 (empiezas con 5 opciones y cada espacio tiene una menos).
+
+## bf3be617a3 · difícil · permutaciones
+*Test 039 (2026-12-05), ejercicio 15*
+
+¿De cuántas formas se pueden sentar 6 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 120
+- B) 720
+- C) 24
+- D) 36
+
+**Respuesta: A.** Se fija a una persona y las demás se ordenan: (6−1)! = 120.
+
+## 11b39c6437 · difícil · combinaciones
+*Test 039 (2026-12-05), ejercicio 16*
+
+¿Cuántos grupos de 4 alumnos se pueden formar en una clase de 8?
+
+- A) 32
+- B) 1.680
+- C) 70
+- D) 4.096
+
+**Respuesta: C.** El orden no importa: 8×7×6×5 ÷ 4! = 1.680 ÷ 24 = 70.
+
+## ba3380baed · difícil · permutaciones
+*Test 039 (2026-12-05), ejercicio 17*
+
+¿De cuántas formas se pueden sentar 4 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 6
+- B) 2
+- C) 16
+- D) 24
+
+**Respuesta: A.** Se fija a una persona y las demás se ordenan: (4−1)! = 6.
+
+## 66aaefa5a9 · difícil · permutaciones
+*Test 039 (2026-12-05), ejercicio 18*
+
+¿De cuántas formas se pueden sentar 5 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 120
+- B) 24
+- C) 25
+- D) 6
+
+**Respuesta: B.** Se fija a una persona y las demás se ordenan: (5−1)! = 24.
+
+## 6c6f603ef9 · difícil · combinaciones
+*Test 039 (2026-12-05), ejercicio 19*
+
+De 8 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos hay?
+
+- A) 1.680
+- B) 32
+- C) 4.096
+- D) 70
+
+**Respuesta: D.** El orden no importa: 8×7×6×5 ÷ 4! = 1.680 ÷ 24 = 70.
+
+## 890722c0a0 · difícil · permutaciones
+*Test 039 (2026-12-05), ejercicio 20*
+
+5 amigos se sientan en una fila de 5 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?
+
+- A) 120
+- B) 48
+- C) 24
+- D) 12
+
+**Respuesta: B.** Ana y Luis forman un bloque: 4 elementos → 4! = 24, y el bloque se puede dar la vuelta (×2): 48.
+
+## a57484a96f · difícil · permutaciones
+*Test 039 (2026-12-05), ejercicio 21*
+
+4 amigos se sientan en una fila de 4 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?
+
+- A) 24
+- B) 4
+- C) 12
+- D) 6
+
+**Respuesta: C.** Ana y Luis forman un bloque: 3 elementos → 3! = 6, y el bloque se puede dar la vuelta (×2): 12.
