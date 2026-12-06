@@ -1,6 +1,6 @@
 # Porcentajes
 
-117 ejercicios · fácil: 32 · media: 71 · difícil: 14
+123 ejercicios · fácil: 33 · media: 76 · difícil: 14
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1405,3 +1405,75 @@ Una chaqueta de 400 € tiene un 25% de descuento y, sobre el nuevo precio, otro
 - D) 270 €
 
 **Respuesta: D.** No se suman (35%): se multiplican 75% × 90% = 67,5% del precio ⇒ 270 €.
+
+## 6e4c2412de · fácil · porcentaje_de
+*Test 040 (2026-12-06), ejercicio 1*
+
+¿Cuánto es el 15% de 260?
+
+- A) 221
+- B) 49
+- C) 39
+- D) 13
+
+**Respuesta: C.** 15% = 3/20. 260 ÷ 20 × 3 = 39.
+
+## a95897ad02 · media · iva
+*Test 040 (2026-12-06), ejercicio 5*
+
+Un producto cuesta 720 € con un IVA del 20%. ¿Cuánto costaba sin IVA?
+
+- A) 610 €
+- B) 600 €
+- C) 576 €
+- D) 574 €
+
+**Respuesta: B.** El precio con IVA es el 120% del original: 720 ÷ 1,2 = 600. Restar el 20% al precio final es el error típico.
+
+## 3f28724f84 · media · sube_y_baja
+*Test 040 (2026-12-06), ejercicio 6*
+
+Un precio baja un 25% y después sube un 25%. ¿Cuál es el efecto total?
+
+- A) Baja un 6,25%
+- B) Sube un 6,25%
+- C) Se queda igual
+- D) Baja un 25%
+
+**Respuesta: A.** Los porcentajes no se compensan: (1+1/4)·(1−1/4) = 1 − 1/16 ⇒ pierde 6,25%.
+
+## e2586a7605 · media · porcentaje_inverso
+*Test 040 (2026-12-06), ejercicio 13*
+
+El 70% de un número es 133. ¿Cuál es el número?
+
+- A) 266
+- B) 57
+- C) 532
+- D) 190
+
+**Respuesta: D.** 70% = 7/10: 133 son 7 partes de 10. Una parte = 19; el total = 190.
+
+## 1634f5ea10 · media · sube_y_baja
+*Test 040 (2026-12-06), ejercicio 23*
+
+Un precio sube un 10% y después baja un 10%. ¿Cuál es el efecto total?
+
+- A) Sube un 1%
+- B) Se queda igual
+- C) Baja un 1%
+- D) Baja un 10%
+
+**Respuesta: C.** Los porcentajes no se compensan: (1+1/10)·(1−1/10) = 1 − 1/100 ⇒ pierde 1%.
+
+## 5f4d173a81 · media · descuentos
+*Test 040 (2026-12-06), ejercicio 29*
+
+Una chaqueta de 200 € tiene un 10% de descuento y, sobre el nuevo precio, otro 25%. ¿Cuánto cuesta?
+
+- A) 130 €
+- B) 135 €
+- C) 139 €
+- D) 180 €
+
+**Respuesta: B.** No se suman (35%): se multiplican 90% × 75% = 67,5% del precio ⇒ 135 €.

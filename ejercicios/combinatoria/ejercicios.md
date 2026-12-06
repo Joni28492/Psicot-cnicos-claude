@@ -1,6 +1,6 @@
 # Combinatoria
 
-135 ejercicios · fácil: 47 · media: 60 · difícil: 28
+141 ejercicios · fácil: 49 · media: 63 · difícil: 29
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1621,3 +1621,75 @@ De 8 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos
 - D) 6
 
 **Respuesta: C.** Ana y Luis forman un bloque: 3 elementos → 3! = 6, y el bloque se puede dar la vuelta (×2): 12.
+
+## ab1d9def26 · media · variaciones
+*Test 040 (2026-12-06), ejercicio 4*
+
+Con 4 libros distintos se llenan 2 huecos de una estantería, uno por hueco. ¿De cuántas formas distintas?
+
+- A) 6
+- B) 12
+- C) 24
+- D) 16
+
+**Respuesta: B.** 4 elementos en 2 espacios sin repetir, importa el orden: 4×3 = 12 (empiezas con 4 opciones y cada espacio tiene una menos).
+
+## cef9f3c0e8 · fácil · permutaciones
+*Test 040 (2026-12-06), ejercicio 10*
+
+En una fila de fotos se colocan 5 personas. ¿De cuántas formas distintas pueden colocarse?
+
+- A) 25
+- B) 60
+- C) 24
+- D) 120
+
+**Respuesta: D.** Se usan todos y el orden importa: 5! = 5×4×3×2×1 = 120.
+
+## 18d686fccf · fácil · variaciones
+*Test 040 (2026-12-06), ejercicio 16*
+
+Una cerradura tiene 4 ruedas y cada una tiene las cifras de 1 a 3. ¿Cuántas combinaciones distintas hay?
+
+- A) 16
+- B) 81
+- C) 86
+- D) 12
+
+**Respuesta: B.** Cada espacio tiene 3 opciones, que se repiten: 3×3×3×3 = 3^4 = 81.
+
+## d800b625eb · difícil · combinaciones
+*Test 040 (2026-12-06), ejercicio 17*
+
+De 8 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos hay?
+
+- A) 4.096
+- B) 32
+- C) 70
+- D) 1.680
+
+**Respuesta: C.** El orden no importa: 8×7×6×5 ÷ 4! = 1.680 ÷ 24 = 70.
+
+## 01e2b46ab3 · media · variaciones
+*Test 040 (2026-12-06), ejercicio 18*
+
+Un club tiene 7 socios y hay que elegir presidente, secretario y tesorero entre ellos, sin que nadie ocupe dos cargos. ¿De cuántas formas?
+
+- A) 343
+- B) 35
+- C) 5.040
+- D) 210
+
+**Respuesta: D.** 7 elementos en 3 espacios sin repetir, importa el orden: 7×6×5 = 210 (empiezas con 7 opciones y cada espacio tiene una menos).
+
+## 06ac267b81 · media · combinaciones
+*Test 040 (2026-12-06), ejercicio 26*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 6 puntos de un círculo de 3 en 3?
+
+- A) 20
+- B) 120
+- C) 216
+- D) 18
+
+**Respuesta: A.** El orden no importa: 6×5×4 ÷ 3! = 120 ÷ 6 = 20.

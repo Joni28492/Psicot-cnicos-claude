@@ -821,5 +821,33 @@
   "truco": "Hay que cumplir las dos condiciones: más de 12 por profesional y menos de 9 millones. Ingeniería Civil: 14 y 9 M€; Arquitectura: 9 y 3 M€; Telecomunicaciones: 13 y 6 M€; Informática: 12 y 6 M€. Solo las cumple Telecomunicaciones.",
   "imagen": null,
   "tiempo": 75
+ },
+ {
+  "id": "7eb7816b55",
+  "test": "psicotecnico_040_media.pdf",
+  "numero": 40,
+  "fecha": "2026-12-06",
+  "modo": "diario",
+  "n": 7,
+  "subtipo": "reglas",
+  "dificultad": "media",
+  "enunciado": "¿A cuántas de las cuatro solicitudes se les concederá el bono joven?",
+  "texto": [
+   "El bono joven de transporte pueden obtenerlo las personas empadronadas en la ciudad que tengan entre 18 y 26 años, ambos incluidos. Las personas con carné de familia numerosa pueden obtenerlo a cualquier edad, pero también deben estar empadronadas.",
+   "Se recibieron cuatro solicitudes. Luis tiene 17 años, figura en el padrón de la ciudad. Iván tiene 14 años, no figura en el padrón de la ciudad. Ana tiene 18 años, figura en el padrón de la ciudad. Sara tiene 26 años, figura en el padrón de la ciudad y presenta carné de familia numerosa.",
+   "Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "1",
+   "3",
+   "0",
+   "2"
+  ],
+  "correcta": "D",
+  "truco": "Comprueba cada caso con la norma: Luis: no (fuera de edad y sin familia numerosa); Iván: no (no figura en el padrón); Ana: sí (edad dentro del rango); Sara: sí (edad dentro del rango).",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

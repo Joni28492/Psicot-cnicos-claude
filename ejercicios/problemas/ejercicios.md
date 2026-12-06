@@ -1,6 +1,6 @@
 # Problemas
 
-162 ejercicios · fácil: 56 · media: 71 · difícil: 35
+170 ejercicios · fácil: 58 · media: 75 · difícil: 37
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -1945,3 +1945,99 @@ Ahora una madre tiene 5 veces la edad de su hija. Dentro de 10 años tendrá 3 v
 - D) 50
 
 **Respuesta: A.** Con x = edad de la hija: 5x + 10 = 3(x + 10) ⇒ 2x = 20 ⇒ x = 10. Comprobación: madre 50, dentro de 10 años 60 = 3×20.
+
+## 7a107998c1 · fácil · mas_que
+*Test 040 (2026-12-06), ejercicio 8*
+
+Ana tiene 20 euros más que Luis, y entre los dos suman 52. ¿Cuántos tiene Ana?
+
+- A) 26
+- B) 46
+- C) 32
+- D) 36
+
+**Respuesta: D.** Quita la diferencia al total: 52 − 20 = 32, a medias = 16 (el menor). El mayor es 16 + 20 = 36.
+
+## 2786f405a8 · media · veces
+*Test 040 (2026-12-06), ejercicio 9*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 30. ¿Cuántos años tiene el padre?
+
+- A) 10
+- B) 15
+- C) 20
+- D) 28
+
+**Respuesta: C.** El total son 2+1 = 3 partes iguales: 30 ÷ 3 = 10 (hijo). Padre: 2×10 = 20.
+
+## 1ce0e38093 · difícil · encuentro
+*Test 040 (2026-12-06), ejercicio 12*
+
+Dos trenes salen a la vez de dos ciudades separadas 600 km y avanzan el uno hacia el otro a 80 y 40 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 7 h
+- B) 15 h
+- C) 3 h
+- D) 5 h
+
+**Respuesta: D.** Se acercan a 80+40 = 120 km/h: 600 ÷ 120 = 5 h.
+
+## 751738665b · media · veces
+*Test 040 (2026-12-06), ejercicio 14*
+
+Un padre tiene 3 veces los años de su hijo y entre los dos suman 48. ¿Cuántos años tiene el padre?
+
+- A) 12
+- B) 24
+- C) 45
+- D) 36
+
+**Respuesta: D.** El total son 3+1 = 4 partes iguales: 48 ÷ 4 = 12 (hijo). Padre: 3×12 = 36.
+
+## 75dce9b144 · media · combinatoria
+*Test 040 (2026-12-06), ejercicio 15*
+
+De un grupo de 5 personas hay que elegir 3 para formar una comisión (sin cargos distintos). ¿Cuántas comisiones posibles hay?
+
+- A) 10
+- B) 7
+- C) 15
+- D) 60
+
+**Respuesta: A.** Combinaciones: 5!/(3!·2!) = 10. Si importara el orden serían 60.
+
+## 89e9536566 · difícil · edades
+*Test 040 (2026-12-06), ejercicio 20*
+
+Ahora una madre tiene 5 veces la edad de su hija. Dentro de 9 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 7
+- B) 45
+- C) 18
+- D) 9
+
+**Respuesta: D.** Con x = edad de la hija: 5x + 9 = 3(x + 9) ⇒ 2x = 18 ⇒ x = 9. Comprobación: madre 45, dentro de 9 años 54 = 3×18.
+
+## 9aaec4a8bd · fácil · cabezas_patas
+*Test 040 (2026-12-06), ejercicio 21*
+
+En un taller hay bicicletas y triciclos. En total hay 23 vehículos y 62 ruedas. ¿Cuántos triciclos hay?
+
+- A) 16
+- B) 7
+- C) 20
+- D) 14
+
+**Respuesta: A.** Supón que todos son del tipo menor (2): 23×2 = 46. Sobran 16, y cada cambio añade 1. 16 ÷ 1 = 16 triciclos.
+
+## 922af3d4f8 · media · veces
+*Test 040 (2026-12-06), ejercicio 27*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 12. ¿Cuántos años tiene el padre?
+
+- A) 4
+- B) 8
+- C) 10
+- D) 6
+
+**Respuesta: B.** El total son 2+1 = 3 partes iguales: 12 ÷ 3 = 4 (hijo). Padre: 2×4 = 8.

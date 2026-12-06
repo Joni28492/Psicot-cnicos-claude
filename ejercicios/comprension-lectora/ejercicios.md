@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-32 ejercicios · fácil: 6 · media: 8 · difícil: 18
+33 ejercicios · fácil: 6 · media: 9 · difícil: 18
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -519,3 +519,21 @@ Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plant
 - D) Arquitectura
 
 **Respuesta: B.** Hay que cumplir las dos condiciones: más de 12 por profesional y menos de 9 millones. Ingeniería Civil: 14 y 9 M€; Arquitectura: 9 y 3 M€; Telecomunicaciones: 13 y 6 M€; Informática: 12 y 6 M€. Solo las cumple Telecomunicaciones.
+
+## 7eb7816b55 · media · reglas
+*Test 040 (2026-12-06), ejercicio 7*
+
+> El bono joven de transporte pueden obtenerlo las personas empadronadas en la ciudad que tengan entre 18 y 26 años, ambos incluidos. Las personas con carné de familia numerosa pueden obtenerlo a cualquier edad, pero también deben estar empadronadas.
+
+> Se recibieron cuatro solicitudes. Luis tiene 17 años, figura en el padrón de la ciudad. Iván tiene 14 años, no figura en el padrón de la ciudad. Ana tiene 18 años, figura en el padrón de la ciudad. Sara tiene 26 años, figura en el padrón de la ciudad y presenta carné de familia numerosa.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A cuántas de las cuatro solicitudes se les concederá el bono joven?
+
+- A) 1
+- B) 3
+- C) 0
+- D) 2
+
+**Respuesta: D.** Comprueba cada caso con la norma: Luis: no (fuera de edad y sin familia numerosa); Iván: no (no figura en el padrón); Ana: sí (edad dentro del rango); Sara: sí (edad dentro del rango).

@@ -1,6 +1,6 @@
 # Series
 
-140 ejercicios · fácil: 39 · media: 75 · difícil: 26
+148 ejercicios · fácil: 41 · media: 77 · difícil: 30
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -1961,3 +1961,115 @@
 - D) 30
 
 **Respuesta: D.** Cada término es la suma de los dos anteriores.
+
+## 71ff484186 · media · num_alternas
+*Test 040 (2026-12-06), ejercicio 2*
+
+¿Qué número continúa la serie?
+
+**5, 68, 8, 66, 11, 64, 14, ?**
+
+- A) 57
+- B) 17
+- C) 62
+- D) 63
+
+**Respuesta: C.** Dos series entrelazadas: lugares impares +3, lugares pares -2. Toca un lugar par: 64 -2 = 62.
+
+## 945d35b9ba · fácil · num_aritmetica
+*Test 040 (2026-12-06), ejercicio 3*
+
+¿Qué número continúa la serie?
+
+**27, 38, 49, 60, 71, ?**
+
+- A) 81
+- B) 82
+- C) 83
+- D) 87
+
+**Respuesta: B.** Suma constante: +11 en cada paso.
+
+## c9489828d5 · difícil · num_dos_operaciones
+*Test 040 (2026-12-06), ejercicio 11*
+
+¿Qué número continúa la serie?
+
+**2, 6, 18, 22, 66, ?**
+
+- A) 198
+- B) 75
+- C) 110
+- D) 70
+
+**Respuesta: D.** Se alternan dos operaciones: +4 y ×3.
+
+## 0dfb319c01 · media · num_creciente
+*Test 040 (2026-12-06), ejercicio 19*
+
+¿Qué número continúa la serie?
+
+**8, 9, 11, 14, 18, ?**
+
+- A) 46
+- B) 22
+- C) 26
+- D) 23
+
+**Respuesta: D.** Las diferencias son 1, 2, 3, 4… y crecen 1 cada vez: la siguiente es +5.
+
+## 36c04cf6a1 · fácil · num_cuadrados
+*Test 040 (2026-12-06), ejercicio 22*
+
+¿Qué número continúa la serie?
+
+**4, 9, 16, 25, 36, ?**
+
+- A) 49
+- B) 39
+- C) 98
+- D) 54
+
+**Respuesta: A.** Son cuadrados: 2², 3², 4²… El siguiente es 7² = 49.
+
+## ab87efbf7f · difícil · letras_bloques
+*Test 040 (2026-12-06), ejercicio 24*
+
+¿Qué pareja continúa la serie?
+
+**BC, FG, JK, NÑ, QR, ?**
+
+- A) TU
+- B) VW
+- C) UV
+- D) UW
+
+**Respuesta: C.** Cada pareja son dos letras seguidas y el bloque avanza 4 posiciones. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## b3fed78046 · difícil · num_operaciones
+*Test 040 (2026-12-06), ejercicio 25*
+
+¿Qué número continúa la serie?
+
+**2, 6, 14, 30, 62, ?**
+
+- A) 94
+- B) 125
+- C) 126
+- D) 124
+
+**Respuesta: C.** Cada término = anterior ×2 +2.
+
+## ca927b50a0 · difícil · letras_bloques
+*Test 040 (2026-12-06), ejercicio 28*
+
+¿Qué pareja continúa la serie?
+
+**TU, WX, ZA, CD, FG, ?**
+
+- A) HI
+- B) IK
+- C) IJ
+- D) JK
+
+**Respuesta: C.** Cada pareja son dos letras seguidas y el bloque avanza 3 posiciones.

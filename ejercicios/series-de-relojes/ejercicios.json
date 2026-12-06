@@ -1600,5 +1600,101 @@
   "truco": "Sigue cada aguja por separado: la corta y gruesa avanza 2 horas en cada reloj y la larga y fina retrocede 2 horas (cada marca es una hora del reloj).",
   "imagen": "img/b27319759e.png",
   "tiempo": 30
+ },
+ {
+  "id": "b1b12f7922",
+  "test": "psicotecnico_040_media.pdf",
+  "numero": 40,
+  "fecha": "2026-12-06",
+  "modo": "diario",
+  "n": 30,
+  "subtipo": "reloj",
+  "dificultad": "media",
+  "enunciado": "¿Qué reloj continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Sigue cada aguja por separado: la corta y gruesa avanza 3 horas en cada reloj y la larga y fina retrocede 1 hora (cada marca es una hora del reloj).",
+  "imagen": "img/b1b12f7922.png",
+  "tiempo": 30
+ },
+ {
+  "id": "2fb64e083b",
+  "test": "psicotecnico_040_media.pdf",
+  "numero": 40,
+  "fecha": "2026-12-06",
+  "modo": "diario",
+  "n": 31,
+  "subtipo": "puntos",
+  "dificultad": "media",
+  "enunciado": "¿Qué círculo continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "Hay 12 posiciones. El punto negro se mueve 1 posición en sentido antihorario y el punto blanco 2 posiciones en sentido antihorario en cada paso.",
+  "imagen": "img/2fb64e083b.png",
+  "tiempo": 30
+ },
+ {
+  "id": "503afe76dc",
+  "test": "psicotecnico_040_media.pdf",
+  "numero": 40,
+  "fecha": "2026-12-06",
+  "modo": "diario",
+  "n": 32,
+  "subtipo": "puntos",
+  "dificultad": "media",
+  "enunciado": "¿Qué círculo continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "D",
+  "truco": "Hay 8 posiciones. El punto negro se mueve 1 posición en sentido horario y el punto blanco 1 posición en sentido antihorario en cada paso.",
+  "imagen": "img/503afe76dc.png",
+  "tiempo": 30
+ },
+ {
+  "id": "86edd4bc68",
+  "test": "psicotecnico_040_media.pdf",
+  "numero": 40,
+  "fecha": "2026-12-06",
+  "modo": "diario",
+  "n": 33,
+  "subtipo": "tarta",
+  "dificultad": "facil",
+  "enunciado": "¿Qué gráfico circular continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "La tarta tiene 12 sectores. En cada paso pierde 1 sector relleno.",
+  "imagen": "img/86edd4bc68.png",
+  "tiempo": 30
  }
 ]
