@@ -1,6 +1,6 @@
 # Series
 
-148 ejercicios · fácil: 41 · media: 77 · difícil: 30
+156 ejercicios · fácil: 42 · media: 83 · difícil: 31
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -2073,3 +2073,115 @@
 - D) JK
 
 **Respuesta: C.** Cada pareja son dos letras seguidas y el bloque avanza 3 posiciones.
+
+## c99935faae · media · num_alternas
+*Test 041 (2026-12-07), ejercicio 2*
+
+¿Qué número continúa la serie?
+
+**11, 70, 16, 67, 21, 64, 26, ?**
+
+- A) 62
+- B) 61
+- C) 56
+- D) 31
+
+**Respuesta: B.** Dos series entrelazadas: lugares impares +5, lugares pares -3. Toca un lugar par: 64 -3 = 61.
+
+## 068393a3e2 · media · letra_numero
+*Test 041 (2026-12-07), ejercicio 7*
+
+¿Qué término continúa la serie?
+
+**N2, P3, S4, V5, Y6, ?**
+
+- A) B8
+- B) Y7
+- C) C7
+- D) B7
+
+**Respuesta: D.** Dos reglas independientes: las letras avanzan 3 y los números hacen +1. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## edeb1b54c8 · media · num_fibonacci
+*Test 041 (2026-12-07), ejercicio 9*
+
+¿Qué número continúa la serie?
+
+**3, 5, 8, 13, 21, ?**
+
+- A) 35
+- B) 36
+- C) 29
+- D) 34
+
+**Respuesta: D.** Cada término es la suma de los dos anteriores.
+
+## 271de7889f · media · num_creciente
+*Test 041 (2026-12-07), ejercicio 11*
+
+¿Qué número continúa la serie?
+
+**13, 14, 17, 22, 29, ?**
+
+- A) 33
+- B) 35
+- C) 36
+- D) 38
+
+**Respuesta: D.** Las diferencias son 1, 3, 5, 7… y crecen 2 cada vez: la siguiente es +9.
+
+## 262f556045 · media · letras_creciente
+*Test 041 (2026-12-07), ejercicio 15*
+
+¿Qué letra continúa la serie?
+
+**D, E, G, J, N, ?**
+
+- A) Q
+- B) T
+- C) R
+- D) P
+
+**Respuesta: C.** Los saltos crecen: +1, +2, +3, +4… el siguiente es +5. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## e8264bda60 · fácil · letras_salto
+*Test 041 (2026-12-07), ejercicio 23*
+
+¿Qué letra continúa la serie?
+
+**G, I, K, M, Ñ, ?**
+
+- A) S
+- B) P
+- C) Q
+- D) R
+
+**Respuesta: B.** Cada letra avanza 2 posiciones. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 8ddc8cc31d · media · letra_numero
+*Test 041 (2026-12-07), ejercicio 24*
+
+¿Qué término continúa la serie?
+
+**C2, E4, G6, I8, K10, ?**
+
+- A) K12
+- B) M12
+- C) M13
+- D) N12
+
+**Respuesta: B.** Dos reglas independientes: las letras avanzan 2 y los números hacen +2.
+
+## 581dc4afbe · difícil · num_operaciones
+*Test 041 (2026-12-07), ejercicio 25*
+
+¿Qué número continúa la serie?
+
+**3, 7, 15, 31, 63, ?**
+
+- A) 127
+- B) 130
+- C) 126
+- D) 95
+
+**Respuesta: A.** Cada término = anterior ×2 +1.

@@ -849,5 +849,61 @@
   "truco": "Comprueba cada caso con la norma: Luis: no (fuera de edad y sin familia numerosa); Iván: no (no figura en el padrón); Ana: sí (edad dentro del rango); Sara: sí (edad dentro del rango).",
   "imagen": null,
   "tiempo": 60
+ },
+ {
+  "id": "333f5816a5",
+  "test": "psicotecnico_041_dificil.pdf",
+  "numero": 41,
+  "fecha": "2026-12-07",
+  "modo": "diario",
+  "n": 3,
+  "subtipo": "orden",
+  "dificultad": "dificil",
+  "enunciado": "¿Quién ocupó la cuarta posición?",
+  "texto": [
+   "En la oficina de turismo se atiende por orden de llegada. Ayer cinco personas esperaron para pedir información sobre rutas y horarios. Se trata de Elena, Iván, Luis, Nuria y Sara.",
+   "Nuria llegó justo antes de Elena. Luis llegó justo antes de Iván. Elena llegó después de Iván.",
+   "Luis llegó justo después de Sara. Nuria llegó después de Luis. El registro lo llevó una única persona, que anotó el orden con cuidado."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "Elena",
+   "Iván",
+   "Nuria",
+   "Luis"
+  ],
+  "correcta": "C",
+  "truco": "Encadena las pistas hasta ordenar a todos: Sara → Luis → Iván → Nuria → Elena. La cuarta posición es la de Nuria.",
+  "imagen": null,
+  "tiempo": 60
+ },
+ {
+  "id": "2069313b4c",
+  "test": "psicotecnico_041_dificil.pdf",
+  "numero": 41,
+  "fecha": "2026-12-07",
+  "modo": "diario",
+  "n": 16,
+  "subtipo": "reglas",
+  "dificultad": "dificil",
+  "enunciado": "¿A quién se le denegará la tarifa reducida?",
+  "texto": [
+   "El gimnasio municipal aplica la tarifa reducida a las personas de 65 años o más y a las que llevan más de 8 años en el centro. Quien tenga recibos pendientes no puede acogerse a la tarifa reducida, sea cual sea su situación.",
+   "Se recibieron cuatro solicitudes. Elena tiene 66 años, lleva 6 años en el gimnasio. Luis tiene 68 años, lleva 12 años en el gimnasio. Hugo tiene 65 años, lleva 6 años en el gimnasio y tiene recibos pendientes. Marta tiene 77 años, lleva 10 años en el gimnasio.",
+   "Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "Luis",
+   "Marta",
+   "Hugo",
+   "Elena"
+  ],
+  "correcta": "C",
+  "truco": "Comprueba cada caso con la norma: Elena: sí (65 o más años o antigüedad suficiente); Luis: sí (65 o más años o antigüedad suficiente); Hugo: no (tiene recibos pendientes); Marta: sí (65 o más años o antigüedad suficiente).",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-33 ejercicios · fácil: 6 · media: 9 · difícil: 18
+35 ejercicios · fácil: 6 · media: 9 · difícil: 20
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -537,3 +537,39 @@ Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plant
 - D) 2
 
 **Respuesta: D.** Comprueba cada caso con la norma: Luis: no (fuera de edad y sin familia numerosa); Iván: no (no figura en el padrón); Ana: sí (edad dentro del rango); Sara: sí (edad dentro del rango).
+
+## 333f5816a5 · difícil · orden
+*Test 041 (2026-12-07), ejercicio 3*
+
+> En la oficina de turismo se atiende por orden de llegada. Ayer cinco personas esperaron para pedir información sobre rutas y horarios. Se trata de Elena, Iván, Luis, Nuria y Sara.
+
+> Nuria llegó justo antes de Elena. Luis llegó justo antes de Iván. Elena llegó después de Iván.
+
+> Luis llegó justo después de Sara. Nuria llegó después de Luis. El registro lo llevó una única persona, que anotó el orden con cuidado.
+
+¿Quién ocupó la cuarta posición?
+
+- A) Elena
+- B) Iván
+- C) Nuria
+- D) Luis
+
+**Respuesta: C.** Encadena las pistas hasta ordenar a todos: Sara → Luis → Iván → Nuria → Elena. La cuarta posición es la de Nuria.
+
+## 2069313b4c · difícil · reglas
+*Test 041 (2026-12-07), ejercicio 16*
+
+> El gimnasio municipal aplica la tarifa reducida a las personas de 65 años o más y a las que llevan más de 8 años en el centro. Quien tenga recibos pendientes no puede acogerse a la tarifa reducida, sea cual sea su situación.
+
+> Se recibieron cuatro solicitudes. Elena tiene 66 años, lleva 6 años en el gimnasio. Luis tiene 68 años, lleva 12 años en el gimnasio. Hugo tiene 65 años, lleva 6 años en el gimnasio y tiene recibos pendientes. Marta tiene 77 años, lleva 10 años en el gimnasio.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A quién se le denegará la tarifa reducida?
+
+- A) Luis
+- B) Marta
+- C) Hugo
+- D) Elena
+
+**Respuesta: C.** Comprueba cada caso con la norma: Elena: sí (65 o más años o antigüedad suficiente); Luis: sí (65 o más años o antigüedad suficiente); Hugo: no (tiene recibos pendientes); Marta: sí (65 o más años o antigüedad suficiente).

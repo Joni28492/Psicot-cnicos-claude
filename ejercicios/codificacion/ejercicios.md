@@ -1,6 +1,6 @@
 # Codificación
 
-90 ejercicios · fácil: 34 · media: 43 · difícil: 13
+95 ejercicios · fácil: 35 · media: 45 · difícil: 15
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1081,3 +1081,63 @@ Llamamos azul al rojo, negro al azul y rojo al negro. Con esos nombres, ¿de qu�
 - D) amarillo
 
 **Respuesta: B.** El carbón es negro de verdad, y a ese color ahora lo llamamos rojo.
+
+## 0820bc89d4 · media · digitos
+*Test 041 (2026-12-07), ejercicio 1*
+
+En un código, GPRF = 5364 y FBCG = 4815. Con el mismo código, ¿cómo se escribe PCPG?
+
+- A) 3135
+- B) 1335
+- C) 5313
+- D) 3136
+
+**Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=8, C=1, F=4, G=5, P=3, R=6.
+
+## 08817895bd · media · digitos
+*Test 041 (2026-12-07), ejercicio 6*
+
+En un código, TARP = 8765 y NTBA = 3897. Con el mismo código, ¿cómo se escribe RBPA?
+
+- A) 9657
+- B) 6958
+- C) 6957
+- D) 7596
+
+**Respuesta: C.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: A=7, B=9, N=3, P=5, R=6, T=8.
+
+## a6d387e058 · difícil · renombrar
+*Test 041 (2026-12-07), ejercicio 18*
+
+Llamamos amarillo al blanco, azul al amarillo y blanco al azul. Con esos nombres, ¿de qué color es el sol?
+
+- A) azul
+- B) rojo
+- C) amarillo
+- D) verde
+
+**Respuesta: A.** El sol es amarillo de verdad, y a ese color ahora lo llamamos azul.
+
+## a78cdd25d3 · fácil · cesar
+*Test 041 (2026-12-07), ejercicio 21*
+
+En un código, LAGO se escribe KZFÑ. Con el mismo código, ¿cómo se escribe PLATO?
+
+- A) ÑJYRN
+- B) PLATO
+- C) OKZSN
+- D) OKZSÑ
+
+**Respuesta: D.** Cada letra se desplaza -1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 4aab9430d4 · difícil · renombrar
+*Test 041 (2026-12-07), ejercicio 22*
+
+Llamamos amarillo al verde, azul al amarillo y verde al azul. Con esos nombres, ¿de qué color es la hierba?
+
+- A) rojo
+- B) amarillo
+- C) azul
+- D) verde
+
+**Respuesta: B.** La hierba es verde de verdad, y a ese color ahora lo llamamos amarillo.

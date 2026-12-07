@@ -1,6 +1,6 @@
 # Combinatoria
 
-141 ejercicios · fácil: 49 · media: 63 · difícil: 29
+146 ejercicios · fácil: 50 · media: 66 · difícil: 30
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1693,3 +1693,63 @@ Un club tiene 7 socios y hay que elegir presidente, secretario y tesorero entre 
 - D) 18
 
 **Respuesta: A.** El orden no importa: 6×5×4 ÷ 3! = 120 ÷ 6 = 20.
+
+## 9bac624f34 · fácil · permutaciones
+*Test 041 (2026-12-07), ejercicio 4*
+
+¿De cuántas formas se pueden colocar 6 banderas distintas en un mástil, una encima de otra?
+
+- A) 120
+- B) 720
+- C) 36
+- D) 360
+
+**Respuesta: B.** Se usan todos y el orden importa: 6! = 6×5×4×3×2×1 = 720.
+
+## d5bf8f740d · media · variaciones
+*Test 041 (2026-12-07), ejercicio 5*
+
+5 corredores compiten y se reparten medallas a los 3 primeros puestos. ¿De cuántas formas pueden quedar los puestos del podio?
+
+- A) 120
+- B) 125
+- C) 60
+- D) 10
+
+**Respuesta: C.** 5 elementos en 3 espacios sin repetir, importa el orden: 5×4×3 = 60 (empiezas con 5 opciones y cada espacio tiene una menos).
+
+## 55dab61f68 · media · variaciones
+*Test 041 (2026-12-07), ejercicio 13*
+
+Con 7 libros distintos se llenan 4 huecos de una estantería, uno por hueco. ¿De cuántas formas distintas?
+
+- A) 840
+- B) 2.401
+- C) 35
+- D) 5.040
+
+**Respuesta: A.** 7 elementos en 4 espacios sin repetir, importa el orden: 7×6×5×4 = 840 (empiezas con 7 opciones y cada espacio tiene una menos).
+
+## 42250c0388 · media · combinaciones
+*Test 041 (2026-12-07), ejercicio 20*
+
+¿Cuántos tríos distintos se pueden formar con 7 amigos?
+
+- A) 210
+- B) 35
+- C) 21
+- D) 343
+
+**Respuesta: B.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.
+
+## 5eeae8d5a7 · difícil · combinaciones
+*Test 041 (2026-12-07), ejercicio 26*
+
+De 9 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos hay?
+
+- A) 126
+- B) 6.561
+- C) 36
+- D) 3.024
+
+**Respuesta: A.** El orden no importa: 9×8×7×6 ÷ 4! = 3.024 ÷ 24 = 126.

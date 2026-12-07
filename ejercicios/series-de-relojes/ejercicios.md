@@ -1,6 +1,6 @@
 # Series de relojes
 
-75 ejercicios · fácil: 11 · media: 51 · difícil: 13
+79 ejercicios · fácil: 11 · media: 54 · difícil: 14
 
 ## def99d1bcb · difícil · tarta
 *Test 010 (2026-11-06), ejercicio 29*
@@ -676,3 +676,39 @@
 ![ejercicio](img/86edd4bc68.png)
 
 **Respuesta: A.** La tarta tiene 12 sectores. En cada paso pierde 1 sector relleno.
+
+## 3c149dd333 · media · reloj
+*Test 041 (2026-12-07), ejercicio 28*
+
+¿Qué reloj continúa la serie?
+
+![ejercicio](img/3c149dd333.png)
+
+**Respuesta: C.** Sigue cada aguja por separado: la corta y gruesa retrocede 2 horas en cada reloj y la larga y fina retrocede 4 horas (cada marca es una hora del reloj).
+
+## e2fcb1475f · media · tarta
+*Test 041 (2026-12-07), ejercicio 32*
+
+¿Qué gráfico circular continúa la serie?
+
+![ejercicio](img/e2fcb1475f.png)
+
+**Respuesta: A.** La tarta tiene 10 sectores. En cada paso el bloque relleno gira 2 sectores a la derecha.
+
+## 738a29a259 · difícil · tarta
+*Test 041 (2026-12-07), ejercicio 33*
+
+¿Qué gráfico circular continúa la serie?
+
+![ejercicio](img/738a29a259.png)
+
+**Respuesta: D.** La tarta tiene 8 sectores. En cada paso el bloque relleno gira 2 sectores a la derecha y gana 1 sector relleno.
+
+## bb087aaf77 · media · reloj
+*Test 041 (2026-12-07), ejercicio 38*
+
+¿Qué reloj continúa la serie?
+
+![ejercicio](img/bb087aaf77.png)
+
+**Respuesta: B.** Sigue cada aguja por separado: la corta y gruesa retrocede 2 horas en cada reloj y la larga y fina avanza 4 horas (cada marca es una hora del reloj).

@@ -1,6 +1,6 @@
 # Reglas de tres
 
-112 ejercicios · fácil: 39 · media: 48 · difícil: 25
+118 ejercicios · fácil: 40 · media: 51 · difícil: 27
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1345,3 +1345,75 @@ Un coche recorre 30 km con 6 litros. ¿Cuántos km recorre con 11 litros?
 - D) 22 €
 
 **Respuesta: C.** Busca el valor de una unidad: 21 ÷ 7 = 3; luego ×8. No sumes la diferencia (1) al resultado.
+
+## d2ff4fda56 · media · compuesta
+*Test 041 (2026-12-07), ejercicio 8*
+
+2 máquinas fabrican 80 piezas en 5 horas. ¿Cuántas piezas fabrican 4 máquinas en 8 horas?
+
+- A) 128
+- B) 160
+- C) 256
+- D) 257
+
+**Respuesta: C.** Piezas por máquina y hora: 80 ÷ (2×5) = 8. Luego 4×8×8 = 256.
+
+## 0055732cff · fácil · directa
+*Test 041 (2026-12-07), ejercicio 10*
+
+8 cuadernos cuestan 48 €. ¿Cuánto cuestan 13 cuadernos?
+
+- A) 78 €
+- B) 53 €
+- C) 79 €
+- D) 96 €
+
+**Respuesta: A.** Busca el valor de una unidad: 48 ÷ 8 = 6; luego ×13. No sumes la diferencia (5) al resultado.
+
+## a0ef8635d9 · difícil · trabajo_conjunto
+*Test 041 (2026-12-07), ejercicio 12*
+
+Ana pinta una pared en 6 h y Luis en 12 h. ¿Cuánto tardan trabajando juntos?
+
+- A) 9 h
+- B) 4 h
+- C) 18 h
+- D) 6 h
+
+**Respuesta: B.** Suma lo que hace cada uno en una hora: 1/6 + 1/12 = 18/72 ⇒ tardan 72/18 = 4. Atajo: producto ÷ suma.
+
+## c375ce3b86 · difícil · trabajo_conjunto
+*Test 041 (2026-12-07), ejercicio 14*
+
+Ana pinta una pared en 12 h y Luis en 4 h. ¿Cuánto tardan trabajando juntos?
+
+- A) 8 h
+- B) 2 h
+- C) 3 h
+- D) 16 h
+
+**Respuesta: C.** Suma lo que hace cada uno en una hora: 1/12 + 1/4 = 16/48 ⇒ tardan 48/16 = 3. Atajo: producto ÷ suma.
+
+## 7d239c802c · media · compuesta
+*Test 041 (2026-12-07), ejercicio 17*
+
+5 máquinas fabrican 80 piezas en 4 horas. ¿Cuántas piezas fabrican 6 máquinas en 5 horas?
+
+- A) 125
+- B) 100
+- C) 96
+- D) 120
+
+**Respuesta: D.** Piezas por máquina y hora: 80 ÷ (5×4) = 4. Luego 6×5×4 = 120.
+
+## 5175252b49 · media · inversa
+*Test 041 (2026-12-07), ejercicio 19*
+
+5 bombas vacían una piscina en 20 horas. ¿Cuántas horas tardarían 4 bombas?
+
+- A) 27 horas
+- B) 25 horas
+- C) 16 horas
+- D) 26 horas
+
+**Respuesta: B.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 20 = 100; 100 ÷ 4 = 25.
