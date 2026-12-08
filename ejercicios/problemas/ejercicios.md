@@ -1,6 +1,6 @@
 # Problemas
 
-170 ejercicios · fácil: 58 · media: 75 · difícil: 37
+177 ejercicios · fácil: 61 · media: 77 · difícil: 39
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2041,3 +2041,87 @@ Un padre tiene 2 veces los años de su hijo y entre los dos suman 12. ¿Cuántos
 - D) 6
 
 **Respuesta: B.** El total son 2+1 = 3 partes iguales: 12 ÷ 3 = 4 (hijo). Padre: 2×4 = 8.
+
+## 4fb3419d18 · media · combinatoria
+*Test 042 (2026-12-08), ejercicio 3*
+
+Con 2 camisas, 5 pantalones y 3 pares de zapatos, ¿cuántos conjuntos distintos se pueden formar?
+
+- A) 10
+- B) 30
+- C) 60
+- D) 28
+
+**Respuesta: B.** Se multiplican las opciones: 2×5×3 = 30.
+
+## e1c01d5395 · fácil · mas_que
+*Test 042 (2026-12-08), ejercicio 5*
+
+Ana tiene 4 euros más que Luis, y entre los dos suman 80. ¿Cuántos tiene Ana?
+
+- A) 42
+- B) 40
+- C) 44
+- D) 76
+
+**Respuesta: A.** Quita la diferencia al total: 80 − 4 = 76, a medias = 38 (el menor). El mayor es 38 + 4 = 42.
+
+## e7b92d12ec · difícil · encuentro
+*Test 042 (2026-12-08), ejercicio 9*
+
+Dos trenes salen a la vez de dos ciudades separadas 240 km y avanzan el uno hacia el otro a 80 y 40 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 2 h
+- B) 3 h
+- C) 4 h
+- D) 6 h
+
+**Respuesta: A.** Se acercan a 80+40 = 120 km/h: 240 ÷ 120 = 2 h.
+
+## 5c1f7c69fb · fácil · cabezas_patas
+*Test 042 (2026-12-08), ejercicio 17*
+
+Se venden 13 entradas, unas de 5 € y otras de 3 €, y se recaudan 61 €. ¿Cuántas entradas de 5 € se vendieron?
+
+- A) 2
+- B) 15
+- C) 22
+- D) 11
+
+**Respuesta: D.** Supón que todos son del tipo menor (3): 13×3 = 39. Sobran 22, y cada cambio añade 2. 22 ÷ 2 = 11 entradas de 5 €.
+
+## 036dff594b · difícil · edades
+*Test 042 (2026-12-08), ejercicio 18*
+
+Ahora una madre tiene 5 veces la edad de su hija. Dentro de 6 años tendrá 2 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 2
+- B) 8
+- C) 10
+- D) 6
+
+**Respuesta: A.** Con x = edad de la hija: 5x + 6 = 2(x + 6) ⇒ 3x = 6 ⇒ x = 2. Comprobación: madre 10, dentro de 6 años 16 = 2×8.
+
+## 8b92163c34 · media · ecuacion
+*Test 042 (2026-12-08), ejercicio 23*
+
+x/2 + x/3 = 20. ¿Cuánto vale x?
+
+- A) 27
+- B) 24
+- C) 29
+- D) 14
+
+**Respuesta: B.** x/2 + x/3 = 5x/6 = 20 ⇒ x = 20×6/5 = 24.
+
+## 402d75d10c · fácil · cabezas_patas
+*Test 042 (2026-12-08), ejercicio 25*
+
+Se venden 11 entradas, unas de 5 € y otras de 3 €, y se recaudan 37 €. ¿Cuántas entradas de 5 € se vendieron?
+
+- A) 6
+- B) 4
+- C) 2
+- D) 9
+
+**Respuesta: C.** Supón que todos son del tipo menor (3): 11×3 = 33. Sobran 4, y cada cambio añade 2. 4 ÷ 2 = 2 entradas de 5 €.

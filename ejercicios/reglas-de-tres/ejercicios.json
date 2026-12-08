@@ -2702,5 +2702,101 @@
   "truco": "Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 20 = 100; 100 ÷ 4 = 25.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "64c4ff4339",
+  "test": "psicotecnico_042_dificil.pdf",
+  "numero": 42,
+  "fecha": "2026-12-08",
+  "modo": "diario",
+  "n": 19,
+  "subtipo": "inversa",
+  "dificultad": "media",
+  "enunciado": "Un tren a 3 km/h tarda 15 h en llegar. ¿Cuántas horas tardará a 5 km/h?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "25 h",
+   "9 h",
+   "7 h",
+   "18 h"
+  ],
+  "correcta": "B",
+  "truco": "Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 3 × 15 = 45; 45 ÷ 5 = 9.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "afe1afa213",
+  "test": "psicotecnico_042_dificil.pdf",
+  "numero": 42,
+  "fecha": "2026-12-08",
+  "modo": "diario",
+  "n": 20,
+  "subtipo": "compuesta",
+  "dificultad": "media",
+  "enunciado": "3 máquinas fabrican 60 piezas en 5 horas. ¿Cuántas piezas fabrican 7 máquinas en 7 horas?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "140",
+   "84",
+   "196",
+   "198"
+  ],
+  "correcta": "C",
+  "truco": "Piezas por máquina y hora: 60 ÷ (3×5) = 4. Luego 7×7×4 = 196.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "029d28deb5",
+  "test": "psicotecnico_042_dificil.pdf",
+  "numero": 42,
+  "fecha": "2026-12-08",
+  "modo": "diario",
+  "n": 24,
+  "subtipo": "compuesta",
+  "dificultad": "media",
+  "enunciado": "6 máquinas fabrican 36 piezas en 2 horas. ¿Cuántas piezas fabrican 2 máquinas en 8 horas?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "12",
+   "144",
+   "48",
+   "58"
+  ],
+  "correcta": "C",
+  "truco": "Piezas por máquina y hora: 36 ÷ (6×2) = 3. Luego 2×8×3 = 48.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "0829425ea4",
+  "test": "psicotecnico_042_dificil.pdf",
+  "numero": 42,
+  "fecha": "2026-12-08",
+  "modo": "diario",
+  "n": 26,
+  "subtipo": "directa",
+  "dificultad": "facil",
+  "enunciado": "Un coche recorre 18 km con 6 litros. ¿Cuántos km recorre con 14 litros?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "36 km",
+   "26 km",
+   "42 km",
+   "43 km"
+  ],
+  "correcta": "C",
+  "truco": "Busca el valor de una unidad: 18 ÷ 6 = 3; luego ×14. No sumes la diferencia (8) al resultado.",
+  "imagen": null,
+  "tiempo": 20
  }
 ]

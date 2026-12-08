@@ -1,6 +1,6 @@
 # Codificación
 
-95 ejercicios · fácil: 35 · media: 45 · difícil: 15
+100 ejercicios · fácil: 38 · media: 47 · difícil: 15
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1141,3 +1141,63 @@ Llamamos amarillo al verde, azul al amarillo y verde al azul. Con esos nombres, 
 - D) verde
 
 **Respuesta: B.** La hierba es verde de verdad, y a ese color ahora lo llamamos amarillo.
+
+## b3c069aca9 · fácil · valor_palabra
+*Test 042 (2026-12-08), ejercicio 1*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra SOL?
+
+- A) 47
+- B) 46
+- C) 48
+- D) 49
+
+**Respuesta: C.** Posiciones: 20(S) + 16(O) + 12(L) = 48. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 1f9c832f80 · fácil · cesar
+*Test 042 (2026-12-08), ejercicio 7*
+
+En un código, PUERTA se escribe OTDQSZ. Con el mismo código, ¿cómo se escribe PINO?
+
+- A) OHMÑ
+- B) ÑGLN
+- C) OHMN
+- D) PINO
+
+**Respuesta: A.** Cada letra se desplaza -1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 6d0e9f6254 · fácil · valor_palabra
+*Test 042 (2026-12-08), ejercicio 8*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra LAGO?
+
+- A) 35
+- B) 39
+- C) 37
+- D) 36
+
+**Respuesta: D.** Posiciones: 12(L) + 1(A) + 7(G) + 16(O) = 36. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 0b97068f79 · media · digitos
+*Test 042 (2026-12-08), ejercicio 21*
+
+En un código, CFSL = 6487 y FGLM = 4273. Con el mismo código, ¿cómo se escribe SGSF?
+
+- A) 2884
+- B) 8284
+- C) 8285
+- D) 4828
+
+**Respuesta: B.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: C=6, F=4, G=2, L=7, M=3, S=8.
+
+## 7031eb543c · media · digitos
+*Test 042 (2026-12-08), ejercicio 27*
+
+En un código, HBCL = 3159 y FOCL = 6859. Con el mismo código, ¿cómo se escribe HOFL?
+
+- A) 9683
+- B) 3869
+- C) 8369
+- D) 3861
+
+**Respuesta: B.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=1, C=5, F=6, H=3, L=9, O=8.

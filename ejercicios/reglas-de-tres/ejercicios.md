@@ -1,6 +1,6 @@
 # Reglas de tres
 
-118 ejercicios · fácil: 40 · media: 51 · difícil: 27
+122 ejercicios · fácil: 41 · media: 54 · difícil: 27
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1417,3 +1417,51 @@ Ana pinta una pared en 12 h y Luis en 4 h. ¿Cuánto tardan trabajando juntos?
 - D) 26 horas
 
 **Respuesta: B.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 20 = 100; 100 ÷ 4 = 25.
+
+## 64c4ff4339 · media · inversa
+*Test 042 (2026-12-08), ejercicio 19*
+
+Un tren a 3 km/h tarda 15 h en llegar. ¿Cuántas horas tardará a 5 km/h?
+
+- A) 25 h
+- B) 9 h
+- C) 7 h
+- D) 18 h
+
+**Respuesta: B.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 3 × 15 = 45; 45 ÷ 5 = 9.
+
+## afe1afa213 · media · compuesta
+*Test 042 (2026-12-08), ejercicio 20*
+
+3 máquinas fabrican 60 piezas en 5 horas. ¿Cuántas piezas fabrican 7 máquinas en 7 horas?
+
+- A) 140
+- B) 84
+- C) 196
+- D) 198
+
+**Respuesta: C.** Piezas por máquina y hora: 60 ÷ (3×5) = 4. Luego 7×7×4 = 196.
+
+## 029d28deb5 · media · compuesta
+*Test 042 (2026-12-08), ejercicio 24*
+
+6 máquinas fabrican 36 piezas en 2 horas. ¿Cuántas piezas fabrican 2 máquinas en 8 horas?
+
+- A) 12
+- B) 144
+- C) 48
+- D) 58
+
+**Respuesta: C.** Piezas por máquina y hora: 36 ÷ (6×2) = 3. Luego 2×8×3 = 48.
+
+## 0829425ea4 · fácil · directa
+*Test 042 (2026-12-08), ejercicio 26*
+
+Un coche recorre 18 km con 6 litros. ¿Cuántos km recorre con 14 litros?
+
+- A) 36 km
+- B) 26 km
+- C) 42 km
+- D) 43 km
+
+**Respuesta: C.** Busca el valor de una unidad: 18 ÷ 6 = 3; luego ×14. No sumes la diferencia (8) al resultado.

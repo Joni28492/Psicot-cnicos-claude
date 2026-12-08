@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-35 ejercicios · fácil: 6 · media: 9 · difícil: 20
+41 ejercicios · fácil: 6 · media: 11 · difícil: 24
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -573,3 +573,101 @@ Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plant
 - D) Elena
 
 **Respuesta: C.** Comprueba cada caso con la norma: Elena: sí (65 o más años o antigüedad suficiente); Luis: sí (65 o más años o antigüedad suficiente); Hugo: no (tiene recibos pendientes); Marta: sí (65 o más años o antigüedad suficiente).
+
+## e72bc230b1 · difícil · texto_largo
+*Test 042 (2026-12-08), ejercicio 11*
+
+> La Universidad Politécnica de Santa Marina, fundado en 1976, organiza su actividad en cuatro áreas: Informática, Arquitectura, Telecomunicaciones y Química. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los estudiantes, y la edición de 2025 dedica un apartado extenso a explicar qué ha cambiado respecto a 2024. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2024, porque entonces se contabilizaba de otro modo.
+
+> En 2024, el área de Informática contaba con 80 docentes. El área de Arquitectura tenía 30 docentes menos que el área de Informática. El área de Telecomunicaciones tenía la mitad de docentes que el área de Informática. El área de Química tenía 20 docentes menos que el área de Telecomunicaciones. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2025, la plantilla evolucionó de forma desigual: el área de Informática redujo su plantilla un 20%; el área de Arquitectura redujo su plantilla un 10%; el área de Telecomunicaciones aumentó su plantilla un 50%; el área de Química aumentó su plantilla un 50%. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2025 fue de 40 millones de euros. Su reparto fue el siguiente: el área de Informática recibió una cuarta parte, el área de Arquitectura recibió un octavo, el área de Telecomunicaciones recibió la mitad, y el resto se destinó al área de Química. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2025, medida en matrículas, el área de Informática alcanzó 320, el área de Arquitectura alcanzó 585, el área de Telecomunicaciones alcanzó 420, el área de Química alcanzó 270. En conjunto, la actividad total de 2025 fue un 25% superior a la de 2024. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los docentes de nueva incorporación se ha retrasado, que el área de Arquitectura depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2027, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2025 más de 9 matrículas por cada profesional y contar con un presupuesto inferior a 20 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 1.200 estudiantes encuestados: el 80% se declaró satisfecho con la docencia y, de entre estos, el 25% la calificó de «excelente». La junta que aprobó la memoria se celebró el sábado 23 de agosto de 2025; la auditoría externa comenzó 60 días después de la junta, y el informe de la auditoría se entregó 15 días después de su comienzo.
+
+¿Cuál de las siguientes afirmaciones es FALSA según el texto?
+
+- A) Al terminar 2025, el área de Química tenía más docentes que el área de Arquitectura.
+- B) El área de Telecomunicaciones registró más matrículas en total que el área de Informática.
+- C) El área de Arquitectura registró más matrículas en total que el área de Telecomunicaciones.
+- D) El área de Informática tenía más docentes que el área de Telecomunicaciones en 2024.
+
+**Respuesta: A.** Las otras tres se comprueban con las cifras del texto; la falsa es: «Al terminar 2025, el área de Química tenía más docentes que el área de Arquitectura.»
+
+## 0d0122a1f5 · media · texto_largo
+*Test 042 (2026-12-08), ejercicio 12*
+
+*(Pregunta sobre el texto del grupo 3988c0d7, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es cierta según el texto?
+
+- A) El área de Telecomunicaciones registró más matrículas en total que el área de Arquitectura.
+- B) Al terminar 2025, el área de Telecomunicaciones tenía más docentes que el área de Arquitectura.
+- C) Al terminar 2025, el área de Telecomunicaciones tenía más docentes que el área de Informática.
+- D) La dirección afirma que el reparto del presupuesto depende de la evolución de la plantilla.
+
+**Respuesta: B.** Comprobando con las cifras del texto, solo es cierta: «Al terminar 2025, el área de Telecomunicaciones tenía más docentes que el área de Arquitectura.»
+
+## d7f387325c · difícil · texto_largo
+*Test 042 (2026-12-08), ejercicio 13*
+
+*(Pregunta sobre el texto del grupo 3988c0d7, más arriba.)*
+
+¿Cuántas matrículas se registraron en total en 2024?
+
+- A) 1.570
+- B) 1.595
+- C) 1.196
+- D) 1.276
+
+**Respuesta: D.** El total de 2025 (1.595) es un 25% mayor que el anterior: 1.595 ÷ 1.25 = 1.276.
+
+## 752b96e157 · difícil · texto_largo
+*Test 042 (2026-12-08), ejercicio 14*
+
+*(Pregunta sobre el texto del grupo 3988c0d7, más arriba.)*
+
+¿Cuántos estudiantes la calificaron de «excelente»?
+
+- A) 240
+- B) 238
+- C) 960
+- D) 300
+
+**Respuesta: A.** El 25% se aplica solo a los satisfechos: 960 × 25% = 240.
+
+## 9a93d3acde · difícil · texto_largo
+*Test 042 (2026-12-08), ejercicio 15*
+
+*(Pregunta sobre el texto del grupo 3988c0d7, más arriba.)*
+
+¿Qué área registró más actividad por cada profesional en el año?
+
+- A) Arquitectura
+- B) Química
+- C) Telecomunicaciones
+- D) Informática
+
+**Respuesta: A.** Actividad ÷ plantilla actual: Informática 320÷64 = 5; Arquitectura 585÷45 = 13; Telecomunicaciones 420÷60 = 7; Química 270÷30 = 9.
+
+## 42c0fc6395 · media · texto_largo
+*Test 042 (2026-12-08), ejercicio 16*
+
+*(Pregunta sobre el texto del grupo 3988c0d7, más arriba.)*
+
+¿Cuántos docentes tenía el área de Arquitectura al terminar 2025?
+
+- A) 45
+- B) 55
+- C) 35
+- D) 50
+
+**Respuesta: A.** En 2024 tenía 50 y su plantilla varió un -10%: 45.

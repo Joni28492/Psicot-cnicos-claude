@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-65 ejercicios · fácil: 8 · media: 13 · difícil: 44
+68 ejercicios · fácil: 9 · media: 13 · difícil: 46
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -586,3 +586,30 @@
 ![ejercicio](img/f6538e0ce1.png)
 
 **Respuesta: D.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## a52f404ef7 · difícil · figura
+*Test 042 (2026-12-08), ejercicio 30*
+
+¿Qué figura se forma al plegar este desarrollo? (tetraedro)
+
+![ejercicio](img/a52f404ef7.png)
+
+**Respuesta: A.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## dd55c5a2b7 · difícil · figura
+*Test 042 (2026-12-08), ejercicio 31*
+
+¿Qué figura se forma al plegar este desarrollo? (octaedro)
+
+![ejercicio](img/dd55c5a2b7.png)
+
+**Respuesta: A.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## f7a9e4a844 · fácil · figura
+*Test 042 (2026-12-08), ejercicio 33*
+
+¿Qué desarrollo forma esta figura? (cubo)
+
+![ejercicio](img/f7a9e4a844.png)
+
+**Respuesta: B.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.

@@ -1472,5 +1472,77 @@
   "truco": "Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.",
   "imagen": "img/f6538e0ce1.png",
   "tiempo": 30
+ },
+ {
+  "id": "a52f404ef7",
+  "test": "psicotecnico_042_dificil.pdf",
+  "numero": 42,
+  "fecha": "2026-12-08",
+  "modo": "diario",
+  "n": 30,
+  "subtipo": "figura",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (tetraedro)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/a52f404ef7.png",
+  "tiempo": 30
+ },
+ {
+  "id": "dd55c5a2b7",
+  "test": "psicotecnico_042_dificil.pdf",
+  "numero": 42,
+  "fecha": "2026-12-08",
+  "modo": "diario",
+  "n": 31,
+  "subtipo": "figura",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (octaedro)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/dd55c5a2b7.png",
+  "tiempo": 30
+ },
+ {
+  "id": "f7a9e4a844",
+  "test": "psicotecnico_042_dificil.pdf",
+  "numero": 42,
+  "fecha": "2026-12-08",
+  "modo": "diario",
+  "n": 33,
+  "subtipo": "figura",
+  "dificultad": "facil",
+  "enunciado": "¿Qué desarrollo forma esta figura? (cubo)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.",
+  "imagen": "img/f7a9e4a844.png",
+  "tiempo": 30
  }
 ]

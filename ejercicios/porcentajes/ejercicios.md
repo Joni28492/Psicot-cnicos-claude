@@ -1,6 +1,6 @@
 # Porcentajes
 
-123 ejercicios · fácil: 33 · media: 76 · difícil: 14
+128 ejercicios · fácil: 34 · media: 80 · difícil: 14
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1477,3 +1477,63 @@ Una chaqueta de 200 € tiene un 10% de descuento y, sobre el nuevo precio, otro
 - D) 180 €
 
 **Respuesta: B.** No se suman (35%): se multiplican 90% × 75% = 67,5% del precio ⇒ 135 €.
+
+## 26f4787d17 · media · sube_y_baja
+*Test 042 (2026-12-08), ejercicio 2*
+
+Un precio sube un 30% y después baja un 30%. ¿Cuál es el efecto total?
+
+- A) Baja un 9%
+- B) Baja un 30%
+- C) Sube un 9%
+- D) Se queda igual
+
+**Respuesta: A.** Los porcentajes no se compensan: (1+3/10)·(1−3/10) = 1 − 9/100 ⇒ pierde 9%.
+
+## f638293447 · media · descuentos
+*Test 042 (2026-12-08), ejercicio 4*
+
+Una chaqueta de 200 € tiene un 20% de descuento y, sobre el nuevo precio, otro 10%. ¿Cuánto cuesta?
+
+- A) 160 €
+- B) 144 €
+- C) 148 €
+- D) 140 €
+
+**Respuesta: B.** No se suman (30%): se multiplican 80% × 90% = 72% del precio ⇒ 144 €.
+
+## eec5a8054a · fácil · porcentaje_de
+*Test 042 (2026-12-08), ejercicio 10*
+
+¿Cuánto es el 83⅓% de 30?
+
+- A) 25
+- B) 30
+- C) 28
+- D) 5
+
+**Respuesta: A.** 83⅓% = 5/6. 30 ÷ 6 × 5 = 25.
+
+## 26a294f20d · media · iva
+*Test 042 (2026-12-08), ejercicio 22*
+
+Un producto cuesta 121 € con un IVA del 10%. ¿Cuánto costaba sin IVA?
+
+- A) 107 €
+- B) 120 €
+- C) 110 €
+- D) 108 €
+
+**Respuesta: C.** El precio con IVA es el 110% del original: 121 ÷ 1,1 = 110. Restar el 10% al precio final es el error típico.
+
+## 9b4d5315ca · media · porcentaje_inverso
+*Test 042 (2026-12-08), ejercicio 28*
+
+El 75% de un número es 24. ¿Cuál es el número?
+
+- A) 8
+- B) 96
+- C) 32
+- D) 48
+
+**Respuesta: C.** 75% = 3/4: 24 son 3 partes de 4. Una parte = 8; el total = 32.
