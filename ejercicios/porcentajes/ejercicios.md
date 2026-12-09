@@ -1,6 +1,6 @@
 # Porcentajes
 
-128 ejercicios · fácil: 34 · media: 80 · difícil: 14
+133 ejercicios · fácil: 36 · media: 83 · difícil: 14
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1537,3 +1537,63 @@ El 75% de un número es 24. ¿Cuál es el número?
 - D) 48
 
 **Respuesta: C.** 75% = 3/4: 24 son 3 partes de 4. Una parte = 8; el total = 32.
+
+## 35d782ecd4 · fácil · que_porcentaje
+*Test 043 (2026-12-09), ejercicio 1*
+
+¿Qué porcentaje de 30 es 18?
+
+- A) 60%
+- B) 40%
+- C) 66⅔%
+- D) 18%
+
+**Respuesta: A.** 18/30 se simplifica a 3/5 = 60%.
+
+## 71587e4c03 · media · descuentos
+*Test 043 (2026-12-09), ejercicio 5*
+
+Una chaqueta de 60 € tiene un 50% de descuento y, sobre el nuevo precio, otro 10%. ¿Cuánto cuesta?
+
+- A) 30 €
+- B) 24 €
+- C) 31 €
+- D) 27 €
+
+**Respuesta: D.** No se suman (60%): se multiplican 50% × 90% = 45% del precio ⇒ 27 €.
+
+## b7aeab37fd · fácil · porcentaje_de
+*Test 043 (2026-12-09), ejercicio 17*
+
+¿Cuánto es el 30% de 240?
+
+- A) 168
+- B) 24
+- C) 70
+- D) 72
+
+**Respuesta: D.** 30% = 3/10. 240 ÷ 10 × 3 = 72.
+
+## 243227a5a1 · media · variacion
+*Test 043 (2026-12-09), ejercicio 21*
+
+Un valor pasa de 24 a 36. ¿En qué porcentaje aumenta?
+
+- A) 50%
+- B) 33⅓%
+- C) 100%
+- D) 25%
+
+**Respuesta: A.** Diferencia 12 sobre el valor de partida (24): 1/2 = 50%. Siempre se divide entre el valor inicial.
+
+## 906d0f4ef6 · media · porcentaje_inverso
+*Test 043 (2026-12-09), ejercicio 22*
+
+El 66⅔% de un número es 36. ¿Cuál es el número?
+
+- A) 144
+- B) 18
+- C) 72
+- D) 54
+
+**Respuesta: D.** 66⅔% = 2/3: 36 son 2 partes de 3. Una parte = 18; el total = 54.

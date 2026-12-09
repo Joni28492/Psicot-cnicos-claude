@@ -1,6 +1,6 @@
 # Series
 
-156 ejercicios · fácil: 42 · media: 83 · difícil: 31
+163 ejercicios · fácil: 45 · media: 85 · difícil: 33
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -2185,3 +2185,101 @@
 - D) 95
 
 **Respuesta: A.** Cada término = anterior ×2 +1.
+
+## 85f612dd0a · media · num_creciente
+*Test 043 (2026-12-09), ejercicio 3*
+
+¿Qué número continúa la serie?
+
+**4, 6, 11, 19, 30, ?**
+
+- A) 39
+- B) 41
+- C) 44
+- D) 54
+
+**Respuesta: C.** Las diferencias son 2, 5, 8, 11… y crecen 3 cada vez: la siguiente es +14.
+
+## 90911bf5a7 · fácil · num_geometrica
+*Test 043 (2026-12-09), ejercicio 6*
+
+¿Qué número continúa la serie?
+
+**2, 6, 18, 54, 162, ?**
+
+- A) 216
+- B) 486
+- C) 489
+- D) 270
+
+**Respuesta: B.** Cada término se multiplica por 3.
+
+## 0351e5ecea · fácil · num_aritmetica
+*Test 043 (2026-12-09), ejercicio 7*
+
+¿Qué número continúa la serie?
+
+**29, 40, 51, 62, 73, ?**
+
+- A) 83
+- B) 84
+- C) 81
+- D) 85
+
+**Respuesta: B.** Suma constante: +11 en cada paso.
+
+## 49045000c0 · media · num_alternas
+*Test 043 (2026-12-09), ejercicio 8*
+
+¿Qué número continúa la serie?
+
+**14, 78, 19, 83, 24, 88, 29, ?**
+
+- A) 94
+- B) 34
+- C) 93
+- D) 83
+
+**Respuesta: C.** Dos series entrelazadas: lugares impares +5, lugares pares +5. Toca un lugar par: 88 +5 = 93.
+
+## 8def914a29 · difícil · num_primos_o_triangulares
+*Test 043 (2026-12-09), ejercicio 9*
+
+¿Qué número continúa la serie?
+
+**11, 13, 17, 19, 23, ?**
+
+- A) 25
+- B) 28
+- C) 27
+- D) 29
+
+**Respuesta: D.** Son los números primos consecutivos.
+
+## 438f2b438a · difícil · num_operaciones
+*Test 043 (2026-12-09), ejercicio 11*
+
+¿Qué número continúa la serie?
+
+**2, 5, 11, 23, 47, ?**
+
+- A) 95
+- B) 71
+- C) 92
+- D) 94
+
+**Respuesta: A.** Cada término = anterior ×2 +1.
+
+## 9870a3434b · fácil · num_geometrica
+*Test 043 (2026-12-09), ejercicio 23*
+
+¿Qué número continúa la serie?
+
+**4, 16, 64, 256, 1.024, ?**
+
+- A) 4.106
+- B) 1.792
+- C) 4.096
+- D) 1.280
+
+**Respuesta: C.** Cada término se multiplica por 4.

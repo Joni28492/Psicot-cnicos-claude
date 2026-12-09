@@ -1,6 +1,6 @@
 # Combinatoria
 
-146 ejercicios · fácil: 50 · media: 66 · difícil: 30
+150 ejercicios · fácil: 50 · media: 68 · difícil: 32
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1753,3 +1753,51 @@ De 9 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos
 - D) 3.024
 
 **Respuesta: A.** El orden no importa: 9×8×7×6 ÷ 4! = 3.024 ÷ 24 = 126.
+
+## 0a73d37fe4 · difícil · combinaciones
+*Test 043 (2026-12-09), ejercicio 2*
+
+De 9 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos hay?
+
+- A) 3.024
+- B) 6.561
+- C) 126
+- D) 36
+
+**Respuesta: C.** El orden no importa: 9×8×7×6 ÷ 4! = 3.024 ÷ 24 = 126.
+
+## 189a2ca18f · difícil · permutaciones
+*Test 043 (2026-12-09), ejercicio 10*
+
+¿De cuántas formas se pueden sentar 4 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 16
+- B) 2
+- C) 6
+- D) 24
+
+**Respuesta: C.** Se fija a una persona y las demás se ordenan: (4−1)! = 6.
+
+## 340d6c6ce3 · media · variaciones
+*Test 043 (2026-12-09), ejercicio 14*
+
+Con 5 libros distintos se llenan 2 huecos de una estantería, uno por hueco. ¿De cuántas formas distintas?
+
+- A) 120
+- B) 20
+- C) 10
+- D) 25
+
+**Respuesta: B.** 5 elementos en 2 espacios sin repetir, importa el orden: 5×4 = 20 (empiezas con 5 opciones y cada espacio tiene una menos).
+
+## b3a667397f · media · variaciones
+*Test 043 (2026-12-09), ejercicio 15*
+
+Hay 7 elementos distintos y 3 espacios en fila. Se coloca un elemento en cada espacio sin repetir ninguno. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 343
+- B) 5.040
+- C) 35
+- D) 210
+
+**Respuesta: D.** 7 elementos en 3 espacios sin repetir, importa el orden: 7×6×5 = 210 (empiezas con 7 opciones y cada espacio tiene una menos).

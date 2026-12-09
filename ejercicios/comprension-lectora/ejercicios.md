@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-41 ejercicios · fácil: 6 · media: 11 · difícil: 24
+42 ejercicios · fácil: 6 · media: 11 · difícil: 25
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -671,3 +671,21 @@ Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plant
 - D) 50
 
 **Respuesta: A.** En 2024 tenía 50 y su plantilla varió un -10%: 45.
+
+## 6d47842c5d · difícil · reglas
+*Test 043 (2026-12-09), ejercicio 4*
+
+> El gimnasio municipal aplica la tarifa reducida a las personas de 65 años o más y a las que llevan más de 8 años en el centro. Quien tenga recibos pendientes no puede acogerse a la tarifa reducida, sea cual sea su situación.
+
+> Se recibieron cuatro solicitudes. Nuria tiene 25 años, lleva 11 años en el gimnasio. Hugo tiene 26 años, lleva 7 años en el gimnasio y tiene recibos pendientes. Sara tiene 55 años, lleva 4 años en el gimnasio y tiene recibos pendientes. Iván tiene 71 años, lleva 7 años en el gimnasio y tiene recibos pendientes.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A quién se le concederá la tarifa reducida?
+
+- A) Sara
+- B) Nuria
+- C) Hugo
+- D) Iván
+
+**Respuesta: B.** Comprueba cada caso con la norma: Nuria: sí (65 o más años o antigüedad suficiente); Hugo: no (tiene recibos pendientes); Sara: no (tiene recibos pendientes); Iván: no (tiene recibos pendientes).

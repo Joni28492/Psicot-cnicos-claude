@@ -1,6 +1,6 @@
 # Problemas
 
-177 ejercicios · fácil: 61 · media: 77 · difícil: 39
+184 ejercicios · fácil: 64 · media: 81 · difícil: 39
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2125,3 +2125,87 @@ Se venden 11 entradas, unas de 5 € y otras de 3 €, y se recaudan 37 €. ¿C
 - D) 9
 
 **Respuesta: C.** Supón que todos son del tipo menor (3): 11×3 = 33. Sobran 4, y cada cambio añade 2. 4 ÷ 2 = 2 entradas de 5 €.
+
+## efc0c4de2b · fácil · cabezas_patas
+*Test 043 (2026-12-09), ejercicio 12*
+
+En un aparcamiento hay motos y coches. En total hay 25 vehículos y 64 ruedas. ¿Cuántos coches hay?
+
+- A) 14
+- B) 7
+- C) 16
+- D) 18
+
+**Respuesta: B.** Supón que todos son del tipo menor (2): 25×2 = 50. Sobran 14, y cada cambio añade 2. 14 ÷ 2 = 7 coches.
+
+## b16e5a9f0a · media · combinatoria
+*Test 043 (2026-12-09), ejercicio 13*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden escribir con todas las letras de ROMA?
+
+- A) 12
+- B) 24
+- C) 16
+- D) 48
+
+**Respuesta: B.** Cada letra se usa una vez: 4! = 24.
+
+## e63ff1db60 · fácil · cabezas_patas
+*Test 043 (2026-12-09), ejercicio 16*
+
+Se venden 8 entradas, unas de 5 € y otras de 3 €, y se recaudan 36 €. ¿Cuántas entradas de 5 € se vendieron?
+
+- A) 2
+- B) 10
+- C) 12
+- D) 6
+
+**Respuesta: D.** Supón que todos son del tipo menor (3): 8×3 = 24. Sobran 12, y cada cambio añade 2. 12 ÷ 2 = 6 entradas de 5 €.
+
+## a505b3c750 · media · veces
+*Test 043 (2026-12-09), ejercicio 18*
+
+Un padre tiene 3 veces los años de su hijo y entre los dos suman 12. ¿Cuántos años tiene el padre?
+
+- A) 3
+- B) 6
+- C) 9
+- D) 4
+
+**Respuesta: C.** El total son 3+1 = 4 partes iguales: 12 ÷ 4 = 3 (hijo). Padre: 3×3 = 9.
+
+## af64047792 · fácil · mas_que
+*Test 043 (2026-12-09), ejercicio 19*
+
+Ana tiene 16 euros más que Luis, y entre los dos suman 90. ¿Cuántos tiene Ana?
+
+- A) 74
+- B) 61
+- C) 53
+- D) 45
+
+**Respuesta: C.** Quita la diferencia al total: 90 − 16 = 74, a medias = 37 (el menor). El mayor es 37 + 16 = 53.
+
+## f0fbc768e7 · media · ecuacion
+*Test 043 (2026-12-09), ejercicio 20*
+
+x/2 + x/3 = 15. ¿Cuánto vale x?
+
+- A) 18
+- B) 8
+- C) 17
+- D) 19
+
+**Respuesta: A.** x/2 + x/3 = 5x/6 = 15 ⇒ x = 15×6/5 = 18.
+
+## 78e267c2f8 · media · ecuacion
+*Test 043 (2026-12-09), ejercicio 24*
+
+Si 4x + 9 = 1x + 45, ¿cuánto vale x?
+
+- A) 12
+- B) 7
+- C) 9
+- D) 15
+
+**Respuesta: A.** Pasa las x a un lado: 3x = 36 ⇒ x = 12.

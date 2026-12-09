@@ -1,6 +1,6 @@
 # Series de fichas
 
-80 ejercicios · fácil: 30 · media: 18 · difícil: 32
+84 ejercicios · fácil: 31 · media: 19 · difícil: 34
 
 ## c8c6dc22f1 · fácil · domino_fila
 *Test 010 (2026-11-06), ejercicio 33*
@@ -721,3 +721,39 @@
 ![ejercicio](img/72dd3ca80c.png)
 
 **Respuesta: D.** Mira cada mitad por separado: la mitad izquierda sube 1 y la derecha sube 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 2–5.
+
+## 9a37406182 · fácil · domino_fila_vertical
+*Test 043 (2026-12-09), ejercicio 26*
+
+¿Qué ficha de dominó continúa la serie? (en fila, con las fichas de pie, de izquierda a derecha)
+
+![ejercicio](img/9a37406182.png)
+
+**Respuesta: C.** Mira cada mitad por separado: la mitad superior sube 3 y la inferior sube 2 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 3–2.
+
+## 96ebf47c67 · difícil · domino_circulo
+*Test 043 (2026-12-09), ejercicio 28*
+
+¿Qué ficha de dominó continúa la serie? (en círculo, en el sentido de las agujas del reloj desde la ficha de inicio)
+
+![ejercicio](img/96ebf47c67.png)
+
+**Respuesta: B.** Mira cada mitad por separado: las dos mitades suben 2 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 3–1.
+
+## 7fb7e03188 · media · domino_dos_filas
+*Test 043 (2026-12-09), ejercicio 30*
+
+¿Qué ficha de dominó continúa la serie? (en dos filas, de izquierda a derecha y de arriba abajo)
+
+![ejercicio](img/7fb7e03188.png)
+
+**Respuesta: C.** Mira cada mitad por separado: las dos mitades suben 2 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 4–0.
+
+## 6fac418957 · difícil · domino_espiral
+*Test 043 (2026-12-09), ejercicio 31*
+
+¿Qué ficha de dominó continúa la serie? (en espiral, desde la ficha de inicio hacia fuera)
+
+![ejercicio](img/6fac418957.png)
+
+**Respuesta: C.** Mira cada mitad por separado: la mitad izquierda se queda igual y la derecha sube 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 5–4.
