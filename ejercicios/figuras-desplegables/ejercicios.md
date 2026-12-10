@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-68 ejercicios · fácil: 9 · media: 13 · difícil: 46
+72 ejercicios · fácil: 10 · media: 13 · difícil: 49
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -613,3 +613,39 @@
 ![ejercicio](img/f7a9e4a844.png)
 
 **Respuesta: B.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 2c3f5f0910 · difícil · figura
+*Test 044 (2026-12-10), ejercicio 31*
+
+¿Qué desarrollo forma esta figura? (octaedro)
+
+![ejercicio](img/2c3f5f0910.png)
+
+**Respuesta: A.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 955433a812 · difícil · figura
+*Test 044 (2026-12-10), ejercicio 38*
+
+¿Qué desarrollo forma esta figura? (octaedro)
+
+![ejercicio](img/955433a812.png)
+
+**Respuesta: B.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 7cc3fef270 · difícil · figura
+*Test 044 (2026-12-10), ejercicio 39*
+
+¿Qué figura se forma al plegar este desarrollo? (pirámide cuadrada)
+
+![ejercicio](img/7cc3fef270.png)
+
+**Respuesta: C.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## dd1eb51eb5 · fácil · figura
+*Test 044 (2026-12-10), ejercicio 40*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/dd1eb51eb5.png)
+
+**Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.

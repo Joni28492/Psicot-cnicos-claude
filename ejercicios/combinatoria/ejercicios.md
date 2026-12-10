@@ -1,6 +1,6 @@
 # Combinatoria
 
-150 ejercicios · fácil: 50 · media: 68 · difícil: 32
+156 ejercicios · fácil: 52 · media: 71 · difícil: 33
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1801,3 +1801,75 @@ Hay 7 elementos distintos y 3 espacios en fila. Se coloca un elemento en cada es
 - D) 210
 
 **Respuesta: D.** 7 elementos en 3 espacios sin repetir, importa el orden: 7×6×5 = 210 (empiezas con 7 opciones y cada espacio tiene una menos).
+
+## a1fc9d6103 · media · variaciones
+*Test 044 (2026-12-10), ejercicio 4*
+
+Hay 9 elementos distintos y 3 espacios en fila. Se coloca un elemento en cada espacio sin repetir ninguno. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 84
+- B) 729
+- C) 504
+- D) 362.880
+
+**Respuesta: C.** 9 elementos en 3 espacios sin repetir, importa el orden: 9×8×7 = 504 (empiezas con 9 opciones y cada espacio tiene una menos).
+
+## bef426b52a · media · combinaciones
+*Test 044 (2026-12-10), ejercicio 6*
+
+¿Cuántos tríos distintos se pueden formar con 9 amigos?
+
+- A) 84
+- B) 729
+- C) 504
+- D) 27
+
+**Respuesta: A.** El orden no importa: 9×8×7 ÷ 3! = 504 ÷ 6 = 84.
+
+## 4e6f8b001f · difícil · permutaciones
+*Test 044 (2026-12-10), ejercicio 7*
+
+5 amigos se sientan en una fila de 5 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?
+
+- A) 48
+- B) 12
+- C) 24
+- D) 120
+
+**Respuesta: A.** Ana y Luis forman un bloque: 4 elementos → 4! = 24, y el bloque se puede dar la vuelta (×2): 48.
+
+## 35e8256d7c · fácil · variaciones
+*Test 044 (2026-12-10), ejercicio 8*
+
+Se pintan 3 casillas en fila con uno de 4 colores, pudiendo repetir colores. ¿Cuántas formas hay?
+
+- A) 24
+- B) 4
+- C) 64
+- D) 12
+
+**Respuesta: C.** Cada espacio tiene 4 opciones, que se repiten: 4×4×4 = 4^3 = 64.
+
+## a49e645fa3 · fácil · variaciones
+*Test 044 (2026-12-10), ejercicio 13*
+
+Hay 2 espacios y cada uno se rellena con uno de 6 elementos distintos, pudiendo repetirse. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 30
+- B) 12
+- C) 15
+- D) 36
+
+**Respuesta: D.** Cada espacio tiene 6 opciones, que se repiten: 6×6 = 6^2 = 36.
+
+## 97190c27cf · media · permutaciones
+*Test 044 (2026-12-10), ejercicio 14*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden formar reordenando todas las letras de PEPE?
+
+- A) 6
+- B) 12
+- C) 3
+- D) 24
+
+**Respuesta: A.** 4! dividido entre las repeticiones (P×2, E×2): 24 ÷ 4 = 6.

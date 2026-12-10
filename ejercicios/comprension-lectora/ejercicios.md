@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-42 ejercicios · fácil: 6 · media: 11 · difícil: 25
+43 ejercicios · fácil: 6 · media: 12 · difícil: 25
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -689,3 +689,21 @@ Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plant
 - D) Iván
 
 **Respuesta: B.** Comprueba cada caso con la norma: Nuria: sí (65 o más años o antigüedad suficiente); Hugo: no (tiene recibos pendientes); Sara: no (tiene recibos pendientes); Iván: no (tiene recibos pendientes).
+
+## b687dd9c3d · media · reglas
+*Test 044 (2026-12-10), ejercicio 25*
+
+> El bono joven de transporte pueden obtenerlo las personas empadronadas en la ciudad que tengan entre 18 y 30 años, ambos incluidos. Las personas con carné de familia numerosa pueden obtenerlo a cualquier edad, pero también deben estar empadronadas.
+
+> Se recibieron cuatro solicitudes. Raúl tiene 31 años, figura en el padrón de la ciudad. Iván tiene 14 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Hugo tiene 14 años, no figura en el padrón de la ciudad. Nuria tiene 17 años, figura en el padrón de la ciudad y presenta carné de familia numerosa.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A cuántas de las cuatro solicitudes se les concederá el bono joven?
+
+- A) 3
+- B) 0
+- C) 1
+- D) 2
+
+**Respuesta: D.** Comprueba cada caso con la norma: Raúl: no (fuera de edad y sin familia numerosa); Iván: sí (familia numerosa); Hugo: no (no figura en el padrón); Nuria: sí (familia numerosa).

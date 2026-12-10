@@ -1864,5 +1864,101 @@
   "truco": "La tarta tiene 8 sectores. En cada paso pierde 1 sector relleno.",
   "imagen": "img/c3ca6b6563.png",
   "tiempo": 30
+ },
+ {
+  "id": "f5d3602ff4",
+  "test": "psicotecnico_044_dificil.pdf",
+  "numero": 44,
+  "fecha": "2026-12-10",
+  "modo": "diario",
+  "n": 33,
+  "subtipo": "tarta",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué gráfico circular continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "La tarta tiene 10 sectores. En cada paso el bloque relleno gira 1 sector a la izquierda y pierde 1 sector relleno.",
+  "imagen": "img/f5d3602ff4.png",
+  "tiempo": 30
+ },
+ {
+  "id": "022929338a",
+  "test": "psicotecnico_044_dificil.pdf",
+  "numero": 44,
+  "fecha": "2026-12-10",
+  "modo": "diario",
+  "n": 34,
+  "subtipo": "puntos",
+  "dificultad": "media",
+  "enunciado": "¿Qué círculo continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Hay 10 posiciones. El punto negro se mueve 1 posición en sentido antihorario y el punto blanco 3 posiciones en sentido antihorario en cada paso.",
+  "imagen": "img/022929338a.png",
+  "tiempo": 30
+ },
+ {
+  "id": "5f311a1f4c",
+  "test": "psicotecnico_044_dificil.pdf",
+  "numero": 44,
+  "fecha": "2026-12-10",
+  "modo": "diario",
+  "n": 35,
+  "subtipo": "tarta",
+  "dificultad": "media",
+  "enunciado": "¿Qué gráfico circular continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "La tarta tiene 12 sectores. En cada paso gana 2 sectores rellenos.",
+  "imagen": "img/5f311a1f4c.png",
+  "tiempo": 30
+ },
+ {
+  "id": "7035a2dcfe",
+  "test": "psicotecnico_044_dificil.pdf",
+  "numero": 44,
+  "fecha": "2026-12-10",
+  "modo": "diario",
+  "n": 36,
+  "subtipo": "reloj",
+  "dificultad": "media",
+  "enunciado": "¿Qué reloj continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Sigue cada aguja por separado: la corta y gruesa retrocede 1 hora en cada reloj y la larga y fina retrocede 2 horas (cada marca es una hora del reloj).",
+  "imagen": "img/7035a2dcfe.png",
+  "tiempo": 30
  }
 ]

@@ -1,6 +1,6 @@
 # Reglas de tres
 
-122 ejercicios · fácil: 41 · media: 54 · difícil: 27
+128 ejercicios · fácil: 42 · media: 58 · difícil: 28
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1465,3 +1465,75 @@ Un coche recorre 18 km con 6 litros. ¿Cuántos km recorre con 14 litros?
 - D) 43 km
 
 **Respuesta: C.** Busca el valor de una unidad: 18 ÷ 6 = 3; luego ×14. No sumes la diferencia (8) al resultado.
+
+## 7cd4bcaa1a · media · compuesta
+*Test 044 (2026-12-10), ejercicio 9*
+
+2 máquinas fabrican 12 piezas en 3 horas. ¿Cuántas piezas fabrican 5 máquinas en 8 horas?
+
+- A) 80
+- B) 90
+- C) 32
+- D) 30
+
+**Respuesta: A.** Piezas por máquina y hora: 12 ÷ (2×3) = 2. Luego 5×8×2 = 80.
+
+## 7d3cf37c6e · media · compuesta
+*Test 044 (2026-12-10), ejercicio 11*
+
+3 máquinas fabrican 168 piezas en 7 horas. ¿Cuántas piezas fabrican 4 máquinas en 6 horas?
+
+- A) 224
+- B) 202
+- C) 192
+- D) 144
+
+**Respuesta: C.** Piezas por máquina y hora: 168 ÷ (3×7) = 8. Luego 4×6×8 = 192.
+
+## d47a96f85f · difícil · trabajo_conjunto
+*Test 044 (2026-12-10), ejercicio 16*
+
+Una impresora hace un trabajo en 20 min y otra en 5 min. ¿Cuánto tardan las dos juntas?
+
+- A) 15 min
+- B) 4 min
+- C) 25 min
+- D) 12 min
+
+**Respuesta: B.** Suma lo que hace cada uno en una hora: 1/20 + 1/5 = 25/100 ⇒ tardan 100/25 = 4. Atajo: producto ÷ suma.
+
+## e4fd2de919 · media · inversa
+*Test 044 (2026-12-10), ejercicio 18*
+
+2 obreros tardan 6 días en hacer una obra. ¿Cuántos días tardarían 3 obreros?
+
+- A) 1 días
+- B) 6 días
+- C) 4 días
+- D) 9 días
+
+**Respuesta: C.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 2 × 6 = 12; 12 ÷ 3 = 4.
+
+## 4e147e5188 · media · inversa
+*Test 044 (2026-12-10), ejercicio 24*
+
+Con 5 cajeros se atiende la cola en 24 minutos. ¿Cuántos minutos con 8 cajeros?
+
+- A) 16 minutos
+- B) 5 minutos
+- C) 15 minutos
+- D) 27 minutos
+
+**Respuesta: C.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 24 = 120; 120 ÷ 8 = 15.
+
+## 481a6f10a6 · fácil · directa
+*Test 044 (2026-12-10), ejercicio 26*
+
+Un grifo vierte 10 litros en 4 minutos. ¿Cuántos litros vierte en 10 minutos?
+
+- A) 16 litros
+- B) 4 litros
+- C) 26 litros
+- D) 25 litros
+
+**Respuesta: D.** Busca el valor de una unidad: 10 ÷ 4 = 2,5; luego ×10. No sumes la diferencia (6) al resultado.

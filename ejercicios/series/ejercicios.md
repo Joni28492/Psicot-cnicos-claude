@@ -1,6 +1,6 @@
 # Series
 
-163 ejercicios · fácil: 45 · media: 85 · difícil: 33
+172 ejercicios · fácil: 48 · media: 89 · difícil: 35
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -2283,3 +2283,129 @@
 - D) 1.280
 
 **Respuesta: C.** Cada término se multiplica por 4.
+
+## 7b4d85b99a · media · letras_alternas
+*Test 044 (2026-12-10), ejercicio 1*
+
+¿Qué letra continúa la serie?
+
+**X, M, Y, P, Z, T, A, ?**
+
+- A) V
+- B) B
+- C) Z
+- D) X
+
+**Respuesta: D.** Son dos series entrelazadas: posiciones impares +1 y pares +4. Falta la de las pares. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 3b56d3ac57 · difícil · num_dos_operaciones
+*Test 044 (2026-12-10), ejercicio 2*
+
+¿Qué número continúa la serie?
+
+**3, 6, 12, 15, 30, ?**
+
+- A) 45
+- B) 60
+- C) 38
+- D) 33
+
+**Respuesta: D.** Se alternan dos operaciones: +3 y ×2.
+
+## 84b3c3660f · media · num_alternas
+*Test 044 (2026-12-10), ejercicio 10*
+
+¿Qué número continúa la serie?
+
+**15, 48, 20, 46, 25, 44, 30, ?**
+
+- A) 43
+- B) 42
+- C) 45
+- D) 35
+
+**Respuesta: B.** Dos series entrelazadas: lugares impares +5, lugares pares -2. Toca un lugar par: 44 -2 = 42.
+
+## f37438ddb4 · fácil · num_cuadrados
+*Test 044 (2026-12-10), ejercicio 12*
+
+¿Qué número continúa la serie?
+
+**1, 4, 9, 16, 25, ?**
+
+- A) 38
+- B) 36
+- C) 31
+- D) 72
+
+**Respuesta: B.** Son cuadrados: 1², 2², 3²… El siguiente es 6² = 36.
+
+## 21d8b4be5b · fácil · num_geometrica
+*Test 044 (2026-12-10), ejercicio 15*
+
+¿Qué número continúa la serie?
+
+**4, 16, 64, 256, 1.024, ?**
+
+- A) 4.097
+- B) 1.280
+- C) 1.792
+- D) 4.096
+
+**Respuesta: D.** Cada término se multiplica por 4.
+
+## c5cd073dd1 · media · num_fibonacci
+*Test 044 (2026-12-10), ejercicio 19*
+
+¿Qué número continúa la serie?
+
+**2, 6, 8, 14, 22, ?**
+
+- A) 37
+- B) 31
+- C) 30
+- D) 36
+
+**Respuesta: D.** Cada término es la suma de los dos anteriores.
+
+## de52e55b98 · media · num_creciente
+*Test 044 (2026-12-10), ejercicio 20*
+
+¿Qué número continúa la serie?
+
+**16, 18, 21, 25, 30, ?**
+
+- A) 35
+- B) 31
+- C) 46
+- D) 36
+
+**Respuesta: D.** Las diferencias son 2, 3, 4, 5… y crecen 1 cada vez: la siguiente es +6.
+
+## 7c46c1d965 · fácil · num_cuadrados
+*Test 044 (2026-12-10), ejercicio 22*
+
+¿Qué número continúa la serie?
+
+**15, 24, 35, 48, 63, ?**
+
+- A) 70
+- B) 81
+- C) 80
+- D) 82
+
+**Respuesta: C.** Son cuadrados -1: 4², 5², 6²… El siguiente es 9² -1 = 80.
+
+## 980c96779a · difícil · num_operaciones
+*Test 044 (2026-12-10), ejercicio 23*
+
+¿Qué número continúa la serie?
+
+**3, 7, 15, 31, 63, ?**
+
+- A) 132
+- B) 126
+- C) 127
+- D) 95
+
+**Respuesta: C.** Cada término = anterior ×2 +1.

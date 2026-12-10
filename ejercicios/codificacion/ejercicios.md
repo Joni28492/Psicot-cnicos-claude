@@ -1,6 +1,6 @@
 # Codificación
 
-100 ejercicios · fácil: 38 · media: 47 · difícil: 15
+106 ejercicios · fácil: 40 · media: 50 · difícil: 16
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1201,3 +1201,75 @@ En un código, HBCL = 3159 y FOCL = 6859. Con el mismo código, ¿cómo se escri
 - D) 3861
 
 **Respuesta: B.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=1, C=5, F=6, H=3, L=9, O=8.
+
+## b5bae5bdbd · difícil · renombrar
+*Test 044 (2026-12-10), ejercicio 3*
+
+Llamamos amarillo al verde, azul al amarillo y verde al azul. Con esos nombres, ¿de qué color es el cielo?
+
+- A) azul
+- B) amarillo
+- C) verde
+- D) rojo
+
+**Respuesta: C.** El cielo es azul de verdad, y a ese color ahora lo llamamos verde.
+
+## 78864c6993 · fácil · valor_palabra
+*Test 044 (2026-12-10), ejercicio 5*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra PAN?
+
+- A) 31
+- B) 32
+- C) 35
+- D) 33
+
+**Respuesta: B.** Posiciones: 17(P) + 1(A) + 14(N) = 32. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 1c3035b89b · media · espejo
+*Test 044 (2026-12-10), ejercicio 17*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe NUBE?
+
+- A) VYFN
+- B) NFYV
+- C) MFYV
+- D) ÑGZW
+
+**Respuesta: B.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## e6f0a8cdb4 · media · vocales
+*Test 044 (2026-12-10), ejercicio 21*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe BOTELLA?
+
+- A) 1LL2T4B
+- B) B4T2LL1
+- C) 421
+- D) B2T4LL5
+
+**Respuesta: B.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 0e3dc6e84e · fácil · valor_palabra
+*Test 044 (2026-12-10), ejercicio 27*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra PINO?
+
+- A) 55
+- B) 56
+- C) 54
+- D) 57
+
+**Respuesta: B.** Posiciones: 17(P) + 9(I) + 14(N) + 16(O) = 56. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 204528035e · media · digitos
+*Test 044 (2026-12-10), ejercicio 28*
+
+En un código, DERO = 5432 y DOBS = 5297. Con el mismo código, ¿cómo se escribe ESBD?
+
+- A) 7495
+- B) 4796
+- C) 5974
+- D) 4795
+
+**Respuesta: D.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=9, D=5, E=4, O=2, R=3, S=7.
