@@ -1,6 +1,6 @@
 # Porcentajes
 
-133 ejercicios · fácil: 36 · media: 83 · difícil: 14
+139 ejercicios · fácil: 37 · media: 87 · difícil: 15
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1597,3 +1597,75 @@ El 66⅔% de un número es 36. ¿Cuál es el número?
 - D) 54
 
 **Respuesta: D.** 66⅔% = 2/3: 36 son 2 partes de 3. Una parte = 18; el total = 54.
+
+## 6d37fcba3a · media · iva
+*Test 045 (2026-12-11), ejercicio 6*
+
+Un producto cuesta 210 € con un IVA del 50%. ¿Cuánto costaba sin IVA?
+
+- A) 103 €
+- B) 140 €
+- C) 150 €
+- D) 105 €
+
+**Respuesta: B.** El precio con IVA es el 150% del original: 210 ÷ 1,5 = 140. Restar el 50% al precio final es el error típico.
+
+## e86236e146 · media · porcentaje_inverso
+*Test 045 (2026-12-11), ejercicio 12*
+
+El 16⅔% de un número es 25. ¿Cuál es el número?
+
+- A) 150
+- B) 100
+- C) 125
+- D) 50
+
+**Respuesta: A.** 16⅔% = 1/6: 25 son 1 partes de 6. Una parte = 25; el total = 150.
+
+## c52edfee57 · fácil · porcentaje_de
+*Test 045 (2026-12-11), ejercicio 14*
+
+¿Cuánto es el 70% de 170?
+
+- A) 117
+- B) 17
+- C) 51
+- D) 119
+
+**Respuesta: D.** 70% = 7/10. 170 ÷ 10 × 7 = 119.
+
+## 1d75058e67 · media · iva
+*Test 045 (2026-12-11), ejercicio 19*
+
+Un producto cuesta 660 € con un IVA del 20%. ¿Cuánto costaba sin IVA?
+
+- A) 528 €
+- B) 560 €
+- C) 550 €
+- D) 526 €
+
+**Respuesta: C.** El precio con IVA es el 120% del original: 660 ÷ 1,2 = 550. Restar el 20% al precio final es el error típico.
+
+## 171cfc6e9f · difícil · porcentaje_de_porcentaje
+*Test 045 (2026-12-11), ejercicio 31*
+
+En una clase de 80 alumnos, el 75% son chicas y de ellas el 40% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 24
+- B) 60
+- C) 34
+- D) 92
+
+**Respuesta: A.** 3/4 de 80 = 60; 2/5 de eso = 24. Se multiplican las fracciones, no se suman.
+
+## 65365e63ac · media · sube_y_baja
+*Test 045 (2026-12-11), ejercicio 32*
+
+Un precio sube un 40% y después baja un 40%. ¿Cuál es el efecto total?
+
+- A) Baja un 16%
+- B) Sube un 16%
+- C) Se queda igual
+- D) Baja un 40%
+
+**Respuesta: A.** Los porcentajes no se compensan: (1+2/5)·(1−2/5) = 1 − 4/25 ⇒ pierde 16%.

@@ -1,6 +1,6 @@
 # Codificación
 
-106 ejercicios · fácil: 40 · media: 50 · difícil: 16
+112 ejercicios · fácil: 42 · media: 53 · difícil: 17
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1273,3 +1273,75 @@ En un código, DERO = 5432 y DOBS = 5297. Con el mismo código, ¿cómo se escri
 - D) 4795
 
 **Respuesta: D.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=9, D=5, E=4, O=2, R=3, S=7.
+
+## 945a298005 · fácil · valor_palabra
+*Test 045 (2026-12-11), ejercicio 1*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra LAGO?
+
+- A) 39
+- B) 36
+- C) 37
+- D) 35
+
+**Respuesta: B.** Posiciones: 12(L) + 1(A) + 7(G) + 16(O) = 36. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 399fabef46 · media · vocales
+*Test 045 (2026-12-11), ejercicio 2*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe CIUDAD?
+
+- A) 351
+- B) D1D53C
+- C) C31D5D
+- D) C35D1D
+
+**Respuesta: D.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 4fc25cdd08 · media · espejo
+*Test 045 (2026-12-11), ejercicio 8*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe AGUA?
+
+- A) AUGA
+- B) ZTFZ
+- C) ZFTZ
+- D) YSEY
+
+**Respuesta: B.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## 2f1aae861f · difícil · renombrar
+*Test 045 (2026-12-11), ejercicio 11*
+
+Llamamos verde al negro, azul al verde y negro al azul. Con esos nombres, ¿de qué color es el cielo?
+
+- A) negro
+- B) verde
+- C) rojo
+- D) azul
+
+**Respuesta: A.** El cielo es azul de verdad, y a ese color ahora lo llamamos negro.
+
+## 58f1074f84 · fácil · cesar
+*Test 045 (2026-12-11), ejercicio 18*
+
+En un código, OJO se escribe RMR. Con el mismo código, ¿cómo se escribe MESA?
+
+- A) PHVD
+- B) PIWE
+- C) OHVD
+- D) ÑGUC
+
+**Respuesta: C.** Cada letra se desplaza +3 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## ea7867d915 · media · digitos
+*Test 045 (2026-12-11), ejercicio 34*
+
+En un código, RHIN = 4732 y RNTS = 4291. Con el mismo código, ¿cómo se escribe ISTR?
+
+- A) 4913
+- B) 3195
+- C) 3194
+- D) 1394
+
+**Respuesta: C.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: H=7, I=3, N=2, R=4, S=1, T=9.

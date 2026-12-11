@@ -1,6 +1,6 @@
 # Problemas
 
-184 ejercicios · fácil: 64 · media: 81 · difícil: 39
+193 ejercicios · fácil: 67 · media: 84 · difícil: 42
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2209,3 +2209,111 @@ Si 4x + 9 = 1x + 45, ¿cuánto vale x?
 - D) 15
 
 **Respuesta: A.** Pasa las x a un lado: 3x = 36 ⇒ x = 12.
+
+## 7a1483a863 · media · ecuacion
+*Test 045 (2026-12-11), ejercicio 4*
+
+La suma de tres números consecutivos es 78. ¿Cuál es el mayor?
+
+- A) 17
+- B) 27
+- C) 22
+- D) 25
+
+**Respuesta: B.** El de en medio es la media: 78 ÷ 3 = 26. El mayor es 27.
+
+## cf4e743b1a · media · combinatoria
+*Test 045 (2026-12-11), ejercicio 5*
+
+De un grupo de 5 personas hay que elegir 2 para formar una comisión (sin cargos distintos). ¿Cuántas comisiones posibles hay?
+
+- A) 11
+- B) 10
+- C) 20
+- D) 15
+
+**Respuesta: B.** Combinaciones: 5!/(2!·3!) = 10. Si importara el orden serían 20.
+
+## 416b6aa96f · difícil · encuentro
+*Test 045 (2026-12-11), ejercicio 9*
+
+Dos trenes salen a la vez de dos ciudades separadas 400 km y avanzan el uno hacia el otro a 45 y 35 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 7 h
+- B) 8 h
+- C) 11 h
+- D) 5 h
+
+**Respuesta: D.** Se acercan a 45+35 = 80 km/h: 400 ÷ 80 = 5 h.
+
+## 51f8adccb1 · difícil · encuentro
+*Test 045 (2026-12-11), ejercicio 10*
+
+Dos trenes salen a la vez de dos ciudades separadas 320 km y avanzan el uno hacia el otro a 45 y 35 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 9 h
+- B) 6 h
+- C) 7 h
+- D) 4 h
+
+**Respuesta: D.** Se acercan a 45+35 = 80 km/h: 320 ÷ 80 = 4 h.
+
+## 17f3ef233e · media · ecuacion
+*Test 045 (2026-12-11), ejercicio 16*
+
+La mitad de un número más 4 es igual a sus tres cuartas partes. ¿Qué número es?
+
+- A) 16
+- B) 17
+- C) 18
+- D) 6
+
+**Respuesta: A.** x/2 + 4 = 3x/4 ⇒ 4 = x/4 ⇒ x = 16.
+
+## d24380d4a6 · fácil · cabezas_patas
+*Test 045 (2026-12-11), ejercicio 30*
+
+En un aparcamiento hay motos y coches. En total hay 19 vehículos y 64 ruedas. ¿Cuántos coches hay?
+
+- A) 13
+- B) 26
+- C) 16
+- D) 6
+
+**Respuesta: A.** Supón que todos son del tipo menor (2): 19×2 = 38. Sobran 26, y cada cambio añade 2. 26 ÷ 2 = 13 coches.
+
+## 614325db68 · fácil · mas_que
+*Test 045 (2026-12-11), ejercicio 33*
+
+Juan tiene 12 libros más que Sara, y entre los dos suman 74. ¿Cuántos tiene Sara?
+
+- A) 62
+- B) 37
+- C) 31
+- D) 25
+
+**Respuesta: C.** Quita la diferencia al total: 74 − 12 = 62, a medias = 31 (el menor). El mayor es 31 + 12 = 43.
+
+## b407242d91 · fácil · mas_que
+*Test 045 (2026-12-11), ejercicio 35*
+
+Marta tiene 20 años más que Pablo, y entre los dos suman 98. ¿Cuántos tiene Marta?
+
+- A) 69
+- B) 49
+- C) 59
+- D) 78
+
+**Respuesta: C.** Quita la diferencia al total: 98 − 20 = 78, a medias = 39 (el menor). El mayor es 39 + 20 = 59.
+
+## de0bc92253 · difícil · edades
+*Test 045 (2026-12-11), ejercicio 36*
+
+Ahora una madre tiene 4 veces la edad de su hija. Dentro de 6 años tendrá 2 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 6
+- B) 9
+- C) 3
+- D) 12
+
+**Respuesta: C.** Con x = edad de la hija: 4x + 6 = 2(x + 6) ⇒ 2x = 6 ⇒ x = 3. Comprobación: madre 12, dentro de 6 años 18 = 2×9.

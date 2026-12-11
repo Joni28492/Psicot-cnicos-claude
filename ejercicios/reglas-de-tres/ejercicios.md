@@ -1,6 +1,6 @@
 # Reglas de tres
 
-128 ejercicios · fácil: 42 · media: 58 · difícil: 28
+134 ejercicios · fácil: 44 · media: 61 · difícil: 29
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1537,3 +1537,75 @@ Un grifo vierte 10 litros en 4 minutos. ¿Cuántos litros vierte en 10 minutos?
 - D) 25 litros
 
 **Respuesta: D.** Busca el valor de una unidad: 10 ÷ 4 = 2,5; luego ×10. No sumes la diferencia (6) al resultado.
+
+## 03fab508d2 · fácil · directa
+*Test 045 (2026-12-11), ejercicio 3*
+
+Un grifo vierte 56 litros en 7 minutos. ¿Cuántos litros vierte en 11 minutos?
+
+- A) 60 litros
+- B) 89 litros
+- C) 112 litros
+- D) 88 litros
+
+**Respuesta: D.** Busca el valor de una unidad: 56 ÷ 7 = 8; luego ×11. No sumes la diferencia (4) al resultado.
+
+## 5efd4b0543 · media · compuesta
+*Test 045 (2026-12-11), ejercicio 7*
+
+2 máquinas fabrican 12 piezas en 3 horas. ¿Cuántas piezas fabrican 6 máquinas en 7 horas?
+
+- A) 28
+- B) 36
+- C) 84
+- D) 89
+
+**Respuesta: C.** Piezas por máquina y hora: 12 ÷ (2×3) = 2. Luego 6×7×2 = 84.
+
+## f4e70ee346 · difícil · trabajo_conjunto
+*Test 045 (2026-12-11), ejercicio 13*
+
+Un grifo llena un depósito en 6 h y otro en 12 h. ¿Cuánto tardan abriendo los dos a la vez?
+
+- A) 18 h
+- B) 9 h
+- C) 6 h
+- D) 4 h
+
+**Respuesta: D.** Suma lo que hace cada uno en una hora: 1/6 + 1/12 = 18/72 ⇒ tardan 72/18 = 4. Atajo: producto ÷ suma.
+
+## 2417d97692 · media · inversa
+*Test 045 (2026-12-11), ejercicio 15*
+
+5 obreros tardan 20 días en hacer una obra. ¿Cuántos días tardarían 10 obreros?
+
+- A) 10 días
+- B) 13 días
+- C) 40 días
+- D) 20 días
+
+**Respuesta: A.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 20 = 100; 100 ÷ 10 = 10.
+
+## 4deecfc5aa · fácil · directa
+*Test 045 (2026-12-11), ejercicio 17*
+
+5 cuadernos cuestan 40 €. ¿Cuánto cuestan 12 cuadernos?
+
+- A) 80 €
+- B) 96 €
+- C) 97 €
+- D) 47 €
+
+**Respuesta: B.** Busca el valor de una unidad: 40 ÷ 5 = 8; luego ×12. No sumes la diferencia (7) al resultado.
+
+## 276b762917 · media · compuesta
+*Test 045 (2026-12-11), ejercicio 37*
+
+6 máquinas fabrican 36 piezas en 3 horas. ¿Cuántas piezas fabrican 8 máquinas en 4 horas?
+
+- A) 66
+- B) 128
+- C) 64
+- D) 48
+
+**Respuesta: C.** Piezas por máquina y hora: 36 ÷ (6×3) = 2. Luego 8×4×2 = 64.

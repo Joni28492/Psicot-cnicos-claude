@@ -9299,5 +9299,415 @@
     "correcta": "B"
    }
   ]
+ },
+ {
+  "numero": 45,
+  "fecha": "2026-12-11",
+  "archivo": "psicotecnico_045_dificil.pdf",
+  "modo": "diario",
+  "tema": null,
+  "dificultad": "dificil",
+  "ejercicios": [
+   {
+    "n": 1,
+    "grupo": null,
+    "tipo": "Codificación",
+    "subtipo": "valor_palabra",
+    "dificultad": "facil",
+    "correcta": "B"
+   },
+   {
+    "n": 2,
+    "grupo": null,
+    "tipo": "Codificación",
+    "subtipo": "vocales",
+    "dificultad": "media",
+    "correcta": "D"
+   },
+   {
+    "n": 3,
+    "grupo": null,
+    "tipo": "Reglas de tres",
+    "subtipo": "directa",
+    "dificultad": "facil",
+    "correcta": "D"
+   },
+   {
+    "n": 4,
+    "grupo": null,
+    "tipo": "Problemas",
+    "subtipo": "ecuacion",
+    "dificultad": "media",
+    "correcta": "B"
+   },
+   {
+    "n": 5,
+    "grupo": null,
+    "tipo": "Problemas",
+    "subtipo": "combinatoria",
+    "dificultad": "media",
+    "correcta": "B"
+   },
+   {
+    "n": 6,
+    "grupo": null,
+    "tipo": "Porcentajes",
+    "subtipo": "iva",
+    "dificultad": "media",
+    "correcta": "B"
+   },
+   {
+    "n": 7,
+    "grupo": null,
+    "tipo": "Reglas de tres",
+    "subtipo": "compuesta",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 8,
+    "grupo": null,
+    "tipo": "Codificación",
+    "subtipo": "espejo",
+    "dificultad": "media",
+    "correcta": "B"
+   },
+   {
+    "n": 9,
+    "grupo": null,
+    "tipo": "Problemas",
+    "subtipo": "encuentro",
+    "dificultad": "dificil",
+    "correcta": "D"
+   },
+   {
+    "n": 10,
+    "grupo": null,
+    "tipo": "Problemas",
+    "subtipo": "encuentro",
+    "dificultad": "dificil",
+    "correcta": "D"
+   },
+   {
+    "n": 11,
+    "grupo": null,
+    "tipo": "Codificación",
+    "subtipo": "renombrar",
+    "dificultad": "dificil",
+    "correcta": "A"
+   },
+   {
+    "n": 12,
+    "grupo": null,
+    "tipo": "Porcentajes",
+    "subtipo": "porcentaje_inverso",
+    "dificultad": "media",
+    "correcta": "A"
+   },
+   {
+    "n": 13,
+    "grupo": null,
+    "tipo": "Reglas de tres",
+    "subtipo": "trabajo_conjunto",
+    "dificultad": "dificil",
+    "correcta": "D"
+   },
+   {
+    "n": 14,
+    "grupo": null,
+    "tipo": "Porcentajes",
+    "subtipo": "porcentaje_de",
+    "dificultad": "facil",
+    "correcta": "D"
+   },
+   {
+    "n": 15,
+    "grupo": null,
+    "tipo": "Reglas de tres",
+    "subtipo": "inversa",
+    "dificultad": "media",
+    "correcta": "A"
+   },
+   {
+    "n": 16,
+    "grupo": null,
+    "tipo": "Problemas",
+    "subtipo": "ecuacion",
+    "dificultad": "media",
+    "correcta": "A"
+   },
+   {
+    "n": 17,
+    "grupo": null,
+    "tipo": "Reglas de tres",
+    "subtipo": "directa",
+    "dificultad": "facil",
+    "correcta": "B"
+   },
+   {
+    "n": 18,
+    "grupo": null,
+    "tipo": "Codificación",
+    "subtipo": "cesar",
+    "dificultad": "facil",
+    "correcta": "C"
+   },
+   {
+    "n": 19,
+    "grupo": null,
+    "tipo": "Porcentajes",
+    "subtipo": "iva",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 20,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "dificil",
+    "correcta": "C"
+   },
+   {
+    "n": 21,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "facil",
+    "correcta": "B"
+   },
+   {
+    "n": 22,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "dificil",
+    "correcta": "D"
+   },
+   {
+    "n": 23,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "dificil",
+    "correcta": "D"
+   },
+   {
+    "n": 24,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "media",
+    "correcta": "D"
+   },
+   {
+    "n": 25,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "dificil",
+    "correcta": "C"
+   },
+   {
+    "n": 26,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 27,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "dificil",
+    "correcta": "B"
+   },
+   {
+    "n": 28,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 29,
+    "grupo": "2114c3da",
+    "tipo": "Comprensión lectora",
+    "subtipo": "texto_largo",
+    "dificultad": "dificil",
+    "correcta": "C"
+   },
+   {
+    "n": 30,
+    "grupo": null,
+    "tipo": "Problemas",
+    "subtipo": "cabezas_patas",
+    "dificultad": "facil",
+    "correcta": "A"
+   },
+   {
+    "n": 31,
+    "grupo": null,
+    "tipo": "Porcentajes",
+    "subtipo": "porcentaje_de_porcentaje",
+    "dificultad": "dificil",
+    "correcta": "A"
+   },
+   {
+    "n": 32,
+    "grupo": null,
+    "tipo": "Porcentajes",
+    "subtipo": "sube_y_baja",
+    "dificultad": "media",
+    "correcta": "A"
+   },
+   {
+    "n": 33,
+    "grupo": null,
+    "tipo": "Problemas",
+    "subtipo": "mas_que",
+    "dificultad": "facil",
+    "correcta": "C"
+   },
+   {
+    "n": 34,
+    "grupo": null,
+    "tipo": "Codificación",
+    "subtipo": "digitos",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 35,
+    "grupo": null,
+    "tipo": "Problemas",
+    "subtipo": "mas_que",
+    "dificultad": "facil",
+    "correcta": "C"
+   },
+   {
+    "n": 36,
+    "grupo": null,
+    "tipo": "Problemas",
+    "subtipo": "edades",
+    "dificultad": "dificil",
+    "correcta": "C"
+   },
+   {
+    "n": 37,
+    "grupo": null,
+    "tipo": "Reglas de tres",
+    "subtipo": "compuesta",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 38,
+    "grupo": null,
+    "tipo": "Puzzles",
+    "subtipo": "puzzle_hueco",
+    "dificultad": "facil",
+    "correcta": "A"
+   },
+   {
+    "n": 39,
+    "grupo": null,
+    "tipo": "Puzzles",
+    "subtipo": "puzzle_hueco",
+    "dificultad": "media",
+    "correcta": "A"
+   },
+   {
+    "n": 40,
+    "grupo": null,
+    "tipo": "Series de fichas",
+    "subtipo": "domino_fila",
+    "dificultad": "facil",
+    "correcta": "D"
+   },
+   {
+    "n": 41,
+    "grupo": null,
+    "tipo": "Puzzles",
+    "subtipo": "puzzle_hueco",
+    "dificultad": "media",
+    "correcta": "A"
+   },
+   {
+    "n": 42,
+    "grupo": null,
+    "tipo": "Figuras desplegables",
+    "subtipo": "figura",
+    "dificultad": "dificil",
+    "correcta": "B"
+   },
+   {
+    "n": 43,
+    "grupo": null,
+    "tipo": "Series de fichas",
+    "subtipo": "domino_fila_vertical",
+    "dificultad": "facil",
+    "correcta": "A"
+   },
+   {
+    "n": 44,
+    "grupo": null,
+    "tipo": "Puzzles",
+    "subtipo": "puzzle_sueltas",
+    "dificultad": "media",
+    "correcta": "D"
+   },
+   {
+    "n": 45,
+    "grupo": null,
+    "tipo": "Series de fichas",
+    "subtipo": "domino_circulo",
+    "dificultad": "dificil",
+    "correcta": "B"
+   },
+   {
+    "n": 46,
+    "grupo": null,
+    "tipo": "Series de fichas",
+    "subtipo": "domino_dos_filas",
+    "dificultad": "media",
+    "correcta": "B"
+   },
+   {
+    "n": 47,
+    "grupo": null,
+    "tipo": "Figuras desplegables",
+    "subtipo": "figura",
+    "dificultad": "dificil",
+    "correcta": "C"
+   },
+   {
+    "n": 48,
+    "grupo": null,
+    "tipo": "Figuras desplegables",
+    "subtipo": "figura",
+    "dificultad": "media",
+    "correcta": "D"
+   },
+   {
+    "n": 49,
+    "grupo": null,
+    "tipo": "Figuras desplegables",
+    "subtipo": "figura",
+    "dificultad": "dificil",
+    "correcta": "B"
+   },
+   {
+    "n": 50,
+    "grupo": null,
+    "tipo": "Puzzles",
+    "subtipo": "puzzle_sueltas",
+    "dificultad": "media",
+    "correcta": "A"
+   }
+  ]
  }
 ]

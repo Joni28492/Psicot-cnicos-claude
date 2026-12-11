@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-72 ejercicios · fácil: 10 · media: 13 · difícil: 49
+76 ejercicios · fácil: 10 · media: 14 · difícil: 52
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -649,3 +649,39 @@
 ![ejercicio](img/dd1eb51eb5.png)
 
 **Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## ba61df8826 · difícil · figura
+*Test 045 (2026-12-11), ejercicio 42*
+
+¿Qué desarrollo forma esta figura? (tetraedro)
+
+![ejercicio](img/ba61df8826.png)
+
+**Respuesta: B.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## bd34d9f76f · difícil · figura
+*Test 045 (2026-12-11), ejercicio 47*
+
+¿Qué desarrollo forma esta figura? (pirámide cuadrada)
+
+![ejercicio](img/bd34d9f76f.png)
+
+**Respuesta: C.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 01321340d4 · media · figura
+*Test 045 (2026-12-11), ejercicio 48*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/01321340d4.png)
+
+**Respuesta: D.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 0c450fa86c · difícil · figura
+*Test 045 (2026-12-11), ejercicio 49*
+
+¿Qué desarrollo forma esta figura? (prisma triangular)
+
+![ejercicio](img/0c450fa86c.png)
+
+**Respuesta: B.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.

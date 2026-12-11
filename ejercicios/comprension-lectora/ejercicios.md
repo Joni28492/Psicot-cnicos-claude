@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-43 ejercicios · fácil: 6 · media: 12 · difícil: 25
+53 ejercicios · fácil: 7 · media: 15 · difícil: 31
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -707,3 +707,157 @@ Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plant
 - D) 2
 
 **Respuesta: D.** Comprueba cada caso con la norma: Raúl: no (fuera de edad y sin familia numerosa); Iván: sí (familia numerosa); Hugo: no (no figura en el padrón); Nuria: sí (familia numerosa).
+
+## 527c0afc59 · difícil · texto_largo
+*Test 045 (2026-12-11), ejercicio 20*
+
+> La Universidad Politécnica de Castroviejo, fundado en 1979, organiza su actividad en cuatro áreas: Telecomunicaciones, Ingeniería Civil, Química y Arquitectura. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los estudiantes, y la edición de 2019 dedica un apartado extenso a explicar qué ha cambiado respecto a 2018. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2018, porque entonces se contabilizaba de otro modo.
+
+> En 2018, el área de Telecomunicaciones contaba con 80 docentes. El área de Ingeniería Civil tenía 20 docentes más que el área de Telecomunicaciones. El área de Química tenía 10 docentes más que el área de Ingeniería Civil. El área de Arquitectura tenía la mitad de docentes que el área de Telecomunicaciones. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2019, la plantilla evolucionó de forma desigual: el área de Telecomunicaciones aumentó su plantilla un 50%; el área de Ingeniería Civil aumentó su plantilla un 10%; el área de Química redujo su plantilla un 10%; el área de Arquitectura aumentó su plantilla un 20%. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2019 fue de 40 millones de euros. Su reparto fue el siguiente: el área de Telecomunicaciones recibió la mitad, el área de Ingeniería Civil recibió un octavo, el área de Química recibió una cuarta parte, y el resto se destinó al área de Arquitectura. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2019, medida en matrículas, el área de Telecomunicaciones alcanzó 480, el área de Ingeniería Civil alcanzó 660, el área de Química alcanzó 495, el área de Arquitectura alcanzó 528. En conjunto, la actividad total de 2019 fue un 50% superior a la de 2018. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los docentes de nueva incorporación se ha retrasado, que el área de Ingeniería Civil depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2021, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2019 más de 6 matrículas por cada profesional y contar con un presupuesto inferior a 10 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 1.200 estudiantes encuestados: el 60% se declaró satisfecho con la docencia y, de entre estos, el 50% la calificó de «excelente». La junta que aprobó la memoria se celebró el jueves 18 de abril de 2019; la auditoría externa comenzó 45 días después de la junta, y el informe de la auditoría se entregó 10 días después de su comienzo.
+
+¿Cuál de las siguientes afirmaciones es FALSA según el texto?
+
+- A) La dirección admite retrasos en la formación de los docentes de nueva incorporación.
+- B) La dirección considera que las cifras de 2019 no se pueden comparar con las de antes de 2018.
+- C) Al terminar 2019, el área de Ingeniería Civil tenía más docentes que el área de Telecomunicaciones.
+- D) Según la memoria, el área de Ingeniería Civil depende en exceso de contratos temporales.
+
+**Respuesta: C.** Las otras tres se comprueban con las cifras del texto; la falsa es: «Al terminar 2019, el área de Ingeniería Civil tenía más docentes que el área de Telecomunicaciones.»
+
+## 982e06f403 · fácil · texto_largo
+*Test 045 (2026-12-11), ejercicio 21*
+
+*(Pregunta sobre el texto del grupo 2114c3da, más arriba.)*
+
+Según el texto, ¿cuántos docentes tenía el área de Arquitectura en 2018?
+
+- A) 80
+- B) 40
+- C) 48
+- D) 50
+
+**Respuesta: B.** Arquitectura se define a partir de Telecomunicaciones (80): resulta 40.
+
+## 81defd1d55 · difícil · texto_largo
+*Test 045 (2026-12-11), ejercicio 22*
+
+*(Pregunta sobre el texto del grupo 2114c3da, más arriba.)*
+
+¿Cuántos estudiantes la calificaron de «excelente»?
+
+- A) 480
+- B) 720
+- C) 600
+- D) 360
+
+**Respuesta: D.** El 50% se aplica solo a los satisfechos: 720 × 50% = 360.
+
+## ee131a8dab · difícil · texto_largo
+*Test 045 (2026-12-11), ejercicio 23*
+
+*(Pregunta sobre el texto del grupo 2114c3da, más arriba.)*
+
+¿Qué área registró más actividad por cada profesional en el año?
+
+- A) Ingeniería Civil
+- B) Química
+- C) Telecomunicaciones
+- D) Arquitectura
+
+**Respuesta: D.** Actividad ÷ plantilla actual: Telecomunicaciones 480÷120 = 4; Ingeniería Civil 660÷110 = 6; Química 495÷99 = 5; Arquitectura 528÷48 = 11.
+
+## 43ee20be18 · media · texto_largo
+*Test 045 (2026-12-11), ejercicio 24*
+
+*(Pregunta sobre el texto del grupo 2114c3da, más arriba.)*
+
+¿Cuántos docentes tenía el área de Telecomunicaciones al terminar 2019?
+
+- A) 240
+- B) 40
+- C) 80
+- D) 120
+
+**Respuesta: D.** En 2018 tenía 80 y su plantilla varió un +50%: 120.
+
+## ff4936c0e9 · difícil · texto_largo
+*Test 045 (2026-12-11), ejercicio 25*
+
+*(Pregunta sobre el texto del grupo 2114c3da, más arriba.)*
+
+¿Qué área aumentó más su plantilla en número de personas (no en porcentaje) durante el año?
+
+- A) Arquitectura
+- B) Química
+- C) Telecomunicaciones
+- D) Ingeniería Civil
+
+**Respuesta: C.** Diferencia de plantilla: Telecomunicaciones +40; Ingeniería Civil +10; Química -11; Arquitectura +8. El mayor aumento es el de Telecomunicaciones.
+
+## 34a7703d90 · media · texto_largo
+*Test 045 (2026-12-11), ejercicio 26*
+
+*(Pregunta sobre el texto del grupo 2114c3da, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es cierta según el texto?
+
+- A) La dirección considera que las cifras de 2019 se pueden comparar con las de cualquier año anterior.
+- B) Según la memoria, el área de Química depende en exceso de contratos temporales.
+- C) Al terminar 2019, el área de Ingeniería Civil tenía más docentes que el área de Química.
+- D) El área de Química registró más matrículas en total que el área de Ingeniería Civil.
+
+**Respuesta: C.** Comprobando con las cifras del texto, solo es cierta: «Al terminar 2019, el área de Ingeniería Civil tenía más docentes que el área de Química.»
+
+## cf4bfbdfce · difícil · texto_largo
+*Test 045 (2026-12-11), ejercicio 27*
+
+*(Pregunta sobre el texto del grupo 2114c3da, más arriba.)*
+
+¿Qué día de la semana se entregó el informe de la auditoría?
+
+- A) martes
+- B) miércoles
+- C) lunes
+- D) jueves
+
+**Respuesta: B.** Junta: jueves 18 de abril. +45 días = 2 de junio; +10 días = 12 de junio, que cae en miércoles.
+
+## 9c178d9d05 · media · texto_largo
+*Test 045 (2026-12-11), ejercicio 28*
+
+*(Pregunta sobre el texto del grupo 2114c3da, más arriba.)*
+
+¿Qué cantidad, en millones de euros, recibió el área de Arquitectura?
+
+- A) 35
+- B) 10
+- C) 5
+- D) 2
+
+**Respuesta: C.** Las tres primeras áreas suman 35 de 40; el resto, 5 millones.
+
+## 6179c65edf · difícil · texto_largo
+*Test 045 (2026-12-11), ejercicio 29*
+
+*(Pregunta sobre el texto del grupo 2114c3da, más arriba.)*
+
+¿Cuántas matrículas se registraron en total en 2018?
+
+- A) 2.113
+- B) 2.163
+- C) 1.442
+- D) 1.081
+
+**Respuesta: C.** El total de 2019 (2.163) es un 50% mayor que el anterior: 2.163 ÷ 1.5 = 1.442.
