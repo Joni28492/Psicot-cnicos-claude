@@ -1,6 +1,6 @@
 # Porcentajes
 
-139 ejercicios · fácil: 37 · media: 87 · difícil: 15
+160 ejercicios · fácil: 44 · media: 94 · difícil: 22
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1669,3 +1669,255 @@ Un precio sube un 40% y después baja un 40%. ¿Cuál es el efecto total?
 - D) Baja un 40%
 
 **Respuesta: A.** Los porcentajes no se compensan: (1+2/5)·(1−2/5) = 1 − 4/25 ⇒ pierde 16%.
+
+## 3b8b06fbe3 · fácil · porcentaje_de
+*Test 046 (2026-12-12), ejercicio 1*
+
+¿Cuánto es el 5% de 540?
+
+- A) 37
+- B) 27
+- C) 513
+- D) 24
+
+**Respuesta: B.** 5% = 1/20. 540 ÷ 20 × 1 = 27.
+
+## 9e1fb5a038 · fácil · que_porcentaje
+*Test 046 (2026-12-12), ejercicio 2*
+
+¿Qué porcentaje de 45 es 9?
+
+- A) 80%
+- B) 20%
+- C) 9%
+- D) 400%
+
+**Respuesta: B.** 9/45 se simplifica a 1/5 = 20%.
+
+## 3d7e5dbee0 · fácil · porcentaje_de
+*Test 046 (2026-12-12), ejercicio 3*
+
+¿Cuánto es el 60% de 575?
+
+- A) 115
+- B) 350
+- C) 345
+- D) 230
+
+**Respuesta: C.** 60% = 3/5. 575 ÷ 5 × 3 = 345.
+
+## 9137d835cb · fácil · que_porcentaje
+*Test 046 (2026-12-12), ejercicio 4*
+
+¿Qué porcentaje de 18 es 3?
+
+- A) 83⅓%
+- B) 16⅔%
+- C) 500%
+- D) 3%
+
+**Respuesta: B.** 3/18 se simplifica a 1/6 = 16⅔%.
+
+## bbb766a18a · fácil · porcentaje_de
+*Test 046 (2026-12-12), ejercicio 5*
+
+¿Cuánto es el 80% de 75?
+
+- A) 60
+- B) 63
+- C) 15
+- D) 58
+
+**Respuesta: A.** 80% = 4/5. 75 ÷ 5 × 4 = 60.
+
+## 1899f38336 · fácil · porcentaje_de
+*Test 046 (2026-12-12), ejercicio 6*
+
+¿Cuánto es el 20% de 150?
+
+- A) 60
+- B) 35
+- C) 30
+- D) 120
+
+**Respuesta: C.** 20% = 1/5. 150 ÷ 5 × 1 = 30.
+
+## 7e10ff41a3 · fácil · que_porcentaje
+*Test 046 (2026-12-12), ejercicio 7*
+
+¿Qué porcentaje de 120 es 72?
+
+- A) 72%
+- B) 60%
+- C) 66⅔%
+- D) 40%
+
+**Respuesta: B.** 72/120 se simplifica a 3/5 = 60%.
+
+## 581603716c · media · variacion
+*Test 046 (2026-12-12), ejercicio 8*
+
+Un valor pasa de 120 a 144. ¿En qué porcentaje aumenta?
+
+- A) 40%
+- B) 16⅔%
+- C) 20%
+- D) 10%
+
+**Respuesta: C.** Diferencia 24 sobre el valor de partida (120): 1/5 = 20%. Siempre se divide entre el valor inicial.
+
+## ba8330125f · media · sube_y_baja
+*Test 046 (2026-12-12), ejercicio 9*
+
+Un precio sube un 40% y después baja un 40%. ¿Cuál es el efecto total?
+
+- A) Sube un 16%
+- B) Se queda igual
+- C) Baja un 16%
+- D) Baja un 40%
+
+**Respuesta: C.** Los porcentajes no se compensan: (1+2/5)·(1−2/5) = 1 − 4/25 ⇒ pierde 16%.
+
+## 83b4bd3998 · media · iva
+*Test 046 (2026-12-12), ejercicio 10*
+
+Un producto cuesta 11 € con un IVA del 10%. ¿Cuánto costaba sin IVA?
+
+- A) 20 €
+- B) 9 €
+- C) 8 €
+- D) 10 €
+
+**Respuesta: D.** El precio con IVA es el 110% del original: 11 ÷ 1,1 = 10. Restar el 10% al precio final es el error típico.
+
+## 580ca21b42 · media · variacion
+*Test 046 (2026-12-12), ejercicio 11*
+
+Un valor pasa de 96 a 120. ¿En qué porcentaje aumenta?
+
+- A) 25%
+- B) 20%
+- C) 12,5%
+- D) 50%
+
+**Respuesta: A.** Diferencia 24 sobre el valor de partida (96): 1/4 = 25%. Siempre se divide entre el valor inicial.
+
+## a5b5ce961e · media · porcentaje_inverso
+*Test 046 (2026-12-12), ejercicio 12*
+
+El 70% de un número es 84. ¿Cuál es el número?
+
+- A) 336
+- B) 120
+- C) 36
+- D) 168
+
+**Respuesta: B.** 70% = 7/10: 84 son 7 partes de 10. Una parte = 12; el total = 120.
+
+## cdc8737b98 · media · variacion
+*Test 046 (2026-12-12), ejercicio 13*
+
+Un valor pasa de 104 a 78. ¿En qué porcentaje disminuye?
+
+- A) 12,5%
+- B) 50%
+- C) 33⅓%
+- D) 25%
+
+**Respuesta: D.** Diferencia 26 sobre el valor de partida (104): 1/4 = 25%. Siempre se divide entre el valor inicial.
+
+## df20ec5af3 · media · iva
+*Test 046 (2026-12-12), ejercicio 14*
+
+Un producto cuesta 968 € con un IVA del 21%. ¿Cuánto costaba sin IVA?
+
+- A) 764 €
+- B) 763 €
+- C) 800 €
+- D) 810 €
+
+**Respuesta: C.** El precio con IVA es el 121% del original: 968 ÷ 1,21 = 800. Restar el 21% al precio final es el error típico.
+
+## b802e8608a · difícil · porcentaje_de_porcentaje
+*Test 046 (2026-12-12), ejercicio 15*
+
+En una clase de 400 alumnos, el 75% son chicas y de ellas el 20% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 65
+- B) 300
+- C) 380
+- D) 60
+
+**Respuesta: D.** 3/4 de 400 = 300; 1/5 de eso = 60. Se multiplican las fracciones, no se suman.
+
+## 81c0a3aa42 · difícil · porcentaje_de_porcentaje
+*Test 046 (2026-12-12), ejercicio 16*
+
+En una clase de 800 alumnos, el 10% son chicas y de ellas el 75% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 680
+- B) 60
+- C) 50
+- D) 80
+
+**Respuesta: B.** 1/10 de 800 = 80; 3/4 de eso = 60. Se multiplican las fracciones, no se suman.
+
+## 65ff37c9f0 · difícil · porcentaje_de_porcentaje
+*Test 046 (2026-12-12), ejercicio 17*
+
+En una clase de 80 alumnos, el 40% son chicas y de ellas el 25% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 8
+- B) 6
+- C) 32
+- D) 52
+
+**Respuesta: A.** 2/5 de 80 = 32; 1/4 de eso = 8. Se multiplican las fracciones, no se suman.
+
+## 0eb164ab53 · difícil · porcentaje_de_porcentaje
+*Test 046 (2026-12-12), ejercicio 18*
+
+En una clase de 80 alumnos, el 50% son chicas y de ellas el 75% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 100
+- B) 20
+- C) 30
+- D) 40
+
+**Respuesta: C.** 1/2 de 80 = 40; 3/4 de eso = 30. Se multiplican las fracciones, no se suman.
+
+## 06ecbf6e80 · difícil · porcentaje_de_porcentaje
+*Test 046 (2026-12-12), ejercicio 19*
+
+En una clase de 160 alumnos, el 50% son chicas y de ellas el 75% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 57
+- B) 60
+- C) 200
+- D) 80
+
+**Respuesta: B.** 1/2 de 160 = 80; 3/4 de eso = 60. Se multiplican las fracciones, no se suman.
+
+## 4a2cb8cbc1 · difícil · porcentaje_de_porcentaje
+*Test 046 (2026-12-12), ejercicio 20*
+
+En una clase de 160 alumnos, el 40% son chicas y de ellas el 75% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 48
+- B) 64
+- C) 184
+- D) 51
+
+**Respuesta: A.** 2/5 de 160 = 64; 3/4 de eso = 48. Se multiplican las fracciones, no se suman.
+
+## 4444345bde · difícil · porcentaje_de_porcentaje
+*Test 046 (2026-12-12), ejercicio 21*
+
+En una clase de 240 alumnos, el 20% son chicas y de ellas el 25% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 48
+- B) 15
+- C) 12
+- D) 108
+
+**Respuesta: C.** 1/5 de 240 = 48; 1/4 de eso = 12. Se multiplican las fracciones, no se suman.
