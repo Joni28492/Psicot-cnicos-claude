@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-53 ejercicios · fácil: 7 · media: 15 · difícil: 31
+55 ejercicios · fácil: 8 · media: 16 · difícil: 31
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -861,3 +861,39 @@ Según el texto, ¿cuántos docentes tenía el área de Arquitectura en 2018?
 - D) 1.081
 
 **Respuesta: C.** El total de 2019 (2.163) es un 50% mayor que el anterior: 2.163 ÷ 1.5 = 1.442.
+
+## 274decf0a9 · fácil · orden
+*Test 047 (2026-12-13), ejercicio 8*
+
+> En la oficina de turismo se atiende por orden de llegada. Ayer cuatro personas esperaron para pedir información sobre rutas y horarios. Se trata de Elena, Iván, Luis y Sara.
+
+> Elena llegó antes que Sara. Luis llegó antes que Iván.
+
+> Iván llegó justo después de Sara. Elena llegó justo antes de Sara. El registro lo llevó una única persona, que anotó el orden con cuidado.
+
+¿Quién ocupó la tercera posición?
+
+- A) Sara
+- B) Luis
+- C) Iván
+- D) Elena
+
+**Respuesta: A.** Encadena las pistas hasta ordenar a todos: Luis → Elena → Sara → Iván. La tercera posición es la de Sara.
+
+## 29e56797aa · media · reglas
+*Test 047 (2026-12-13), ejercicio 11*
+
+> El bono joven de transporte pueden obtenerlo las personas empadronadas en la ciudad que tengan entre 18 y 26 años, ambos incluidos. Las personas con carné de familia numerosa pueden obtenerlo a cualquier edad, pero también deben estar empadronadas.
+
+> Se recibieron cuatro solicitudes. Elena tiene 17 años, figura en el padrón de la ciudad. Sara tiene 13 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Iván tiene 26 años, figura en el padrón de la ciudad. Luis tiene 17 años, figura en el padrón de la ciudad.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A cuántas de las cuatro solicitudes se les concederá el bono joven?
+
+- A) 2
+- B) 1
+- C) 0
+- D) 3
+
+**Respuesta: A.** Comprueba cada caso con la norma: Elena: no (fuera de edad y sin familia numerosa); Sara: sí (familia numerosa); Iván: sí (edad dentro del rango); Luis: no (fuera de edad y sin familia numerosa).

@@ -1,6 +1,6 @@
 # Combinatoria
 
-156 ejercicios · fácil: 52 · media: 71 · difícil: 33
+162 ejercicios · fácil: 53 · media: 74 · difícil: 35
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1873,3 +1873,75 @@ Hay 2 espacios y cada uno se rellena con uno de 6 elementos distintos, pudiendo 
 - D) 24
 
 **Respuesta: A.** 4! dividido entre las repeticiones (P×2, E×2): 24 ÷ 4 = 6.
+
+## b3e1d1693c · media · combinaciones
+*Test 047 (2026-12-13), ejercicio 2*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 7 puntos de un círculo de 3 en 3?
+
+- A) 210
+- B) 35
+- C) 21
+- D) 343
+
+**Respuesta: B.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.
+
+## 162c6f4e63 · difícil · permutaciones
+*Test 047 (2026-12-13), ejercicio 4*
+
+¿De cuántas formas se pueden sentar 4 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 24
+- B) 16
+- C) 6
+- D) 2
+
+**Respuesta: C.** Se fija a una persona y las demás se ordenan: (4−1)! = 6.
+
+## 549012d1b8 · media · permutaciones
+*Test 047 (2026-12-13), ejercicio 5*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden formar reordenando todas las letras de CACAO?
+
+- A) 60
+- B) 120
+- C) 30
+- D) 15
+
+**Respuesta: C.** 5! dividido entre las repeticiones (C×2, A×2): 120 ÷ 4 = 30.
+
+## 9145a3f9fe · fácil · variaciones
+*Test 047 (2026-12-13), ejercicio 6*
+
+Se pintan 2 casillas en fila con uno de 5 colores, pudiendo repetir colores. ¿Cuántas formas hay?
+
+- A) 16
+- B) 10
+- C) 25
+- D) 20
+
+**Respuesta: C.** Cada espacio tiene 5 opciones, que se repiten: 5×5 = 5^2 = 25.
+
+## c822608f60 · media · variaciones
+*Test 047 (2026-12-13), ejercicio 10*
+
+9 corredores compiten y se reparten medallas a los 3 primeros puestos. ¿De cuántas formas pueden quedar los puestos del podio?
+
+- A) 84
+- B) 504
+- C) 729
+- D) 362.880
+
+**Respuesta: B.** 9 elementos en 3 espacios sin repetir, importa el orden: 9×8×7 = 504 (empiezas con 9 opciones y cada espacio tiene una menos).
+
+## af4886cd0d · difícil · combinaciones
+*Test 047 (2026-12-13), ejercicio 27*
+
+¿Cuántos grupos de 4 alumnos se pueden formar en una clase de 8?
+
+- A) 70
+- B) 32
+- C) 4.096
+- D) 1.680
+
+**Respuesta: A.** El orden no importa: 8×7×6×5 ÷ 4! = 1.680 ÷ 24 = 70.

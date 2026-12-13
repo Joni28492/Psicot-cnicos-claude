@@ -1,6 +1,6 @@
 # Series
 
-172 ejercicios · fácil: 48 · media: 89 · difícil: 35
+181 ejercicios · fácil: 51 · media: 91 · difícil: 39
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -2409,3 +2409,129 @@
 - D) 95
 
 **Respuesta: C.** Cada término = anterior ×2 +1.
+
+## 3f22b3e00d · fácil · num_geometrica
+*Test 047 (2026-12-13), ejercicio 3*
+
+¿Qué número continúa la serie?
+
+**2, 8, 32, 128, 512, ?**
+
+- A) 2.050
+- B) 896
+- C) 640
+- D) 2.048
+
+**Respuesta: D.** Cada término se multiplica por 4.
+
+## 547fa318eb · fácil · num_cuadrados
+*Test 047 (2026-12-13), ejercicio 12*
+
+¿Qué número continúa la serie?
+
+**1, 4, 9, 16, 25, ?**
+
+- A) 36
+- B) 26
+- C) 37
+- D) 72
+
+**Respuesta: A.** Son cuadrados: 1², 2², 3²… El siguiente es 6² = 36.
+
+## 93dea1ec33 · difícil · num_operaciones
+*Test 047 (2026-12-13), ejercicio 16*
+
+¿Qué número continúa la serie?
+
+**4, 15, 48, 147, 444, ?**
+
+- A) 1.335
+- B) 741
+- C) 1.340
+- D) 1.332
+
+**Respuesta: A.** Cada término = anterior ×3 +3.
+
+## 625d40d3ed · media · letra_numero
+*Test 047 (2026-12-13), ejercicio 17*
+
+¿Qué término continúa la serie?
+
+**T3, V4, X5, Z6, B7, ?**
+
+- A) B8
+- B) D8
+- C) D9
+- D) E8
+
+**Respuesta: B.** Dos reglas independientes: las letras avanzan 2 y los números hacen +1.
+
+## 41eb9124c5 · difícil · num_dos_operaciones
+*Test 047 (2026-12-13), ejercicio 18*
+
+¿Qué número continúa la serie?
+
+**3, 5, 15, 17, 51, ?**
+
+- A) 53
+- B) 50
+- C) 85
+- D) 153
+
+**Respuesta: A.** Se alternan dos operaciones: +2 y ×3.
+
+## 86bc113381 · difícil · letras_bloques
+*Test 047 (2026-12-13), ejercicio 19*
+
+¿Qué pareja continúa la serie?
+
+**RS, VW, ZA, DE, HI, ?**
+
+- A) LM
+- B) MN
+- C) LN
+- D) KL
+
+**Respuesta: A.** Cada pareja son dos letras seguidas y el bloque avanza 4 posiciones.
+
+## e1de5f429f · media · num_creciente
+*Test 047 (2026-12-13), ejercicio 20*
+
+¿Qué número continúa la serie?
+
+**2, 3, 7, 14, 24, ?**
+
+- A) 34
+- B) 37
+- C) 36
+- D) 39
+
+**Respuesta: B.** Las diferencias son 1, 4, 7, 10… y crecen 3 cada vez: la siguiente es +13.
+
+## 87dbd1afc8 · difícil · num_primos_o_triangulares
+*Test 047 (2026-12-13), ejercicio 23*
+
+¿Qué número continúa la serie?
+
+**15, 21, 28, 36, 45, ?**
+
+- A) 60
+- B) 55
+- C) 56
+- D) 54
+
+**Respuesta: B.** Números triangulares: se suma 1 más cada vez a la diferencia anterior (n·(n+1)/2).
+
+## 5fd1bb147a · fácil · letras_salto
+*Test 047 (2026-12-13), ejercicio 25*
+
+¿Qué letra continúa la serie?
+
+**Z, W, T, Q, Ñ, ?**
+
+- A) M
+- B) K
+- C) L
+- D) I
+
+**Respuesta: C.** Cada letra retrocede 3 posiciones. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).

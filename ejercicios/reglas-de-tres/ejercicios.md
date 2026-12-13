@@ -1,6 +1,6 @@
 # Reglas de tres
 
-134 ejercicios · fácil: 44 · media: 61 · difícil: 29
+139 ejercicios · fácil: 46 · media: 64 · difícil: 29
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1609,3 +1609,63 @@ Un grifo llena un depósito en 6 h y otro en 12 h. ¿Cuánto tardan abriendo los
 - D) 48
 
 **Respuesta: C.** Piezas por máquina y hora: 36 ÷ (6×3) = 2. Luego 8×4×2 = 64.
+
+## 1244f84e0d · fácil · directa
+*Test 047 (2026-12-13), ejercicio 13*
+
+6 cuadernos cuestan 30 €. ¿Cuánto cuestan 16 cuadernos?
+
+- A) 40 €
+- B) 81 €
+- C) 60 €
+- D) 80 €
+
+**Respuesta: D.** Busca el valor de una unidad: 30 ÷ 6 = 5; luego ×16. No sumes la diferencia (10) al resultado.
+
+## b707c631d9 · media · inversa
+*Test 047 (2026-12-13), ejercicio 15*
+
+Un tren a 5 km/h tarda 10 h en llegar. ¿Cuántas horas tardará a 10 km/h?
+
+- A) 5 h
+- B) 8 h
+- C) 4 h
+- D) 20 h
+
+**Respuesta: A.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 10 = 50; 50 ÷ 10 = 5.
+
+## 7c1120db06 · media · inversa
+*Test 047 (2026-12-13), ejercicio 21*
+
+Un tren a 5 km/h tarda 20 h en llegar. ¿Cuántas horas tardará a 10 km/h?
+
+- A) 40 h
+- B) 12 h
+- C) 13 h
+- D) 10 h
+
+**Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 20 = 100; 100 ÷ 10 = 10.
+
+## 3d71803323 · fácil · directa
+*Test 047 (2026-12-13), ejercicio 22*
+
+En un mapa, 8 cm equivalen a 32 km. ¿A cuántos km equivalen 4 cm?
+
+- A) 16 km
+- B) 64 km
+- C) 28 km
+- D) 17 km
+
+**Respuesta: A.** Busca el valor de una unidad: 32 ÷ 8 = 4; luego ×4. No sumes la diferencia (-4) al resultado.
+
+## f16326fd6d · media · compuesta
+*Test 047 (2026-12-13), ejercicio 28*
+
+2 máquinas fabrican 24 piezas en 3 horas. ¿Cuántas piezas fabrican 3 máquinas en 8 horas?
+
+- A) 98
+- B) 96
+- C) 36
+- D) 64
+
+**Respuesta: B.** Piezas por máquina y hora: 24 ÷ (2×3) = 4. Luego 3×8×4 = 96.

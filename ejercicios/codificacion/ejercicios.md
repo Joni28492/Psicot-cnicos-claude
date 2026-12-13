@@ -1,6 +1,6 @@
 # Codificación
 
-112 ejercicios · fácil: 42 · media: 53 · difícil: 17
+118 ejercicios · fácil: 45 · media: 55 · difícil: 18
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1345,3 +1345,75 @@ En un código, RHIN = 4732 y RNTS = 4291. Con el mismo código, ¿cómo se escri
 - D) 1394
 
 **Respuesta: C.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: H=7, I=3, N=2, R=4, S=1, T=9.
+
+## a62b2a2fde · media · espejo
+*Test 047 (2026-12-13), ejercicio 1*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe GATO?
+
+- A) TZGL
+- B) UAHM
+- C) LGZT
+- D) SYFK
+
+**Respuesta: A.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## 94e55b512d · fácil · cesar
+*Test 047 (2026-12-13), ejercicio 7*
+
+En un código, OJO se escribe PKP. Con el mismo código, ¿cómo se escribe NUBE?
+
+- A) ÑVCF
+- B) NUBE
+- C) OWDG
+- D) OVCF
+
+**Respuesta: A.** Cada letra se desplaza +1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 7dc298f206 · fácil · cesar
+*Test 047 (2026-12-13), ejercicio 9*
+
+En un código, LAGO se escribe MBHP. Con el mismo código, ¿cómo se escribe NIDO?
+
+- A) OKFQ
+- B) NIDO
+- C) ÑJEP
+- D) OJEP
+
+**Respuesta: C.** Cada letra se desplaza +1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## dd32ecdc12 · fácil · valor_palabra
+*Test 047 (2026-12-13), ejercicio 14*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra OSO?
+
+- A) 52
+- B) 53
+- C) 51
+- D) 49
+
+**Respuesta: A.** Posiciones: 16(O) + 20(S) + 16(O) = 52. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 0823b0c6c8 · media · vocales
+*Test 047 (2026-12-13), ejercicio 24*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe MONTAÑA?
+
+- A) 411
+- B) M4NT1Ñ1
+- C) M2NT5Ñ5
+- D) 1Ñ1TN4M
+
+**Respuesta: B.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 24a8d4a413 · difícil · renombrar
+*Test 047 (2026-12-13), ejercicio 26*
+
+Llamamos azul al rojo, negro al azul y rojo al negro. Con esos nombres, ¿de qué color es el carbón?
+
+- A) azul
+- B) amarillo
+- C) rojo
+- D) verde
+
+**Respuesta: C.** El carbón es negro de verdad, y a ese color ahora lo llamamos rojo.

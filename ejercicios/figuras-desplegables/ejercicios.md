@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-76 ejercicios · fácil: 10 · media: 14 · difícil: 52
+80 ejercicios · fácil: 10 · media: 16 · difícil: 54
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -685,3 +685,39 @@
 ![ejercicio](img/0c450fa86c.png)
 
 **Respuesta: B.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 38632cf254 · media · figura
+*Test 047 (2026-12-13), ejercicio 29*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/38632cf254.png)
+
+**Respuesta: A.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## f0da8ce538 · media · figura
+*Test 047 (2026-12-13), ejercicio 30*
+
+¿Qué desarrollo forma esta figura? (cubo)
+
+![ejercicio](img/f0da8ce538.png)
+
+**Respuesta: C.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## e6e8b0afbf · difícil · figura
+*Test 047 (2026-12-13), ejercicio 37*
+
+¿Qué desarrollo forma esta figura? (prisma triangular)
+
+![ejercicio](img/e6e8b0afbf.png)
+
+**Respuesta: A.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 1a84412fd2 · difícil · figura
+*Test 047 (2026-12-13), ejercicio 39*
+
+¿Qué figura se forma al plegar este desarrollo? (tetraedro)
+
+![ejercicio](img/1a84412fd2.png)
+
+**Respuesta: C.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.

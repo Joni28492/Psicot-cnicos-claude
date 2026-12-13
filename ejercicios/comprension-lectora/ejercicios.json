@@ -1363,5 +1363,61 @@
   "truco": "El total de 2019 (2.163) es un 50% mayor que el anterior: 2.163 ÷ 1.5 = 1.442.",
   "imagen": null,
   "tiempo": 75
+ },
+ {
+  "id": "274decf0a9",
+  "test": "psicotecnico_047_media.pdf",
+  "numero": 47,
+  "fecha": "2026-12-13",
+  "modo": "diario",
+  "n": 8,
+  "subtipo": "orden",
+  "dificultad": "facil",
+  "enunciado": "¿Quién ocupó la tercera posición?",
+  "texto": [
+   "En la oficina de turismo se atiende por orden de llegada. Ayer cuatro personas esperaron para pedir información sobre rutas y horarios. Se trata de Elena, Iván, Luis y Sara.",
+   "Elena llegó antes que Sara. Luis llegó antes que Iván.",
+   "Iván llegó justo después de Sara. Elena llegó justo antes de Sara. El registro lo llevó una única persona, que anotó el orden con cuidado."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "Sara",
+   "Luis",
+   "Iván",
+   "Elena"
+  ],
+  "correcta": "A",
+  "truco": "Encadena las pistas hasta ordenar a todos: Luis → Elena → Sara → Iván. La tercera posición es la de Sara.",
+  "imagen": null,
+  "tiempo": 60
+ },
+ {
+  "id": "29e56797aa",
+  "test": "psicotecnico_047_media.pdf",
+  "numero": 47,
+  "fecha": "2026-12-13",
+  "modo": "diario",
+  "n": 11,
+  "subtipo": "reglas",
+  "dificultad": "media",
+  "enunciado": "¿A cuántas de las cuatro solicitudes se les concederá el bono joven?",
+  "texto": [
+   "El bono joven de transporte pueden obtenerlo las personas empadronadas en la ciudad que tengan entre 18 y 26 años, ambos incluidos. Las personas con carné de familia numerosa pueden obtenerlo a cualquier edad, pero también deben estar empadronadas.",
+   "Se recibieron cuatro solicitudes. Elena tiene 17 años, figura en el padrón de la ciudad. Sara tiene 13 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Iván tiene 26 años, figura en el padrón de la ciudad. Luis tiene 17 años, figura en el padrón de la ciudad.",
+   "Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "correcta": "A",
+  "truco": "Comprueba cada caso con la norma: Elena: no (fuera de edad y sin familia numerosa); Sara: sí (familia numerosa); Iván: sí (edad dentro del rango); Luis: no (fuera de edad y sin familia numerosa).",
+  "imagen": null,
+  "tiempo": 60
  }
 ]
