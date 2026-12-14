@@ -1,6 +1,6 @@
 # Codificación
 
-118 ejercicios · fácil: 45 · media: 55 · difícil: 18
+123 ejercicios · fácil: 46 · media: 59 · difícil: 18
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1417,3 +1417,63 @@ Llamamos azul al rojo, negro al azul y rojo al negro. Con esos nombres, ¿de qu�
 - D) verde
 
 **Respuesta: C.** El carbón es negro de verdad, y a ese color ahora lo llamamos rojo.
+
+## 79c6def3c0 · media · vocales
+*Test 048 (2026-12-14), ejercicio 2*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe CAMISA?
+
+- A) C5M3S5
+- B) 1S3M1C
+- C) 131
+- D) C1M3S1
+
+**Respuesta: D.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 1d2eb3d770 · media · digitos
+*Test 048 (2026-12-14), ejercicio 5*
+
+En un código, IBFO = 1628 y HOLI = 5831. Con el mismo código, ¿cómo se escribe BHBO?
+
+- A) 6568
+- B) 8656
+- C) 5668
+- D) 6569
+
+**Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=6, F=2, H=5, I=1, L=3, O=8.
+
+## 46e9e56f53 · media · digitos
+*Test 048 (2026-12-14), ejercicio 7*
+
+En un código, IGRP = 4917 y EPBR = 2751. Con el mismo código, ¿cómo se escribe IEBR?
+
+- A) 2451
+- B) 4252
+- C) 4251
+- D) 1524
+
+**Respuesta: C.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=5, E=2, G=9, I=4, P=7, R=1.
+
+## d99dd3fb8d · fácil · cesar
+*Test 048 (2026-12-14), ejercicio 13*
+
+En un código, PLAYA se escribe ÑJYWY. Con el mismo código, ¿cómo se escribe NIÑO?
+
+- A) MHNÑ
+- B) LGMN
+- C) LGÑM
+- D) KFLM
+
+**Respuesta: B.** Cada letra se desplaza -2 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## b469faacd8 · media · espejo
+*Test 048 (2026-12-14), ejercicio 23*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe MAR?
+
+- A) OAJ
+- B) NZI
+- C) IZÑ
+- D) ÑZI
+
+**Respuesta: D.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.

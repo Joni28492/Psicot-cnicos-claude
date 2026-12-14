@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-80 ejercicios · fácil: 10 · media: 16 · difícil: 54
+84 ejercicios · fácil: 11 · media: 17 · difícil: 56
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -721,3 +721,39 @@
 ![ejercicio](img/1a84412fd2.png)
 
 **Respuesta: C.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 0a19ade247 · fácil · figura
+*Test 048 (2026-12-14), ejercicio 25*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/0a19ade247.png)
+
+**Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 76aa436eeb · difícil · figura
+*Test 048 (2026-12-14), ejercicio 26*
+
+¿Qué figura se forma al plegar este desarrollo? (octaedro)
+
+![ejercicio](img/76aa436eeb.png)
+
+**Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 417274fdba · media · figura
+*Test 048 (2026-12-14), ejercicio 32*
+
+¿Qué desarrollo forma esta figura? (cubo)
+
+![ejercicio](img/417274fdba.png)
+
+**Respuesta: C.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 39cd98320b · difícil · figura
+*Test 048 (2026-12-14), ejercicio 34*
+
+¿Qué desarrollo forma esta figura? (pirámide cuadrada)
+
+![ejercicio](img/39cd98320b.png)
+
+**Respuesta: C.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.

@@ -1,6 +1,6 @@
 # Porcentajes
 
-160 ejercicios · fácil: 44 · media: 94 · difícil: 22
+165 ejercicios · fácil: 46 · media: 96 · difícil: 23
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1921,3 +1921,63 @@ En una clase de 240 alumnos, el 20% son chicas y de ellas el 25% lleva gafas. ¿
 - D) 108
 
 **Respuesta: C.** 1/5 de 240 = 48; 1/4 de eso = 12. Se multiplican las fracciones, no se suman.
+
+## d329af4a6b · fácil · que_porcentaje
+*Test 048 (2026-12-14), ejercicio 4*
+
+¿Qué porcentaje de 48 es 36?
+
+- A) 75%
+- B) 25%
+- C) 36%
+- D) 33⅓%
+
+**Respuesta: A.** 36/48 se simplifica a 3/4 = 75%.
+
+## 780183ba51 · fácil · porcentaje_de
+*Test 048 (2026-12-14), ejercicio 6*
+
+¿Cuánto es el 70% de 100?
+
+- A) 70
+- B) 10
+- C) 30
+- D) 73
+
+**Respuesta: A.** 70% = 7/10. 100 ÷ 10 × 7 = 70.
+
+## 15c95a9389 · difícil · porcentaje_de_porcentaje
+*Test 048 (2026-12-14), ejercicio 9*
+
+En una clase de 400 alumnos, el 50% son chicas y de ellas el 25% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 200
+- B) 300
+- C) 52
+- D) 50
+
+**Respuesta: D.** 1/2 de 400 = 200; 1/4 de eso = 50. Se multiplican las fracciones, no se suman.
+
+## 6e4999df09 · media · iva
+*Test 048 (2026-12-14), ejercicio 14*
+
+Un producto cuesta 605 € con un IVA del 21%. ¿Cuánto costaba sin IVA?
+
+- A) 510 €
+- B) 500 €
+- C) 477 €
+- D) 476 €
+
+**Respuesta: B.** El precio con IVA es el 121% del original: 605 ÷ 1,21 = 500. Restar el 21% al precio final es el error típico.
+
+## 99756970ff · media · descuentos
+*Test 048 (2026-12-14), ejercicio 15*
+
+Una chaqueta de 120 € tiene un 50% de descuento y, sobre el nuevo precio, otro 25%. ¿Cuánto cuesta?
+
+- A) 60 €
+- B) 49 €
+- C) 30 €
+- D) 45 €
+
+**Respuesta: D.** No se suman (75%): se multiplican 50% × 75% = 37,5% del precio ⇒ 45 €.

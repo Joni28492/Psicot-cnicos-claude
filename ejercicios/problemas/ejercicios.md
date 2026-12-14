@@ -1,6 +1,6 @@
 # Problemas
 
-193 ejercicios · fácil: 67 · media: 84 · difícil: 42
+201 ejercicios · fácil: 68 · media: 90 · difícil: 43
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2317,3 +2317,99 @@ Ahora una madre tiene 4 veces la edad de su hija. Dentro de 6 años tendrá 2 ve
 - D) 12
 
 **Respuesta: C.** Con x = edad de la hija: 4x + 6 = 2(x + 6) ⇒ 2x = 6 ⇒ x = 3. Comprobación: madre 12, dentro de 6 años 18 = 2×9.
+
+## 4921e5a1c2 · media · combinatoria
+*Test 048 (2026-12-14), ejercicio 1*
+
+En una liga de 4 equipos todos juegan contra todos a ida y vuelta. ¿Cuántos partidos se juegan?
+
+- A) 12
+- B) 24
+- C) 16
+- D) 6
+
+**Respuesta: A.** Cada equipo juega contra 3 rivales; 4×3 = 12. Si fuera solo ida: 6.
+
+## 79a450a8eb · media · veces
+*Test 048 (2026-12-14), ejercicio 8*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 42. ¿Cuántos años tiene el padre?
+
+- A) 21
+- B) 14
+- C) 40
+- D) 28
+
+**Respuesta: D.** El total son 2+1 = 3 partes iguales: 42 ÷ 3 = 14 (hijo). Padre: 2×14 = 28.
+
+## 0db0e00821 · media · veces
+*Test 048 (2026-12-14), ejercicio 11*
+
+Un padre tiene 3 veces los años de su hijo y entre los dos suman 12. ¿Cuántos años tiene el padre?
+
+- A) 9
+- B) 3
+- C) 6
+- D) 18
+
+**Respuesta: A.** El total son 3+1 = 4 partes iguales: 12 ÷ 4 = 3 (hijo). Padre: 3×3 = 9.
+
+## f4807765cd · difícil · encuentro
+*Test 048 (2026-12-14), ejercicio 18*
+
+Dos trenes salen a la vez de dos ciudades separadas 400 km y avanzan el uno hacia el otro a 50 y 30 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 5 h
+- B) 3 h
+- C) 13 h
+- D) 8 h
+
+**Respuesta: A.** Se acercan a 50+30 = 80 km/h: 400 ÷ 80 = 5 h.
+
+## f32fa6d7ae · fácil · cabezas_patas
+*Test 048 (2026-12-14), ejercicio 19*
+
+En una granja hay gallinas y conejos. En total hay 29 cabezas y 72 patas. ¿Cuántos conejos hay?
+
+- A) 14
+- B) 7
+- C) 18
+- D) 22
+
+**Respuesta: B.** Supón que todos son del tipo menor (2): 29×2 = 58. Sobran 14, y cada cambio añade 2. 14 ÷ 2 = 7 conejos.
+
+## a121c4aaf6 · media · combinatoria
+*Test 048 (2026-12-14), ejercicio 21*
+
+Con 5 camisas, 3 pantalones y 2 pares de zapatos, ¿cuántos conjuntos distintos se pueden formar?
+
+- A) 10
+- B) 15
+- C) 60
+- D) 30
+
+**Respuesta: D.** Se multiplican las opciones: 5×3×2 = 30.
+
+## 231dc2e469 · media · ecuacion
+*Test 048 (2026-12-14), ejercicio 22*
+
+La suma de tres números consecutivos es 48. ¿Cuál es el mayor?
+
+- A) 15
+- B) 16
+- C) 17
+- D) 34
+
+**Respuesta: C.** El de en medio es la media: 48 ÷ 3 = 16. El mayor es 17.
+
+## 51d75424dd · media · ecuacion
+*Test 048 (2026-12-14), ejercicio 24*
+
+La mitad de un número más 7 es igual a sus tres cuartas partes. ¿Qué número es?
+
+- A) 18
+- B) 27
+- C) 28
+- D) 38
+
+**Respuesta: C.** x/2 + 7 = 3x/4 ⇒ 7 = x/4 ⇒ x = 28.

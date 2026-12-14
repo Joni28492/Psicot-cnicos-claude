@@ -1419,5 +1419,33 @@
   "truco": "Comprueba cada caso con la norma: Elena: no (fuera de edad y sin familia numerosa); Sara: sí (familia numerosa); Iván: sí (edad dentro del rango); Luis: no (fuera de edad y sin familia numerosa).",
   "imagen": null,
   "tiempo": 60
+ },
+ {
+  "id": "b803814665",
+  "test": "psicotecnico_048_dificil.pdf",
+  "numero": 48,
+  "fecha": "2026-12-14",
+  "modo": "diario",
+  "n": 17,
+  "subtipo": "cifras",
+  "dificultad": "media",
+  "enunciado": "¿Cuál fue la cifra de visitas de septiembre?",
+  "texto": [
+   "El museo de la ciudad lleva un registro mensual de visitas. En junio anotó 400.",
+   "En julio, la cifra subió un 20% respecto a junio.",
+   "En agosto, la cifra bajó un 10% respecto a julio. En septiembre, la cifra subió un 50% respecto a agosto. Todas las variaciones se calculan sobre el mes inmediatamente anterior."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "640",
+   "432",
+   "400",
+   "648"
+  ],
+  "correcta": "D",
+  "truco": "junio: 400 → julio: 480 → agosto: 432 → septiembre: 648. Cada porcentaje se aplica al mes anterior, no al de partida.",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

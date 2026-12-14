@@ -1,6 +1,6 @@
 # Reglas de tres
 
-139 ejercicios · fácil: 46 · media: 64 · difícil: 29
+144 ejercicios · fácil: 47 · media: 66 · difícil: 31
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1669,3 +1669,63 @@ En un mapa, 8 cm equivalen a 32 km. ¿A cuántos km equivalen 4 cm?
 - D) 64
 
 **Respuesta: B.** Piezas por máquina y hora: 24 ÷ (2×3) = 4. Luego 3×8×4 = 96.
+
+## 4c76b76297 · media · compuesta
+*Test 048 (2026-12-14), ejercicio 3*
+
+4 máquinas fabrican 120 piezas en 6 horas. ¿Cuántas piezas fabrican 6 máquinas en 3 horas?
+
+- A) 180
+- B) 89
+- C) 60
+- D) 90
+
+**Respuesta: D.** Piezas por máquina y hora: 120 ÷ (4×6) = 5. Luego 6×3×5 = 90.
+
+## 1620535b1f · difícil · trabajo_conjunto
+*Test 048 (2026-12-14), ejercicio 10*
+
+Una impresora hace un trabajo en 5 min y otra en 20 min. ¿Cuánto tardan las dos juntas?
+
+- A) 15 min
+- B) 25 min
+- C) 4 min
+- D) 12 min
+
+**Respuesta: C.** Suma lo que hace cada uno en una hora: 1/5 + 1/20 = 25/100 ⇒ tardan 100/25 = 4. Atajo: producto ÷ suma.
+
+## 808e230a8f · media · compuesta
+*Test 048 (2026-12-14), ejercicio 12*
+
+6 máquinas fabrican 144 piezas en 8 horas. ¿Cuántas piezas fabrican 5 máquinas en 5 horas?
+
+- A) 80
+- B) 90
+- C) 75
+- D) 120
+
+**Respuesta: C.** Piezas por máquina y hora: 144 ÷ (6×8) = 3. Luego 5×5×3 = 75.
+
+## 210866025b · difícil · trabajo_conjunto
+*Test 048 (2026-12-14), ejercicio 16*
+
+Ana pinta una pared en 4 h y Luis en 12 h. ¿Cuánto tardan trabajando juntos?
+
+- A) 3 h
+- B) 16 h
+- C) 6 h
+- D) 8 h
+
+**Respuesta: A.** Suma lo que hace cada uno en una hora: 1/4 + 1/12 = 16/48 ⇒ tardan 48/16 = 3. Atajo: producto ÷ suma.
+
+## d9eba9fad5 · fácil · directa
+*Test 048 (2026-12-14), ejercicio 20*
+
+En un mapa, 6 cm equivalen a 12 km. ¿A cuántos km equivalen 10 cm?
+
+- A) 21 km
+- B) 16 km
+- C) 20 km
+- D) 24 km
+
+**Respuesta: C.** Busca el valor de una unidad: 12 ÷ 6 = 2; luego ×10. No sumes la diferencia (4) al resultado.

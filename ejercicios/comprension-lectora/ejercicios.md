@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-55 ejercicios · fácil: 8 · media: 16 · difícil: 31
+56 ejercicios · fácil: 8 · media: 17 · difícil: 31
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -897,3 +897,21 @@ Según el texto, ¿cuántos docentes tenía el área de Arquitectura en 2018?
 - D) 3
 
 **Respuesta: A.** Comprueba cada caso con la norma: Elena: no (fuera de edad y sin familia numerosa); Sara: sí (familia numerosa); Iván: sí (edad dentro del rango); Luis: no (fuera de edad y sin familia numerosa).
+
+## b803814665 · media · cifras
+*Test 048 (2026-12-14), ejercicio 17*
+
+> El museo de la ciudad lleva un registro mensual de visitas. En junio anotó 400.
+
+> En julio, la cifra subió un 20% respecto a junio.
+
+> En agosto, la cifra bajó un 10% respecto a julio. En septiembre, la cifra subió un 50% respecto a agosto. Todas las variaciones se calculan sobre el mes inmediatamente anterior.
+
+¿Cuál fue la cifra de visitas de septiembre?
+
+- A) 640
+- B) 432
+- C) 400
+- D) 648
+
+**Respuesta: D.** junio: 400 → julio: 480 → agosto: 432 → septiembre: 648. Cada porcentaje se aplica al mes anterior, no al de partida.
