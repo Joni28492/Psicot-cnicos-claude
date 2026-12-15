@@ -1,6 +1,6 @@
 # Porcentajes
 
-165 ejercicios · fácil: 46 · media: 96 · difícil: 23
+170 ejercicios · fácil: 47 · media: 100 · difícil: 23
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -1981,3 +1981,63 @@ Una chaqueta de 120 € tiene un 50% de descuento y, sobre el nuevo precio, otro
 - D) 45 €
 
 **Respuesta: D.** No se suman (75%): se multiplican 50% × 75% = 37,5% del precio ⇒ 45 €.
+
+## 73a34cf6bf · media · descuentos
+*Test 049 (2026-12-15), ejercicio 2*
+
+Una chaqueta de 40 € tiene un 20% de descuento y, sobre el nuevo precio, otro 25%. ¿Cuánto cuesta?
+
+- A) 24 €
+- B) 32 €
+- C) 22 €
+- D) 28 €
+
+**Respuesta: A.** No se suman (45%): se multiplican 80% × 75% = 60% del precio ⇒ 24 €.
+
+## 59211ef0a3 · media · sube_y_baja
+*Test 049 (2026-12-15), ejercicio 12*
+
+Un precio sube un 20% y después baja un 20%. ¿Cuál es el efecto total?
+
+- A) Sube un 4%
+- B) Se queda igual
+- C) Baja un 4%
+- D) Baja un 20%
+
+**Respuesta: C.** Los porcentajes no se compensan: (1+1/5)·(1−1/5) = 1 − 1/25 ⇒ pierde 4%.
+
+## 28a0b531cf · media · sube_y_baja
+*Test 049 (2026-12-15), ejercicio 13*
+
+Un precio baja un 50% y después sube un 50%. ¿Cuál es el efecto total?
+
+- A) Baja un 50%
+- B) Sube un 25%
+- C) Se queda igual
+- D) Baja un 25%
+
+**Respuesta: D.** Los porcentajes no se compensan: (1+1/2)·(1−1/2) = 1 − 1/4 ⇒ pierde 25%.
+
+## 7273bc923a · media · porcentaje_inverso
+*Test 049 (2026-12-15), ejercicio 23*
+
+El 70% de un número es 196. ¿Cuál es el número?
+
+- A) 84
+- B) 392
+- C) 784
+- D) 280
+
+**Respuesta: D.** 70% = 7/10: 196 son 7 partes de 10. Una parte = 28; el total = 280.
+
+## ccbd0abda0 · fácil · porcentaje_de
+*Test 049 (2026-12-15), ejercicio 37*
+
+¿Cuánto es el 75% de 560?
+
+- A) 420
+- B) 430
+- C) 140
+- D) 425
+
+**Respuesta: A.** 75% = 3/4. 560 ÷ 4 × 3 = 420.

@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-56 ejercicios · fácil: 8 · media: 17 · difícil: 31
+64 ejercicios · fácil: 9 · media: 21 · difícil: 34
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -915,3 +915,129 @@ Según el texto, ¿cuántos docentes tenía el área de Arquitectura en 2018?
 - D) 648
 
 **Respuesta: D.** junio: 400 → julio: 480 → agosto: 432 → septiembre: 648. Cada porcentaje se aplica al mes anterior, no al de partida.
+
+## de32cd2226 · media · texto_largo
+*Test 049 (2026-12-15), ejercicio 3*
+
+> El Hospital Comarcal de Valverde del Sur, fundado en 1991, organiza su actividad en cuatro áreas: Cardiología, Pediatría, Radiología y Traumatología. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los pacientes, y la edición de 2024 dedica un apartado extenso a explicar qué ha cambiado respecto a 2023. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2023, porque entonces se contabilizaba de otro modo.
+
+> En 2023, el área de Cardiología contaba con 100 profesionales. El área de Pediatría tenía 10 profesionales más que el área de Cardiología. El área de Radiología tenía 20 profesionales más que el área de Cardiología. El área de Traumatología tenía 30 profesionales más que el área de Radiología. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2024, la plantilla evolucionó de forma desigual: el área de Cardiología redujo su plantilla un 20%; el área de Pediatría aumentó su plantilla un 20%; el área de Radiología aumentó su plantilla un 25%; el área de Traumatología redujo su plantilla un 10%. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2024 fue de 40 millones de euros. Su reparto fue el siguiente: el área de Cardiología recibió la mitad, el área de Pediatría recibió una cuarta parte, el área de Radiología recibió un octavo, y el resto se destinó al área de Traumatología. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2024, medida en atenciones, el área de Cardiología alcanzó 1.120, el área de Pediatría alcanzó 1.320, el área de Radiología alcanzó 1.800, el área de Traumatología alcanzó 540. En conjunto, la actividad total de 2024 fue un 25% superior a la de 2023. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los profesionales de nueva incorporación se ha retrasado, que el área de Pediatría depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2026, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2024 más de 10 atenciones por cada profesional y contar con un presupuesto inferior a 20 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 1.200 pacientes encuestados: el 60% se declaró satisfecho con la atención recibida y, de entre estos, el 40% la calificó de «excelente». La junta que aprobó la memoria se celebró el sábado 17 de agosto de 2024; la auditoría externa comenzó 60 días después de la junta, y el informe de la auditoría se entregó 20 días después de su comienzo.
+
+¿Cuántos profesionales tenía el área de Cardiología al terminar 2024?
+
+- A) 78
+- B) 100
+- C) 120
+- D) 80
+
+**Respuesta: D.** En 2023 tenía 100 y su plantilla varió un -20%: 80.
+
+## 5aebce5cd2 · media · texto_largo
+*Test 049 (2026-12-15), ejercicio 4*
+
+*(Pregunta sobre el texto del grupo 14513f3c, más arriba.)*
+
+¿Cuántos profesionales sumaban las cuatro áreas al terminar 2024?
+
+- A) 480
+- B) 487
+- C) 497
+- D) 517
+
+**Respuesta: C.** Suma de las plantillas actualizadas: 80 + 132 + 150 + 135 = 497.
+
+## e645b7f427 · difícil · texto_largo
+*Test 049 (2026-12-15), ejercicio 5*
+
+*(Pregunta sobre el texto del grupo 14513f3c, más arriba.)*
+
+¿Qué día de la semana se entregó el informe de la auditoría?
+
+- A) jueves
+- B) lunes
+- C) miércoles
+- D) martes
+
+**Respuesta: D.** Junta: sábado 17 de agosto. +60 días = 16 de octubre; +20 días = 5 de noviembre, que cae en martes.
+
+## f7d3957806 · media · texto_largo
+*Test 049 (2026-12-15), ejercicio 6*
+
+*(Pregunta sobre el texto del grupo 14513f3c, más arriba.)*
+
+¿Qué cantidad, en millones de euros, recibió el área de Traumatología?
+
+- A) 10
+- B) 15
+- C) 5
+- D) 35
+
+**Respuesta: C.** Las tres primeras áreas suman 35 de 40; el resto, 5 millones.
+
+## 6a74fbe145 · difícil · texto_largo
+*Test 049 (2026-12-15), ejercicio 7*
+
+*(Pregunta sobre el texto del grupo 14513f3c, más arriba.)*
+
+¿Cuántas atenciones se registraron en total en 2023?
+
+- A) 4.755
+- B) 4.780
+- C) 3.824
+- D) 3.585
+
+**Respuesta: C.** El total de 2024 (4.780) es un 25% mayor que el anterior: 4.780 ÷ 1.25 = 3.824.
+
+## 916054e545 · fácil · texto_largo
+*Test 049 (2026-12-15), ejercicio 8*
+
+*(Pregunta sobre el texto del grupo 14513f3c, más arriba.)*
+
+Según el texto, ¿cuántos profesionales tenía el área de Traumatología en 2023?
+
+- A) 120
+- B) 160
+- C) 150
+- D) 135
+
+**Respuesta: C.** Traumatología se define a partir de Radiología (120): resulta 150.
+
+## 202f6a81ce · difícil · texto_largo
+*Test 049 (2026-12-15), ejercicio 9*
+
+*(Pregunta sobre el texto del grupo 14513f3c, más arriba.)*
+
+¿Cuántos pacientes la calificaron de «excelente»?
+
+- A) 480
+- B) 720
+- C) 288
+- D) 576
+
+**Respuesta: C.** El 40% se aplica solo a los satisfechos: 720 × 40% = 288.
+
+## 172347f8f4 · media · texto_largo
+*Test 049 (2026-12-15), ejercicio 10*
+
+*(Pregunta sobre el texto del grupo 14513f3c, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es cierta según el texto?
+
+- A) El área de Traumatología recibió más presupuesto que el área de Pediatría.
+- B) Al terminar 2024, el área de Pediatría tenía más profesionales que el área de Radiología.
+- C) La dirección considera que las cifras de 2024 no se pueden comparar con las de antes de 2023.
+- D) El área de Traumatología recibió más presupuesto que el área de Radiología.
+
+**Respuesta: C.** Comprobando con las cifras del texto, solo es cierta: «La dirección considera que las cifras de 2024 no se pueden comparar con las de antes de 2023.»

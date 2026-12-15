@@ -1,6 +1,6 @@
 # Combinatoria
 
-162 ejercicios · fácil: 53 · media: 74 · difícil: 35
+168 ejercicios · fácil: 56 · media: 75 · difícil: 37
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -1945,3 +1945,75 @@ Se pintan 2 casillas en fila con uno de 5 colores, pudiendo repetir colores. ¿C
 - D) 1.680
 
 **Respuesta: A.** El orden no importa: 8×7×6×5 ÷ 4! = 1.680 ÷ 24 = 70.
+
+## fb8e0614d8 · fácil · variaciones
+*Test 049 (2026-12-15), ejercicio 15*
+
+Se pintan 4 casillas en fila con uno de 3 colores, pudiendo repetir colores. ¿Cuántas formas hay?
+
+- A) 86
+- B) 81
+- C) 16
+- D) 12
+
+**Respuesta: B.** Cada espacio tiene 3 opciones, que se repiten: 3×3×3×3 = 3^4 = 81.
+
+## 812c24fe35 · difícil · combinaciones
+*Test 049 (2026-12-15), ejercicio 25*
+
+De 7 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos hay?
+
+- A) 840
+- B) 2.401
+- C) 35
+- D) 28
+
+**Respuesta: C.** El orden no importa: 7×6×5×4 ÷ 4! = 840 ÷ 24 = 35.
+
+## 5e2d5b83e9 · difícil · permutaciones
+*Test 049 (2026-12-15), ejercicio 26*
+
+6 amigos se sientan en una fila de 6 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?
+
+- A) 720
+- B) 48
+- C) 240
+- D) 120
+
+**Respuesta: C.** Ana y Luis forman un bloque: 5 elementos → 5! = 120, y el bloque se puede dar la vuelta (×2): 240.
+
+## 8615388091 · fácil · permutaciones
+*Test 049 (2026-12-15), ejercicio 27*
+
+5 corredores llegan a meta sin empates. ¿De cuántas formas distintas puede quedar la clasificación?
+
+- A) 120
+- B) 25
+- C) 60
+- D) 24
+
+**Respuesta: A.** Se usan todos y el orden importa: 5! = 5×4×3×2×1 = 120.
+
+## 9ebea371db · fácil · combinaciones
+*Test 049 (2026-12-15), ejercicio 29*
+
+En una reunión hay 6 personas y todas se saludan con un apretón de manos. ¿Cuántos apretones hay?
+
+- A) 36
+- B) 12
+- C) 15
+- D) 30
+
+**Respuesta: C.** El orden no importa: 6×5 ÷ 2! = 30 ÷ 2 = 15. (atajo: 6×5/2)
+
+## 8e847b7a89 · media · variaciones
+*Test 049 (2026-12-15), ejercicio 32*
+
+Un club tiene 6 socios y hay que elegir presidente, secretario y tesorero entre ellos, sin que nadie ocupe dos cargos. ¿De cuántas formas?
+
+- A) 20
+- B) 216
+- C) 720
+- D) 120
+
+**Respuesta: D.** 6 elementos en 3 espacios sin repetir, importa el orden: 6×5×4 = 120 (empiezas con 6 opciones y cada espacio tiene una menos).

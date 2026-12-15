@@ -1,6 +1,6 @@
 # Series
 
-181 ejercicios · fácil: 51 · media: 91 · difícil: 39
+191 ejercicios · fácil: 52 · media: 97 · difícil: 42
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -2535,3 +2535,143 @@
 - D) I
 
 **Respuesta: C.** Cada letra retrocede 3 posiciones. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 83d4a392b0 · media · letras_creciente
+*Test 049 (2026-12-15), ejercicio 1*
+
+¿Qué letra continúa la serie?
+
+**A, B, D, G, K, ?**
+
+- A) Ñ
+- B) O
+- C) R
+- D) N
+
+**Respuesta: B.** Los saltos crecen: +1, +2, +3, +4… el siguiente es +5. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 348b6d18b5 · difícil · letras_bloques
+*Test 049 (2026-12-15), ejercicio 11*
+
+¿Qué pareja continúa la serie?
+
+**PQ, RS, TU, VW, XY, ?**
+
+- A) YZ
+- B) ZB
+- C) AB
+- D) ZA
+
+**Respuesta: D.** Cada pareja son dos letras seguidas y el bloque avanza 2 posiciones.
+
+## ddd4764f24 · media · num_fibonacci
+*Test 049 (2026-12-15), ejercicio 19*
+
+¿Qué número continúa la serie?
+
+**1, 4, 5, 9, 14, ?**
+
+- A) 23
+- B) 24
+- C) 22
+- D) 19
+
+**Respuesta: A.** Cada término es la suma de los dos anteriores.
+
+## ba9dc053f2 · media · letras_creciente
+*Test 049 (2026-12-15), ejercicio 20*
+
+¿Qué letra continúa la serie?
+
+**E, F, H, K, Ñ, ?**
+
+- A) Q
+- B) U
+- C) S
+- D) V
+
+**Respuesta: C.** Los saltos crecen: +1, +2, +3, +4… el siguiente es +5. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 3c5934bde2 · difícil · num_operaciones
+*Test 049 (2026-12-15), ejercicio 24*
+
+¿Qué número continúa la serie?
+
+**6, 13, 27, 55, 111, ?**
+
+- A) 222
+- B) 218
+- C) 223
+- D) 167
+
+**Respuesta: C.** Cada término = anterior ×2 +1.
+
+## 64dcb51b58 · media · num_alternas
+*Test 049 (2026-12-15), ejercicio 30*
+
+¿Qué número continúa la serie?
+
+**16, 78, 21, 83, 26, 88, 31, ?**
+
+- A) 94
+- B) 36
+- C) 186
+- D) 93
+
+**Respuesta: D.** Dos series entrelazadas: lugares impares +5, lugares pares +5. Toca un lugar par: 88 +5 = 93.
+
+## 1524ef6c28 · fácil · num_cuadrados
+*Test 049 (2026-12-15), ejercicio 33*
+
+¿Qué número continúa la serie?
+
+**0, 3, 8, 15, 24, ?**
+
+- A) 36
+- B) 33
+- C) 35
+- D) 30
+
+**Respuesta: C.** Son cuadrados -1: 1², 2², 3²… El siguiente es 6² -1 = 35.
+
+## 5eef0668af · difícil · num_operaciones
+*Test 049 (2026-12-15), ejercicio 34*
+
+¿Qué número continúa la serie?
+
+**5, 17, 53, 161, 485, ?**
+
+- A) 809
+- B) 1.455
+- C) 1.460
+- D) 1.457
+
+**Respuesta: D.** Cada término = anterior ×3 +2.
+
+## f3531fba36 · media · num_creciente
+*Test 049 (2026-12-15), ejercicio 35*
+
+¿Qué número continúa la serie?
+
+**20, 23, 28, 35, 44, ?**
+
+- A) 53
+- B) 55
+- C) 45
+- D) 57
+
+**Respuesta: B.** Las diferencias son 3, 5, 7, 9… y crecen 2 cada vez: la siguiente es +11.
+
+## a928e7f3ba · media · num_alternas
+*Test 049 (2026-12-15), ejercicio 40*
+
+¿Qué número continúa la serie?
+
+**9, 42, 12, 40, 15, 38, 18, ?**
+
+- A) 38
+- B) 21
+- C) 36
+- D) 37
+
+**Respuesta: C.** Dos series entrelazadas: lugares impares +3, lugares pares -2. Toca un lugar par: 38 -2 = 36.

@@ -1,6 +1,6 @@
 # Problemas
 
-201 ejercicios · fácil: 68 · media: 90 · difícil: 43
+210 ejercicios · fácil: 71 · media: 95 · difícil: 44
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2413,3 +2413,111 @@ La mitad de un número más 7 es igual a sus tres cuartas partes. ¿Qué número
 - D) 38
 
 **Respuesta: C.** x/2 + 7 = 3x/4 ⇒ 7 = x/4 ⇒ x = 28.
+
+## 4828001a6f · media · ecuacion
+*Test 049 (2026-12-15), ejercicio 14*
+
+La suma de tres números consecutivos es 30. ¿Cuál es el mayor?
+
+- A) 21
+- B) 12
+- C) 22
+- D) 11
+
+**Respuesta: D.** El de en medio es la media: 30 ÷ 3 = 10. El mayor es 11.
+
+## 81394b0125 · media · combinatoria
+*Test 049 (2026-12-15), ejercicio 16*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden escribir con todas las letras de PATO?
+
+- A) 16
+- B) 48
+- C) 12
+- D) 24
+
+**Respuesta: D.** Cada letra se usa una vez: 4! = 24.
+
+## 9d6506ec0c · difícil · edades
+*Test 049 (2026-12-15), ejercicio 18*
+
+Ahora una madre tiene 3 veces la edad de su hija. Dentro de 12 años tendrá 2 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 12
+- B) 24
+- C) 36
+- D) 14
+
+**Respuesta: A.** Con x = edad de la hija: 3x + 12 = 2(x + 12) ⇒ x = 12 ⇒ x = 12. Comprobación: madre 36, dentro de 12 años 48 = 2×24.
+
+## 13589120b2 · fácil · cabezas_patas
+*Test 049 (2026-12-15), ejercicio 21*
+
+En una caja hay monedas de 1 € y de 2 €. Hay 9 monedas que suman 13 €. ¿Cuántas monedas de 2 € hay?
+
+- A) 4
+- B) 8
+- C) 14
+- D) 5
+
+**Respuesta: A.** Supón que todos son del tipo menor (1): 9×1 = 9. Sobran 4, y cada cambio añade 1. 4 ÷ 1 = 4 monedas de 2 €.
+
+## 76638e7f5e · fácil · mas_que
+*Test 049 (2026-12-15), ejercicio 22*
+
+Juan tiene 20 libros más que Sara, y entre los dos suman 78. ¿Cuántos tiene Juan?
+
+- A) 58
+- B) 59
+- C) 49
+- D) 39
+
+**Respuesta: C.** Quita la diferencia al total: 78 − 20 = 58, a medias = 29 (el menor). El mayor es 29 + 20 = 49.
+
+## 9d8decb55a · fácil · mas_que
+*Test 049 (2026-12-15), ejercicio 28*
+
+Ana tiene 6 euros más que Luis, y entre los dos suman 44. ¿Cuántos tiene Ana?
+
+- A) 28
+- B) 22
+- C) 38
+- D) 25
+
+**Respuesta: D.** Quita la diferencia al total: 44 − 6 = 38, a medias = 19 (el menor). El mayor es 19 + 6 = 25.
+
+## e9a2a2b272 · media · veces
+*Test 049 (2026-12-15), ejercicio 31*
+
+Un padre tiene 4 veces los años de su hijo y entre los dos suman 20. ¿Cuántos años tiene el padre?
+
+- A) 4
+- B) 32
+- C) 10
+- D) 16
+
+**Respuesta: D.** El total son 4+1 = 5 partes iguales: 20 ÷ 5 = 4 (hijo). Padre: 4×4 = 16.
+
+## 04b5e34545 · media · combinatoria
+*Test 049 (2026-12-15), ejercicio 36*
+
+¿De cuántas formas pueden sentarse 5 personas alrededor de una mesa redonda (los giros cuentan como la misma disposición)?
+
+- A) 25
+- B) 24
+- C) 120
+- D) 48
+
+**Respuesta: B.** Se fija a una persona y las demás se ordenan: (5−1)! = 24.
+
+## e1cf7de4f5 · media · veces
+*Test 049 (2026-12-15), ejercicio 38*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 27. ¿Cuántos años tiene el padre?
+
+- A) 18
+- B) 9
+- C) 13
+- D) 25
+
+**Respuesta: A.** El total son 2+1 = 3 partes iguales: 27 ÷ 3 = 9 (hijo). Padre: 2×9 = 18.
