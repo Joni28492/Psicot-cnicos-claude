@@ -1,6 +1,6 @@
 # Series
 
-191 ejercicios · fácil: 52 · media: 97 · difícil: 42
+199 ejercicios · fácil: 54 · media: 103 · difícil: 42
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -2675,3 +2675,115 @@
 - D) 37
 
 **Respuesta: C.** Dos series entrelazadas: lugares impares +3, lugares pares -2. Toca un lugar par: 38 -2 = 36.
+
+## d848e98fb7 · media · num_alternas
+*Test 050 (2026-12-16), ejercicio 3*
+
+¿Qué número continúa la serie?
+
+**11, 30, 15, 35, 19, 40, 23, ?**
+
+- A) 27
+- B) 45
+- C) 46
+- D) 40
+
+**Respuesta: B.** Dos series entrelazadas: lugares impares +4, lugares pares +5. Toca un lugar par: 40 +5 = 45.
+
+## ada7302c3f · media · num_creciente
+*Test 050 (2026-12-16), ejercicio 4*
+
+¿Qué número continúa la serie?
+
+**13, 14, 16, 19, 23, ?**
+
+- A) 33
+- B) 56
+- C) 28
+- D) 27
+
+**Respuesta: C.** Las diferencias son 1, 2, 3, 4… y crecen 1 cada vez: la siguiente es +5.
+
+## 7e168b09e5 · media · letras_alternas
+*Test 050 (2026-12-16), ejercicio 6*
+
+¿Qué letra continúa la serie?
+
+**R, F, Q, J, P, N, O, ?**
+
+- A) O
+- B) Ñ
+- C) U
+- D) Q
+
+**Respuesta: D.** Son dos series entrelazadas: posiciones impares -1 y pares +4. Falta la de las pares. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## fbb46bea3c · fácil · num_cuadrados
+*Test 050 (2026-12-16), ejercicio 11*
+
+¿Qué número continúa la serie?
+
+**1, 4, 9, 16, 25, ?**
+
+- A) 34
+- B) 33
+- C) 41
+- D) 36
+
+**Respuesta: D.** Son cuadrados: 1², 2², 3²… El siguiente es 6² = 36.
+
+## a47062dc35 · media · letra_numero
+*Test 050 (2026-12-16), ejercicio 13*
+
+¿Qué término continúa la serie?
+
+**N3, Ñ5, O7, P9, Q11, ?**
+
+- A) Q13
+- B) R14
+- C) S13
+- D) R13
+
+**Respuesta: D.** Dos reglas independientes: las letras avanzan 1 y los números hacen +2. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 6758828300 · media · num_fibonacci
+*Test 050 (2026-12-16), ejercicio 14*
+
+¿Qué número continúa la serie?
+
+**2, 2, 4, 6, 10, ?**
+
+- A) 17
+- B) 16
+- C) 14
+- D) 26
+
+**Respuesta: B.** Cada término es la suma de los dos anteriores.
+
+## a43a2be7ac · media · letra_numero
+*Test 050 (2026-12-16), ejercicio 15*
+
+¿Qué término continúa la serie?
+
+**L3, N5, O7, Q9, S11, ?**
+
+- A) U14
+- B) V13
+- C) U13
+- D) S13
+
+**Respuesta: C.** Dos reglas independientes: las letras avanzan 2 y los números hacen +2. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 9273d9bddd · fácil · letras_salto
+*Test 050 (2026-12-16), ejercicio 23*
+
+¿Qué letra continúa la serie?
+
+**O, R, U, X, A, ?**
+
+- A) C
+- B) B
+- C) G
+- D) D
+
+**Respuesta: D.** Cada letra avanza 3 posiciones.

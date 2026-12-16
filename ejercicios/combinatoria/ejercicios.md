@@ -1,6 +1,6 @@
 # Combinatoria
 
-168 ejercicios · fácil: 56 · media: 75 · difícil: 37
+172 ejercicios · fácil: 58 · media: 76 · difícil: 38
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2017,3 +2017,51 @@ Un club tiene 6 socios y hay que elegir presidente, secretario y tesorero entre 
 - D) 120
 
 **Respuesta: D.** 6 elementos en 3 espacios sin repetir, importa el orden: 6×5×4 = 120 (empiezas con 6 opciones y cada espacio tiene una menos).
+
+## 1299c7f4e3 · fácil · variaciones
+*Test 050 (2026-12-16), ejercicio 1*
+
+Una cerradura tiene 4 ruedas y cada una tiene las cifras de 1 a 3. ¿Cuántas combinaciones distintas hay?
+
+- A) 16
+- B) 81
+- C) 80
+- D) 12
+
+**Respuesta: B.** Cada espacio tiene 3 opciones, que se repiten: 3×3×3×3 = 3^4 = 81.
+
+## 9fcd564aaf · difícil · permutaciones
+*Test 050 (2026-12-16), ejercicio 9*
+
+¿De cuántas formas se pueden sentar 6 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 720
+- B) 120
+- C) 24
+- D) 36
+
+**Respuesta: B.** Se fija a una persona y las demás se ordenan: (6−1)! = 120.
+
+## d1c38eeac5 · fácil · combinaciones
+*Test 050 (2026-12-16), ejercicio 21*
+
+En un torneo juegan 9 equipos y todos juegan contra todos una sola vez. ¿Cuántos partidos hay?
+
+- A) 18
+- B) 81
+- C) 36
+- D) 72
+
+**Respuesta: C.** El orden no importa: 9×8 ÷ 2! = 72 ÷ 2 = 36. (atajo: 9×8/2)
+
+## a4024b988a · media · variaciones
+*Test 050 (2026-12-16), ejercicio 26*
+
+Un club tiene 7 socios y hay que elegir presidente, secretario y tesorero entre ellos, sin que nadie ocupe dos cargos. ¿De cuántas formas?
+
+- A) 5.040
+- B) 210
+- C) 343
+- D) 35
+
+**Respuesta: B.** 7 elementos en 3 espacios sin repetir, importa el orden: 7×6×5 = 210 (empiezas con 7 opciones y cada espacio tiene una menos).

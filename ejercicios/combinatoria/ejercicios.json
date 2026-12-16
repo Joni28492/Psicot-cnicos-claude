@@ -3856,5 +3856,101 @@
   "truco": "6 elementos en 3 espacios sin repetir, importa el orden: 6×5×4 = 120 (empiezas con 6 opciones y cada espacio tiene una menos).",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "1299c7f4e3",
+  "test": "psicotecnico_050_media.pdf",
+  "numero": 50,
+  "fecha": "2026-12-16",
+  "modo": "diario",
+  "n": 1,
+  "subtipo": "variaciones",
+  "dificultad": "facil",
+  "enunciado": "Una cerradura tiene 4 ruedas y cada una tiene las cifras de 1 a 3. ¿Cuántas combinaciones distintas hay?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "16",
+   "81",
+   "80",
+   "12"
+  ],
+  "correcta": "B",
+  "truco": "Cada espacio tiene 3 opciones, que se repiten: 3×3×3×3 = 3^4 = 81.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "9fcd564aaf",
+  "test": "psicotecnico_050_media.pdf",
+  "numero": 50,
+  "fecha": "2026-12-16",
+  "modo": "diario",
+  "n": 9,
+  "subtipo": "permutaciones",
+  "dificultad": "dificil",
+  "enunciado": "¿De cuántas formas se pueden sentar 6 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "720",
+   "120",
+   "24",
+   "36"
+  ],
+  "correcta": "B",
+  "truco": "Se fija a una persona y las demás se ordenan: (6−1)! = 120.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "d1c38eeac5",
+  "test": "psicotecnico_050_media.pdf",
+  "numero": 50,
+  "fecha": "2026-12-16",
+  "modo": "diario",
+  "n": 21,
+  "subtipo": "combinaciones",
+  "dificultad": "facil",
+  "enunciado": "En un torneo juegan 9 equipos y todos juegan contra todos una sola vez. ¿Cuántos partidos hay?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "18",
+   "81",
+   "36",
+   "72"
+  ],
+  "correcta": "C",
+  "truco": "El orden no importa: 9×8 ÷ 2! = 72 ÷ 2 = 36. (atajo: 9×8/2)",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "a4024b988a",
+  "test": "psicotecnico_050_media.pdf",
+  "numero": 50,
+  "fecha": "2026-12-16",
+  "modo": "diario",
+  "n": 26,
+  "subtipo": "variaciones",
+  "dificultad": "media",
+  "enunciado": "Un club tiene 7 socios y hay que elegir presidente, secretario y tesorero entre ellos, sin que nadie ocupe dos cargos. ¿De cuántas formas?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "5.040",
+   "210",
+   "343",
+   "35"
+  ],
+  "correcta": "B",
+  "truco": "7 elementos en 3 espacios sin repetir, importa el orden: 7×6×5 = 210 (empiezas con 7 opciones y cada espacio tiene una menos).",
+  "imagen": null,
+  "tiempo": 20
  }
 ]

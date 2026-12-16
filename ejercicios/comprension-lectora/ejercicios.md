@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-64 ejercicios · fácil: 9 · media: 21 · difícil: 34
+66 ejercicios · fácil: 10 · media: 21 · difícil: 35
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1041,3 +1041,39 @@ Según el texto, ¿cuántos profesionales tenía el área de Traumatología en 2
 - D) El área de Traumatología recibió más presupuesto que el área de Radiología.
 
 **Respuesta: C.** Comprobando con las cifras del texto, solo es cierta: «La dirección considera que las cifras de 2024 no se pueden comparar con las de antes de 2023.»
+
+## 38021c8b0d · difícil · reglas
+*Test 050 (2026-12-16), ejercicio 8*
+
+> El gimnasio municipal aplica la tarifa reducida a las personas de 65 años o más y a las que llevan más de 5 años en el centro. Quien tenga recibos pendientes no puede acogerse a la tarifa reducida, sea cual sea su situación.
+
+> Se recibieron cuatro solicitudes. Iván tiene 74 años, lleva 10 años en el gimnasio. Lucía tiene 51 años, lleva 11 años en el gimnasio. Nuria tiene 31 años, lleva 4 años en el gimnasio. Ana tiene 65 años, lleva 10 años en el gimnasio.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A quién se le denegará la tarifa reducida?
+
+- A) Ana
+- B) Nuria
+- C) Lucía
+- D) Iván
+
+**Respuesta: B.** Comprueba cada caso con la norma: Iván: sí (65 o más años o antigüedad suficiente); Lucía: sí (65 o más años o antigüedad suficiente); Nuria: no (ni edad ni antigüedad suficientes); Ana: sí (65 o más años o antigüedad suficiente).
+
+## b446c139f8 · fácil · cifras
+*Test 050 (2026-12-16), ejercicio 25*
+
+> El museo de la ciudad lleva un registro mensual de visitas. En abril anotó 1.600.
+
+> En mayo, la cifra bajó un 50% respecto a abril.
+
+> En junio, la cifra subió un 20% respecto a mayo. Todas las variaciones se calculan sobre el mes inmediatamente anterior.
+
+¿Cuál fue la cifra de visitas de junio?
+
+- A) 960
+- B) 1.120
+- C) 1.600
+- D) 800
+
+**Respuesta: A.** abril: 1.600 → mayo: 800 → junio: 960. Cada porcentaje se aplica al mes anterior, no al de partida.

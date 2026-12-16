@@ -1,6 +1,6 @@
 # Codificación
 
-123 ejercicios · fácil: 46 · media: 59 · difícil: 18
+129 ejercicios · fácil: 49 · media: 61 · difícil: 19
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1477,3 +1477,75 @@ Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…
 - D) ÑZI
 
 **Respuesta: D.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## 4ba3e69e38 · media · vocales
+*Test 050 (2026-12-16), ejercicio 2*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe VENTANA?
+
+- A) V2NT1N1
+- B) 1N1TN2V
+- C) 211
+- D) V4NT5N5
+
+**Respuesta: A.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## e54184fb45 · fácil · valor_palabra
+*Test 050 (2026-12-16), ejercicio 5*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra OSO?
+
+- A) 49
+- B) 53
+- C) 52
+- D) 51
+
+**Respuesta: C.** Posiciones: 16(O) + 20(S) + 16(O) = 52. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## ff254bb0d0 · difícil · renombrar
+*Test 050 (2026-12-16), ejercicio 7*
+
+Llamamos rojo al verde, negro al rojo y verde al negro. Con esos nombres, ¿de qué color es la hierba?
+
+- A) azul
+- B) verde
+- C) rojo
+- D) amarillo
+
+**Respuesta: C.** La hierba es verde de verdad, y a ese color ahora lo llamamos rojo.
+
+## c1f6997eb0 · fácil · cesar
+*Test 050 (2026-12-16), ejercicio 18*
+
+En un código, MONTE se escribe NPÑUF. Con el mismo código, ¿cómo se escribe NUBE?
+
+- A) OWDG
+- B) OVCF
+- C) NUBE
+- D) ÑVCF
+
+**Respuesta: D.** Cada letra se desplaza +1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## fbca518d3b · media · espejo
+*Test 050 (2026-12-16), ejercicio 22*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe PAN?
+
+- A) KZN
+- B) LAÑ
+- C) KZM
+- D) NZK
+
+**Respuesta: A.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## adc9724458 · fácil · valor_palabra
+*Test 050 (2026-12-16), ejercicio 24*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra MANO?
+
+- A) 44
+- B) 47
+- C) 43
+- D) 45
+
+**Respuesta: A.** Posiciones: 13(M) + 1(A) + 14(N) + 16(O) = 44. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.

@@ -1,6 +1,6 @@
 # Reglas de tres
 
-144 ejercicios · fácil: 47 · media: 66 · difícil: 31
+149 ejercicios · fácil: 48 · media: 69 · difícil: 32
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1729,3 +1729,63 @@ En un mapa, 6 cm equivalen a 12 km. ¿A cuántos km equivalen 10 cm?
 - D) 24 km
 
 **Respuesta: C.** Busca el valor de una unidad: 12 ÷ 6 = 2; luego ×10. No sumes la diferencia (4) al resultado.
+
+## 7a04e20458 · media · inversa
+*Test 050 (2026-12-16), ejercicio 12*
+
+Un tren a 8 km/h tarda 6 h en llegar. ¿Cuántas horas tardará a 4 km/h?
+
+- A) 12 h
+- B) 9 h
+- C) 3 h
+- D) 11 h
+
+**Respuesta: A.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 6 = 48; 48 ÷ 4 = 12.
+
+## 9c2ca12632 · difícil · trabajo_conjunto
+*Test 050 (2026-12-16), ejercicio 16*
+
+Una impresora hace un trabajo en 10 min y otra en 15 min. ¿Cuánto tardan las dos juntas?
+
+- A) 25 min
+- B) 6 min
+- C) 12 min
+- D) 5 min
+
+**Respuesta: B.** Suma lo que hace cada uno en una hora: 1/10 + 1/15 = 25/150 ⇒ tardan 150/25 = 6. Atajo: producto ÷ suma.
+
+## 76f3786787 · fácil · directa
+*Test 050 (2026-12-16), ejercicio 17*
+
+En un mapa, 2 cm equivalen a 3 km. ¿A cuántos km equivalen 6 cm?
+
+- A) 9 km
+- B) 7 km
+- C) 10 km
+- D) 1 km
+
+**Respuesta: A.** Busca el valor de una unidad: 3 ÷ 2 = 1,5; luego ×6. No sumes la diferencia (4) al resultado.
+
+## 8e91a00398 · media · compuesta
+*Test 050 (2026-12-16), ejercicio 19*
+
+4 máquinas fabrican 72 piezas en 6 horas. ¿Cuántas piezas fabrican 2 máquinas en 3 horas?
+
+- A) 18
+- B) 36
+- C) 17
+- D) 23
+
+**Respuesta: A.** Piezas por máquina y hora: 72 ÷ (4×6) = 3. Luego 2×3×3 = 18.
+
+## d9c2d0b1c2 · media · inversa
+*Test 050 (2026-12-16), ejercicio 20*
+
+Con 8 cajeros se atiende la cola en 6 minutos. ¿Cuántos minutos con 16 cajeros?
+
+- A) 3 minutos
+- B) 1 minutos
+- C) 12 minutos
+- D) 5 minutos
+
+**Respuesta: A.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 6 = 48; 48 ÷ 16 = 3.
