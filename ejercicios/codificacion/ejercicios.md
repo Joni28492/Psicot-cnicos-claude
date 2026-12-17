@@ -1,6 +1,6 @@
 # Codificación
 
-129 ejercicios · fácil: 49 · media: 61 · difícil: 19
+134 ejercicios · fácil: 52 · media: 63 · difícil: 19
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1549,3 +1549,63 @@ Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra MANO?
 - D) 45
 
 **Respuesta: A.** Posiciones: 13(M) + 1(A) + 14(N) + 16(O) = 44. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 4d5e089106 · media · digitos
+*Test 051 (2026-12-17), ejercicio 1*
+
+En un código, HRIF = 4697 y ANIH = 8394. Con el mismo código, ¿cómo se escribe RNAI?
+
+- A) 6389
+- B) 9836
+- C) 6381
+- D) 3689
+
+**Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: A=8, F=7, H=4, I=9, N=3, R=6.
+
+## 83e19213a5 · fácil · cesar
+*Test 051 (2026-12-17), ejercicio 5*
+
+En un código, PLAYA se escribe ÑJYWY. Con el mismo código, ¿cómo se escribe MANO?
+
+- A) LZMÑ
+- B) KYLM
+- C) JXKM
+- D) KYLN
+
+**Respuesta: D.** Cada letra se desplaza -2 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 1b847ef412 · fácil · cesar
+*Test 051 (2026-12-17), ejercicio 9*
+
+En un código, LIBRO se escribe JGZPN. Con el mismo código, ¿cómo se escribe SOL?
+
+- A) QNJ
+- B) RÑK
+- C) PMI
+- D) QMJ
+
+**Respuesta: A.** Cada letra se desplaza -2 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## dd97751d67 · media · vocales
+*Test 051 (2026-12-17), ejercicio 13*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe VENTANA?
+
+- A) V4NT5N5
+- B) V2NT1N1
+- C) 1N1TN2V
+- D) 211
+
+**Respuesta: B.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 70e193c329 · fácil · valor_palabra
+*Test 051 (2026-12-17), ejercicio 15*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra NIDO?
+
+- A) 46
+- B) 42
+- C) 43
+- D) 44
+
+**Respuesta: C.** Posiciones: 14(N) + 9(I) + 4(D) + 16(O) = 43. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.

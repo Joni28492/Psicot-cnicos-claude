@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-66 ejercicios · fácil: 10 · media: 21 · difícil: 35
+67 ejercicios · fácil: 10 · media: 22 · difícil: 35
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1077,3 +1077,21 @@ Según el texto, ¿cuántos profesionales tenía el área de Traumatología en 2
 - D) 800
 
 **Respuesta: A.** abril: 1.600 → mayo: 800 → junio: 960. Cada porcentaje se aplica al mes anterior, no al de partida.
+
+## 7a0cc26340 · media · reglas
+*Test 051 (2026-12-17), ejercicio 10*
+
+> El bono joven de transporte pueden obtenerlo las personas empadronadas en la ciudad que tengan entre 16 y 26 años, ambos incluidos. Las personas con carné de familia numerosa pueden obtenerlo a cualquier edad, pero también deben estar empadronadas.
+
+> Se recibieron cuatro solicitudes. Nuria tiene 12 años, figura en el padrón de la ciudad. Lucía tiene 27 años, figura en el padrón de la ciudad. Luis tiene 27 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Sara tiene 40 años, figura en el padrón de la ciudad y presenta carné de familia numerosa.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A cuántas de las cuatro solicitudes se les concederá el bono joven?
+
+- A) 3
+- B) 1
+- C) 0
+- D) 2
+
+**Respuesta: D.** Comprueba cada caso con la norma: Nuria: no (fuera de edad y sin familia numerosa); Lucía: no (fuera de edad y sin familia numerosa); Luis: sí (familia numerosa); Sara: sí (familia numerosa).

@@ -1,6 +1,6 @@
 # Reglas de tres
 
-149 ejercicios · fácil: 48 · media: 69 · difícil: 32
+154 ejercicios · fácil: 49 · media: 72 · difícil: 33
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1789,3 +1789,63 @@ Con 8 cajeros se atiende la cola en 6 minutos. ¿Cuántos minutos con 16 cajeros
 - D) 5 minutos
 
 **Respuesta: A.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 6 = 48; 48 ÷ 16 = 3.
+
+## 71974e16be · difícil · trabajo_conjunto
+*Test 051 (2026-12-17), ejercicio 4*
+
+Una impresora hace un trabajo en 6 min y otra en 12 min. ¿Cuánto tardan las dos juntas?
+
+- A) 6 min
+- B) 9 min
+- C) 4 min
+- D) 18 min
+
+**Respuesta: C.** Suma lo que hace cada uno en una hora: 1/6 + 1/12 = 18/72 ⇒ tardan 72/18 = 4. Atajo: producto ÷ suma.
+
+## d1a1e2be70 · media · compuesta
+*Test 051 (2026-12-17), ejercicio 7*
+
+2 máquinas fabrican 36 piezas en 6 horas. ¿Cuántas piezas fabrican 7 máquinas en 4 horas?
+
+- A) 24
+- B) 79
+- C) 84
+- D) 126
+
+**Respuesta: C.** Piezas por máquina y hora: 36 ÷ (2×6) = 3. Luego 7×4×3 = 84.
+
+## 520d4f1406 · fácil · directa
+*Test 051 (2026-12-17), ejercicio 18*
+
+8 cuadernos cuestan 48 €. ¿Cuánto cuestan 11 cuadernos?
+
+- A) 51 €
+- B) 96 €
+- C) 66 €
+- D) 67 €
+
+**Respuesta: C.** Busca el valor de una unidad: 48 ÷ 8 = 6; luego ×11. No sumes la diferencia (3) al resultado.
+
+## a9f88280b5 · media · inversa
+*Test 051 (2026-12-17), ejercicio 21*
+
+4 bombas vacían una piscina en 10 horas. ¿Cuántas horas tardarían 10 bombas?
+
+- A) 4 horas
+- B) 2 horas
+- C) 25 horas
+- D) 3 horas
+
+**Respuesta: A.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 4 × 10 = 40; 40 ÷ 10 = 4.
+
+## b8705beea8 · media · compuesta
+*Test 051 (2026-12-17), ejercicio 23*
+
+4 máquinas fabrican 216 piezas en 6 horas. ¿Cuántas piezas fabrican 8 máquinas en 5 horas?
+
+- A) 432
+- B) 180
+- C) 720
+- D) 360
+
+**Respuesta: D.** Piezas por máquina y hora: 216 ÷ (4×6) = 9. Luego 8×5×9 = 360.

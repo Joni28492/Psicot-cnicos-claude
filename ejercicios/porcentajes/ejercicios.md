@@ -1,6 +1,6 @@
 # Porcentajes
 
-170 ejercicios · fácil: 47 · media: 100 · difícil: 23
+176 ejercicios · fácil: 48 · media: 105 · difícil: 23
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2041,3 +2041,75 @@ El 70% de un número es 196. ¿Cuál es el número?
 - D) 425
 
 **Respuesta: A.** 75% = 3/4. 560 ÷ 4 × 3 = 420.
+
+## 06f7dc32f2 · media · sube_y_baja
+*Test 051 (2026-12-17), ejercicio 6*
+
+Un precio sube un 40% y después baja un 40%. ¿Cuál es el efecto total?
+
+- A) Sube un 16%
+- B) Baja un 16%
+- C) Se queda igual
+- D) Baja un 40%
+
+**Respuesta: B.** Los porcentajes no se compensan: (1+2/5)·(1−2/5) = 1 − 4/25 ⇒ pierde 16%.
+
+## cb3b3a6d11 · fácil · porcentaje_de
+*Test 051 (2026-12-17), ejercicio 11*
+
+¿Cuánto es el 15% de 480?
+
+- A) 73
+- B) 24
+- C) 408
+- D) 72
+
+**Respuesta: D.** 15% = 3/20. 480 ÷ 20 × 3 = 72.
+
+## 42a9f2f2e4 · media · iva
+*Test 051 (2026-12-17), ejercicio 12*
+
+Un producto cuesta 22 € con un IVA del 10%. ¿Cuánto costaba sin IVA?
+
+- A) 18 €
+- B) 20 €
+- C) 30 €
+- D) 19 €
+
+**Respuesta: B.** El precio con IVA es el 110% del original: 22 ÷ 1,1 = 20. Restar el 10% al precio final es el error típico.
+
+## 1729bb95c9 · media · variacion
+*Test 051 (2026-12-17), ejercicio 16*
+
+Un valor pasa de 84 a 112. ¿En qué porcentaje aumenta?
+
+- A) 16⅔%
+- B) 66⅔%
+- C) 25%
+- D) 33⅓%
+
+**Respuesta: D.** Diferencia 28 sobre el valor de partida (84): 1/3 = 33⅓%. Siempre se divide entre el valor inicial.
+
+## 694e4aba94 · media · porcentaje_inverso
+*Test 051 (2026-12-17), ejercicio 17*
+
+El 10% de un número es 24. ¿Cuál es el número?
+
+- A) 216
+- B) 240
+- C) 48
+- D) 96
+
+**Respuesta: B.** 10% = 1/10: 24 son 1 partes de 10. Una parte = 24; el total = 240.
+
+## 530f81f924 · media · sube_y_baja
+*Test 051 (2026-12-17), ejercicio 20*
+
+Un precio sube un 25% y después baja un 25%. ¿Cuál es el efecto total?
+
+- A) Baja un 6,25%
+- B) Sube un 6,25%
+- C) Se queda igual
+- D) Baja un 25%
+
+**Respuesta: A.** Los porcentajes no se compensan: (1+1/4)·(1−1/4) = 1 − 1/16 ⇒ pierde 6,25%.

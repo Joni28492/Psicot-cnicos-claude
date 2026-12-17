@@ -1,6 +1,6 @@
 # Problemas
 
-210 ejercicios · fácil: 71 · media: 95 · difícil: 44
+218 ejercicios · fácil: 74 · media: 99 · difícil: 45
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2521,3 +2521,99 @@ Un padre tiene 2 veces los años de su hijo y entre los dos suman 27. ¿Cuántos
 - D) 25
 
 **Respuesta: A.** El total son 2+1 = 3 partes iguales: 27 ÷ 3 = 9 (hijo). Padre: 2×9 = 18.
+
+## e737075873 · difícil · edades
+*Test 051 (2026-12-17), ejercicio 2*
+
+Ahora una madre tiene 3 veces la edad de su hija. Dentro de 7 años tendrá 2 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 17
+- B) 21
+- C) 14
+- D) 7
+
+**Respuesta: D.** Con x = edad de la hija: 3x + 7 = 2(x + 7) ⇒ x = 7 ⇒ x = 7. Comprobación: madre 21, dentro de 7 años 28 = 2×14.
+
+## 786bb0afc0 · media · combinatoria
+*Test 051 (2026-12-17), ejercicio 3*
+
+¿De cuántas formas pueden sentarse 6 personas alrededor de una mesa redonda (los giros cuentan como la misma disposición)?
+
+- A) 120
+- B) 36
+- C) 240
+- D) 720
+
+**Respuesta: A.** Se fija a una persona y las demás se ordenan: (6−1)! = 120.
+
+## 27f53278a3 · media · ecuacion
+*Test 051 (2026-12-17), ejercicio 8*
+
+Si 3x + 1 = 1x + 23, ¿cuánto vale x?
+
+- A) 11
+- B) 6
+- C) 10
+- D) 12
+
+**Respuesta: A.** Pasa las x a un lado: 2x = 22 ⇒ x = 11.
+
+## 3d9c7fbbc5 · fácil · cabezas_patas
+*Test 051 (2026-12-17), ejercicio 14*
+
+En una granja hay gallinas y conejos. En total hay 13 cabezas y 48 patas. ¿Cuántos conejos hay?
+
+- A) 12
+- B) 22
+- C) 2
+- D) 11
+
+**Respuesta: D.** Supón que todos son del tipo menor (2): 13×2 = 26. Sobran 22, y cada cambio añade 2. 22 ÷ 2 = 11 conejos.
+
+## 328da58d96 · media · ecuacion
+*Test 051 (2026-12-17), ejercicio 19*
+
+La mitad de un número más 8 es igual a sus tres cuartas partes. ¿Qué número es?
+
+- A) 22
+- B) 32
+- C) 30
+- D) 64
+
+**Respuesta: B.** x/2 + 8 = 3x/4 ⇒ 8 = x/4 ⇒ x = 32.
+
+## 2ed4f744a8 · fácil · cabezas_patas
+*Test 051 (2026-12-17), ejercicio 22*
+
+En un aparcamiento hay motos y coches. En total hay 17 vehículos y 48 ruedas. ¿Cuántos coches hay?
+
+- A) 14
+- B) 10
+- C) 7
+- D) 12
+
+**Respuesta: C.** Supón que todos son del tipo menor (2): 17×2 = 34. Sobran 14, y cada cambio añade 2. 14 ÷ 2 = 7 coches.
+
+## 97ce80dcfe · fácil · mas_que
+*Test 051 (2026-12-17), ejercicio 24*
+
+Ana tiene 6 euros más que Luis, y entre los dos suman 30. ¿Cuántos tiene Luis?
+
+- A) 12
+- B) 24
+- C) 15
+- D) 9
+
+**Respuesta: A.** Quita la diferencia al total: 30 − 6 = 24, a medias = 12 (el menor). El mayor es 12 + 6 = 18.
+
+## 9310221391 · media · veces
+*Test 051 (2026-12-17), ejercicio 25*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 45. ¿Cuántos años tiene el padre?
+
+- A) 15
+- B) 22
+- C) 43
+- D) 30
+
+**Respuesta: D.** El total son 2+1 = 3 partes iguales: 45 ÷ 3 = 15 (hijo). Padre: 2×15 = 30.
