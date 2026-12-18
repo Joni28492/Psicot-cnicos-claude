@@ -1,6 +1,6 @@
 # Porcentajes
 
-176 ejercicios · fácil: 48 · media: 105 · difícil: 23
+181 ejercicios · fácil: 49 · media: 109 · difícil: 23
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2113,3 +2113,63 @@ Un precio sube un 25% y después baja un 25%. ¿Cuál es el efecto total?
 - D) Baja un 25%
 
 **Respuesta: A.** Los porcentajes no se compensan: (1+1/4)·(1−1/4) = 1 − 1/16 ⇒ pierde 6,25%.
+
+## 7ed12eeb69 · media · descuentos
+*Test 052 (2026-12-18), ejercicio 4*
+
+Una chaqueta de 400 € tiene un 10% de descuento y, sobre el nuevo precio, otro 25%. ¿Cuánto cuesta?
+
+- A) 274 €
+- B) 360 €
+- C) 260 €
+- D) 270 €
+
+**Respuesta: D.** No se suman (35%): se multiplican 90% × 75% = 67,5% del precio ⇒ 270 €.
+
+## 1cbfa75053 · media · sube_y_baja
+*Test 052 (2026-12-18), ejercicio 5*
+
+Un precio baja un 50% y después sube un 50%. ¿Cuál es el efecto total?
+
+- A) Se queda igual
+- B) Baja un 50%
+- C) Sube un 25%
+- D) Baja un 25%
+
+**Respuesta: D.** Los porcentajes no se compensan: (1+1/2)·(1−1/2) = 1 − 1/4 ⇒ pierde 25%.
+
+## 742ea05a9f · fácil · que_porcentaje
+*Test 052 (2026-12-18), ejercicio 12*
+
+¿Qué porcentaje de 120 es 96?
+
+- A) 96%
+- B) 20%
+- C) 80%
+- D) 25%
+
+**Respuesta: C.** 96/120 se simplifica a 4/5 = 80%.
+
+## 633c7c2fd4 · media · variacion
+*Test 052 (2026-12-18), ejercicio 17*
+
+Un valor pasa de 18 a 12. ¿En qué porcentaje disminuye?
+
+- A) 50%
+- B) 66⅔%
+- C) 16⅔%
+- D) 33⅓%
+
+**Respuesta: D.** Diferencia 6 sobre el valor de partida (18): 1/3 = 33⅓%. Siempre se divide entre el valor inicial.
+
+## 0303ac61be · media · porcentaje_inverso
+*Test 052 (2026-12-18), ejercicio 31*
+
+El 70% de un número es 49. ¿Cuál es el número?
+
+- A) 70
+- B) 196
+- C) 98
+- D) 21
+
+**Respuesta: A.** 70% = 7/10: 49 son 7 partes de 10. Una parte = 7; el total = 70.

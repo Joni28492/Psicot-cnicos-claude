@@ -2272,5 +2272,101 @@
   "truco": "La tarta tiene 12 sectores. En cada paso el bloque relleno gira 1 sector a la derecha y pierde 1 sector relleno.",
   "imagen": "img/566d2574a1.png",
   "tiempo": 30
+ },
+ {
+  "id": "ed30fa8502",
+  "test": "psicotecnico_052_media.pdf",
+  "numero": 52,
+  "fecha": "2026-12-18",
+  "modo": "diario",
+  "n": 36,
+  "subtipo": "puntos",
+  "dificultad": "media",
+  "enunciado": "¿Qué círculo continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Hay 8 posiciones. El punto negro se mueve 3 posiciones en sentido antihorario y el punto blanco 3 posiciones en sentido horario en cada paso.",
+  "imagen": "img/ed30fa8502.png",
+  "tiempo": 30
+ },
+ {
+  "id": "3f7b99d2b6",
+  "test": "psicotecnico_052_media.pdf",
+  "numero": 52,
+  "fecha": "2026-12-18",
+  "modo": "diario",
+  "n": 39,
+  "subtipo": "tarta",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué gráfico circular continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "La tarta tiene 12 sectores. En cada paso el bloque relleno gira 1 sector a la derecha y gana 1 sector relleno.",
+  "imagen": "img/3f7b99d2b6.png",
+  "tiempo": 30
+ },
+ {
+  "id": "2e0284d499",
+  "test": "psicotecnico_052_media.pdf",
+  "numero": 52,
+  "fecha": "2026-12-18",
+  "modo": "diario",
+  "n": 41,
+  "subtipo": "reloj",
+  "dificultad": "media",
+  "enunciado": "¿Qué reloj continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "Sigue cada aguja por separado: la corta y gruesa avanza 2 horas en cada reloj y la larga y fina retrocede 4 horas (cada marca es una hora del reloj).",
+  "imagen": "img/2e0284d499.png",
+  "tiempo": 30
+ },
+ {
+  "id": "82cb9bc82f",
+  "test": "psicotecnico_052_media.pdf",
+  "numero": 52,
+  "fecha": "2026-12-18",
+  "modo": "diario",
+  "n": 43,
+  "subtipo": "tarta",
+  "dificultad": "facil",
+  "enunciado": "¿Qué gráfico circular continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "D",
+  "truco": "La tarta tiene 12 sectores. En cada paso el bloque relleno gira 1 sector a la derecha.",
+  "imagen": "img/82cb9bc82f.png",
+  "tiempo": 30
  }
 ]

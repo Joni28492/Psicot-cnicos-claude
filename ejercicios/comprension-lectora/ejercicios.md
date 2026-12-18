@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-67 ejercicios · fácil: 10 · media: 22 · difícil: 35
+77 ejercicios · fácil: 11 · media: 27 · difícil: 39
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1095,3 +1095,157 @@ Según el texto, ¿cuántos profesionales tenía el área de Traumatología en 2
 - D) 2
 
 **Respuesta: D.** Comprueba cada caso con la norma: Nuria: no (fuera de edad y sin familia numerosa); Lucía: no (fuera de edad y sin familia numerosa); Luis: sí (familia numerosa); Sara: sí (familia numerosa).
+
+## ca6012cce5 · difícil · texto_largo
+*Test 052 (2026-12-18), ejercicio 20*
+
+> La Cooperativa Agraria de Monteluz, fundado en 1978, organiza su actividad en cuatro áreas: Cereal, Hortalizas, Vino y Fruta. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los socios, y la edición de 2022 dedica un apartado extenso a explicar qué ha cambiado respecto a 2021. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2021, porque entonces se contabilizaba de otro modo.
+
+> En 2021, el área de Cereal contaba con 80 trabajadores. El área de Hortalizas tenía 10 trabajadores más que el área de Cereal. El área de Vino tenía 20 trabajadores menos que el área de Cereal. El área de Fruta tenía 20 trabajadores más que el área de Hortalizas. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2022, la plantilla evolucionó de forma desigual: el área de Cereal redujo su plantilla un 20%; el área de Hortalizas aumentó su plantilla un 50%; el área de Vino aumentó su plantilla un 25%; el área de Fruta redujo su plantilla un 10%. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2022 fue de 24 millones de euros. Su reparto fue el siguiente: el área de Cereal recibió una cuarta parte, el área de Hortalizas recibió tres octavos, el área de Vino recibió un octavo, y el resto se destinó al área de Fruta. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2022, medida en toneladas procesadas, el área de Cereal alcanzó 576, el área de Hortalizas alcanzó 675, el área de Vino alcanzó 825, el área de Fruta alcanzó 1.188. En conjunto, la actividad total de 2022 fue un 20% superior a la de 2021. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los trabajadores de nueva incorporación se ha retrasado, que el área de Hortalizas depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2024, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2022 más de 9 toneladas procesadas por cada profesional y contar con un presupuesto inferior a 6 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 1.200 socios encuestados: el 75% se declaró satisfecho con el servicio de la cooperativa y, de entre estos, el 25% lo valoró como «excelente». La junta que aprobó la memoria se celebró el lunes 4 de julio de 2022; la auditoría externa comenzó 90 días después de la junta, y el informe de la auditoría se entregó 10 días después de su comienzo.
+
+¿Qué área registró más actividad por cada profesional en el año?
+
+- A) Fruta
+- B) Hortalizas
+- C) Cereal
+- D) Vino
+
+**Respuesta: A.** Actividad ÷ plantilla actual: Cereal 576÷64 = 9; Hortalizas 675÷135 = 5; Vino 825÷75 = 11; Fruta 1188÷99 = 12.
+
+## be68a08154 · media · texto_largo
+*Test 052 (2026-12-18), ejercicio 21*
+
+*(Pregunta sobre el texto del grupo b74b1e3a, más arriba.)*
+
+¿Cuántos trabajadores sumaban las cuatro áreas al terminar 2022?
+
+- A) 373
+- B) 363
+- C) 393
+- D) 340
+
+**Respuesta: A.** Suma de las plantillas actualizadas: 64 + 135 + 75 + 99 = 373.
+
+## 2448159888 · media · texto_largo
+*Test 052 (2026-12-18), ejercicio 22*
+
+*(Pregunta sobre el texto del grupo b74b1e3a, más arriba.)*
+
+¿Cuántos trabajadores tenía el área de Vino al terminar 2022?
+
+- A) 78
+- B) 75
+- C) 60
+- D) 45
+
+**Respuesta: B.** En 2021 tenía 60 y su plantilla varió un +25%: 75.
+
+## fe4198f266 · difícil · texto_largo
+*Test 052 (2026-12-18), ejercicio 23*
+
+*(Pregunta sobre el texto del grupo b74b1e3a, más arriba.)*
+
+¿Qué área aumentó más su plantilla en número de personas (no en porcentaje) durante el año?
+
+- A) Fruta
+- B) Cereal
+- C) Hortalizas
+- D) Vino
+
+**Respuesta: C.** Diferencia de plantilla: Cereal -16; Hortalizas +45; Vino +15; Fruta -11. El mayor aumento es el de Hortalizas.
+
+## d7ec4fc2c2 · media · texto_largo
+*Test 052 (2026-12-18), ejercicio 24*
+
+*(Pregunta sobre el texto del grupo b74b1e3a, más arriba.)*
+
+¿Cuántos socios encuestados no se declararon satisfechos con el servicio de la cooperativa?
+
+- A) 975
+- B) 225
+- C) 900
+- D) 300
+
+**Respuesta: D.** 75% de 1200 = 900 satisfechos; el resto: 1200 − 900 = 300.
+
+## 9b3b085e9f · difícil · texto_largo
+*Test 052 (2026-12-18), ejercicio 25*
+
+*(Pregunta sobre el texto del grupo b74b1e3a, más arriba.)*
+
+¿Qué día de la semana se entregó el informe de la auditoría?
+
+- A) lunes
+- B) miércoles
+- C) martes
+- D) jueves
+
+**Respuesta: B.** Junta: lunes 4 de julio. +90 días = 2 de octubre; +10 días = 12 de octubre, que cae en miércoles.
+
+## 2c25c9a175 · media · texto_largo
+*Test 052 (2026-12-18), ejercicio 26*
+
+*(Pregunta sobre el texto del grupo b74b1e3a, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es cierta según el texto?
+
+- A) El área de Vino recibió más presupuesto que el área de Cereal.
+- B) Al terminar 2022, el área de Fruta tenía más trabajadores que el área de Cereal.
+- C) Todas las vacantes de plantilla se cubrieron a tiempo.
+- D) El área de Cereal tenía más trabajadores que el área de Fruta en 2021.
+
+**Respuesta: B.** Comprobando con las cifras del texto, solo es cierta: «Al terminar 2022, el área de Fruta tenía más trabajadores que el área de Cereal.»
+
+## bec030c944 · media · texto_largo
+*Test 052 (2026-12-18), ejercicio 27*
+
+*(Pregunta sobre el texto del grupo b74b1e3a, más arriba.)*
+
+¿Qué cantidad, en millones de euros, recibió el área de Fruta?
+
+- A) 6
+- B) 3
+- C) 18
+- D) 11
+
+**Respuesta: A.** Las tres primeras áreas suman 18 de 24; el resto, 6 millones.
+
+## f40f53525b · difícil · texto_largo
+*Test 052 (2026-12-18), ejercicio 28*
+
+*(Pregunta sobre el texto del grupo b74b1e3a, más arriba.)*
+
+Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plantilla?
+
+- A) Vino
+- B) Hortalizas
+- C) Cereal
+- D) Fruta
+
+**Respuesta: A.** Hay que cumplir las dos condiciones: más de 9 por profesional y menos de 6 millones. Cereal: 9 y 6 M€; Hortalizas: 5 y 9 M€; Vino: 11 y 3 M€; Fruta: 12 y 6 M€. Solo las cumple Vino.
+
+## e33c1d2c44 · fácil · texto_largo
+*Test 052 (2026-12-18), ejercicio 29*
+
+*(Pregunta sobre el texto del grupo b74b1e3a, más arriba.)*
+
+Según el texto, ¿cuántos trabajadores tenía el área de Hortalizas en 2021?
+
+- A) 90
+- B) 100
+- C) 80
+- D) 135
+
+**Respuesta: A.** Hortalizas se define a partir de Cereal (80): resulta 90.

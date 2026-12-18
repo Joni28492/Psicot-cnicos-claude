@@ -1,6 +1,6 @@
 # Problemas
 
-218 ejercicios · fácil: 74 · media: 99 · difícil: 45
+226 ejercicios · fácil: 77 · media: 103 · difícil: 46
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2617,3 +2617,99 @@ Un padre tiene 2 veces los años de su hijo y entre los dos suman 45. ¿Cuántos
 - D) 30
 
 **Respuesta: D.** El total son 2+1 = 3 partes iguales: 45 ÷ 3 = 15 (hijo). Padre: 2×15 = 30.
+
+## 4f61f87050 · fácil · cabezas_patas
+*Test 052 (2026-12-18), ejercicio 7*
+
+En un aparcamiento hay motos y coches. En total hay 26 vehículos y 64 ruedas. ¿Cuántos coches hay?
+
+- A) 20
+- B) 12
+- C) 16
+- D) 6
+
+**Respuesta: D.** Supón que todos son del tipo menor (2): 26×2 = 52. Sobran 12, y cada cambio añade 2. 12 ÷ 2 = 6 coches.
+
+## 808c9ac4c6 · media · combinatoria
+*Test 052 (2026-12-18), ejercicio 10*
+
+De un grupo de 7 personas hay que elegir 3 para formar una comisión (sin cargos distintos). ¿Cuántas comisiones posibles hay?
+
+- A) 21
+- B) 35
+- C) 210
+- D) 42
+
+**Respuesta: B.** Combinaciones: 7!/(3!·4!) = 35. Si importara el orden serían 210.
+
+## 1515984c1f · fácil · cabezas_patas
+*Test 052 (2026-12-18), ejercicio 14*
+
+En un aparcamiento hay motos y coches. En total hay 8 vehículos y 28 ruedas. ¿Cuántos coches hay?
+
+- A) 6
+- B) 2
+- C) 12
+- D) 7
+
+**Respuesta: A.** Supón que todos son del tipo menor (2): 8×2 = 16. Sobran 12, y cada cambio añade 2. 12 ÷ 2 = 6 coches.
+
+## 48246b560b · media · combinatoria
+*Test 052 (2026-12-18), ejercicio 15*
+
+¿Cuántos números de tres cifras distintas se pueden formar con los dígitos 1, 2, 3, 4 y 5?
+
+- A) 125
+- B) 120
+- C) 60
+- D) 15
+
+**Respuesta: C.** 5 opciones para la primera cifra, 4 para la segunda y 3 para la tercera: 5×4×3 = 60.
+
+## 795617cc1d · difícil · edades
+*Test 052 (2026-12-18), ejercicio 16*
+
+Ahora una madre tiene 5 veces la edad de su hija. Dentro de 10 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 10
+- B) 20
+- C) 50
+- D) 5
+
+**Respuesta: A.** Con x = edad de la hija: 5x + 10 = 3(x + 10) ⇒ 2x = 20 ⇒ x = 10. Comprobación: madre 50, dentro de 10 años 60 = 3×20.
+
+## 3ae56715c3 · fácil · mas_que
+*Test 052 (2026-12-18), ejercicio 18*
+
+Juan tiene 12 libros más que Sara, y entre los dos suman 38. ¿Cuántos tiene Juan?
+
+- A) 26
+- B) 31
+- C) 25
+- D) 19
+
+**Respuesta: C.** Quita la diferencia al total: 38 − 12 = 26, a medias = 13 (el menor). El mayor es 13 + 12 = 25.
+
+## b19dd28d78 · media · veces
+*Test 052 (2026-12-18), ejercicio 30*
+
+Un padre tiene 4 veces los años de su hijo y entre los dos suman 35. ¿Cuántos años tiene el padre?
+
+- A) 17
+- B) 31
+- C) 28
+- D) 7
+
+**Respuesta: C.** El total son 4+1 = 5 partes iguales: 35 ÷ 5 = 7 (hijo). Padre: 4×7 = 28.
+
+## b08f71d385 · media · ecuacion
+*Test 052 (2026-12-18), ejercicio 35*
+
+x/2 + x/3 = 15. ¿Cuánto vale x?
+
+- A) 36
+- B) 19
+- C) 23
+- D) 18
+
+**Respuesta: D.** x/2 + x/3 = 5x/6 = 15 ⇒ x = 15×6/5 = 18.

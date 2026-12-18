@@ -1,6 +1,6 @@
 # Combinatoria
 
-172 ejercicios · fácil: 58 · media: 76 · difícil: 38
+176 ejercicios · fácil: 61 · media: 77 · difícil: 38
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2065,3 +2065,51 @@ Un club tiene 7 socios y hay que elegir presidente, secretario y tesorero entre 
 - D) 35
 
 **Respuesta: B.** 7 elementos en 3 espacios sin repetir, importa el orden: 7×6×5 = 210 (empiezas con 7 opciones y cada espacio tiene una menos).
+
+## 191ff24dee · fácil · permutaciones
+*Test 052 (2026-12-18), ejercicio 1*
+
+4 corredores llegan a meta sin empates. ¿De cuántas formas distintas puede quedar la clasificación?
+
+- A) 24
+- B) 12
+- C) 16
+- D) 6
+
+**Respuesta: A.** Se usan todos y el orden importa: 4! = 4×3×2×1 = 24.
+
+## 449072dafb · media · variaciones
+*Test 052 (2026-12-18), ejercicio 3*
+
+¿Cuántos códigos de 2 cifras distintas se pueden formar con las cifras del 1 al 8?
+
+- A) 40.320
+- B) 28
+- C) 64
+- D) 56
+
+**Respuesta: D.** 8 elementos en 2 espacios sin repetir, importa el orden: 8×7 = 56 (empiezas con 8 opciones y cada espacio tiene una menos).
+
+## a3f967ee1e · fácil · combinaciones
+*Test 052 (2026-12-18), ejercicio 13*
+
+En una reunión hay 6 personas y todas se saludan con un apretón de manos. ¿Cuántos apretones hay?
+
+- A) 30
+- B) 15
+- C) 12
+- D) 36
+
+**Respuesta: B.** El orden no importa: 6×5 ÷ 2! = 30 ÷ 2 = 15. (atajo: 6×5/2)
+
+## 82946e2335 · fácil · variaciones
+*Test 052 (2026-12-18), ejercicio 33*
+
+Hay 4 espacios y cada uno se rellena con uno de 4 elementos distintos, pudiendo repetirse. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 16
+- B) 256
+- C) 1
+- D) 24
+
+**Respuesta: B.** Cada espacio tiene 4 opciones, que se repiten: 4×4×4×4 = 4^4 = 256.

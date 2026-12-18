@@ -1,6 +1,6 @@
 # Series
 
-199 ejercicios · fácil: 54 · media: 103 · difícil: 42
+206 ejercicios · fácil: 56 · media: 105 · difícil: 45
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -2787,3 +2787,101 @@
 - D) D
 
 **Respuesta: D.** Cada letra avanza 3 posiciones.
+
+## de2560b795 · difícil · num_operaciones
+*Test 052 (2026-12-18), ejercicio 2*
+
+¿Qué número continúa la serie?
+
+**5, 18, 57, 174, 525, ?**
+
+- A) 1.576
+- B) 1.578
+- C) 876
+- D) 1.575
+
+**Respuesta: B.** Cada término = anterior ×3 +3.
+
+## 80b2c849e2 · difícil · num_dos_operaciones
+*Test 052 (2026-12-18), ejercicio 6*
+
+¿Qué número continúa la serie?
+
+**3, 5, 10, 12, 24, ?**
+
+- A) 31
+- B) 26
+- C) 36
+- D) 48
+
+**Respuesta: B.** Se alternan dos operaciones: +2 y ×2.
+
+## 75fbe26e04 · fácil · letras_salto
+*Test 052 (2026-12-18), ejercicio 9*
+
+¿Qué letra continúa la serie?
+
+**W, Z, C, F, I, ?**
+
+- A) L
+- B) Ñ
+- C) J
+- D) N
+
+**Respuesta: A.** Cada letra avanza 3 posiciones.
+
+## cb8ec4160c · media · num_creciente
+*Test 052 (2026-12-18), ejercicio 11*
+
+¿Qué número continúa la serie?
+
+**15, 17, 21, 27, 35, ?**
+
+- A) 40
+- B) 43
+- C) 48
+- D) 45
+
+**Respuesta: D.** Las diferencias son 2, 4, 6, 8… y crecen 2 cada vez: la siguiente es +10.
+
+## b4bf56f95c · difícil · num_operaciones
+*Test 052 (2026-12-18), ejercicio 19*
+
+¿Qué número continúa la serie?
+
+**5, 14, 41, 122, 365, ?**
+
+- A) 1.091
+- B) 608
+- C) 1.095
+- D) 1.094
+
+**Respuesta: D.** Cada término = anterior ×3 -1.
+
+## 674e037076 · media · num_alternas
+*Test 052 (2026-12-18), ejercicio 32*
+
+¿Qué número continúa la serie?
+
+**1, 50, 4, 47, 7, 44, 10, ?**
+
+- A) 13
+- B) 42
+- C) 41
+- D) 36
+
+**Respuesta: C.** Dos series entrelazadas: lugares impares +3, lugares pares -3. Toca un lugar par: 44 -3 = 41.
+
+## 6ed8b0b21f · fácil · num_geometrica
+*Test 052 (2026-12-18), ejercicio 34*
+
+¿Qué número continúa la serie?
+
+**4, 16, 64, 256, 1.024, ?**
+
+- A) 1.280
+- B) 4.106
+- C) 4.096
+- D) 1.792
+
+**Respuesta: C.** Cada término se multiplica por 4.
