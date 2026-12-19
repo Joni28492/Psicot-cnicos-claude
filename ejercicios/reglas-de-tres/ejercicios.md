@@ -1,6 +1,6 @@
 # Reglas de tres
 
-154 ejercicios · fácil: 49 · media: 72 · difícil: 33
+175 ejercicios · fácil: 56 · media: 79 · difícil: 40
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -1849,3 +1849,255 @@ Una impresora hace un trabajo en 6 min y otra en 12 min. ¿Cuánto tardan las do
 - D) 360
 
 **Respuesta: D.** Piezas por máquina y hora: 216 ÷ (4×6) = 9. Luego 8×5×9 = 360.
+
+## 00be19f2e7 · fácil · directa
+*Test 053 (2026-12-19), ejercicio 1*
+
+6 cuadernos cuestan 36 €. ¿Cuánto cuestan 4 cuadernos?
+
+- A) 25 €
+- B) 24 €
+- C) 34 €
+- D) 54 €
+
+**Respuesta: B.** Busca el valor de una unidad: 36 ÷ 6 = 6; luego ×4. No sumes la diferencia (-2) al resultado.
+
+## 5b33809838 · fácil · directa
+*Test 053 (2026-12-19), ejercicio 2*
+
+8 cuadernos cuestan 32 €. ¿Cuánto cuestan 7 cuadernos?
+
+- A) 28 €
+- B) 29 €
+- C) 64 €
+- D) 31 €
+
+**Respuesta: A.** Busca el valor de una unidad: 32 ÷ 8 = 4; luego ×7. No sumes la diferencia (-1) al resultado.
+
+## 82b2e2aae8 · fácil · directa
+*Test 053 (2026-12-19), ejercicio 3*
+
+6 cuadernos cuestan 18 €. ¿Cuánto cuestan 8 cuadernos?
+
+- A) 36 €
+- B) 20 €
+- C) 25 €
+- D) 24 €
+
+**Respuesta: D.** Busca el valor de una unidad: 18 ÷ 6 = 3; luego ×8. No sumes la diferencia (2) al resultado.
+
+## 716e9677fd · fácil · directa
+*Test 053 (2026-12-19), ejercicio 4*
+
+Un coche recorre 9 km con 3 litros. ¿Cuántos km recorre con 13 litros?
+
+- A) 40 km
+- B) 19 km
+- C) 39 km
+- D) 18 km
+
+**Respuesta: C.** Busca el valor de una unidad: 9 ÷ 3 = 3; luego ×13. No sumes la diferencia (10) al resultado.
+
+## a676908423 · fácil · directa
+*Test 053 (2026-12-19), ejercicio 5*
+
+Un grifo vierte 17,5 litros en 7 minutos. ¿Cuántos litros vierte en 8 minutos?
+
+- A) 21 litros
+- B) 35 litros
+- C) 20 litros
+- D) 18,5 litros
+
+**Respuesta: C.** Busca el valor de una unidad: 17,5 ÷ 7 = 2,5; luego ×8. No sumes la diferencia (1) al resultado.
+
+## 7797a0e7a1 · fácil · directa
+*Test 053 (2026-12-19), ejercicio 6*
+
+2 kg de naranjas cuestan 6 €. ¿Cuánto cuestan 14 kg?
+
+- A) 42 €
+- B) 12 €
+- C) 18 €
+- D) 43 €
+
+**Respuesta: A.** Busca el valor de una unidad: 6 ÷ 2 = 3; luego ×14. No sumes la diferencia (12) al resultado.
+
+## 273870c75e · fácil · directa
+*Test 053 (2026-12-19), ejercicio 7*
+
+En un mapa, 7 cm equivalen a 56 km. ¿A cuántos km equivalen 15 cm?
+
+- A) 112 km
+- B) 64 km
+- C) 121 km
+- D) 120 km
+
+**Respuesta: D.** Busca el valor de una unidad: 56 ÷ 7 = 8; luego ×15. No sumes la diferencia (8) al resultado.
+
+## dede810be0 · media · compuesta
+*Test 053 (2026-12-19), ejercicio 8*
+
+3 máquinas fabrican 30 piezas en 5 horas. ¿Cuántas piezas fabrican 2 máquinas en 4 horas?
+
+- A) 16
+- B) 26
+- C) 20
+- D) 24
+
+**Respuesta: A.** Piezas por máquina y hora: 30 ÷ (3×5) = 2. Luego 2×4×2 = 16.
+
+## b9cc9d53ff · media · inversa
+*Test 053 (2026-12-19), ejercicio 9*
+
+4 bombas vacían una piscina en 6 horas. ¿Cuántas horas tardarían 12 bombas?
+
+- A) 3 horas
+- B) 18 horas
+- C) 5 horas
+- D) 2 horas
+
+**Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 4 × 6 = 24; 24 ÷ 12 = 2.
+
+## 98c01f0b42 · media · compuesta
+*Test 053 (2026-12-19), ejercicio 10*
+
+2 máquinas fabrican 30 piezas en 3 horas. ¿Cuántas piezas fabrican 5 máquinas en 8 horas?
+
+- A) 200
+- B) 199
+- C) 75
+- D) 80
+
+**Respuesta: A.** Piezas por máquina y hora: 30 ÷ (2×3) = 5. Luego 5×8×5 = 200.
+
+## 874e0deaaf · media · compuesta
+*Test 053 (2026-12-19), ejercicio 11*
+
+5 máquinas fabrican 30 piezas en 3 horas. ¿Cuántas piezas fabrican 6 máquinas en 2 horas?
+
+- A) 19
+- B) 36
+- C) 20
+- D) 24
+
+**Respuesta: D.** Piezas por máquina y hora: 30 ÷ (5×3) = 2. Luego 6×2×2 = 24.
+
+## b24f6be25b · media · inversa
+*Test 053 (2026-12-19), ejercicio 12*
+
+8 obreros tardan 15 días en hacer una obra. ¿Cuántos días tardarían 30 obreros?
+
+- A) 6 días
+- B) 3 días
+- C) 37 días
+- D) 4 días
+
+**Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 15 = 120; 120 ÷ 30 = 4.
+
+## 2e40be40e9 · media · compuesta
+*Test 053 (2026-12-19), ejercicio 13*
+
+6 máquinas fabrican 168 piezas en 7 horas. ¿Cuántas piezas fabrican 4 máquinas en 2 horas?
+
+- A) 32
+- B) 112
+- C) 22
+- D) 48
+
+**Respuesta: A.** Piezas por máquina y hora: 168 ÷ (6×7) = 4. Luego 4×2×4 = 32.
+
+## 1497c35ce4 · media · inversa
+*Test 053 (2026-12-19), ejercicio 14*
+
+6 bombas vacían una piscina en 24 horas. ¿Cuántas horas tardarían 12 bombas?
+
+- A) 12 horas
+- B) 17 horas
+- C) 22 horas
+- D) 48 horas
+
+**Respuesta: A.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 6 × 24 = 144; 144 ÷ 12 = 12.
+
+## 9d87b433c8 · difícil · trabajo_conjunto
+*Test 053 (2026-12-19), ejercicio 15*
+
+Ana pinta una pared en 12 h y Luis en 6 h. ¿Cuánto tardan trabajando juntos?
+
+- A) 4 h
+- B) 6 h
+- C) 18 h
+- D) 9 h
+
+**Respuesta: A.** Suma lo que hace cada uno en una hora: 1/12 + 1/6 = 18/72 ⇒ tardan 72/18 = 4. Atajo: producto ÷ suma.
+
+## f53f083356 · difícil · trabajo_conjunto
+*Test 053 (2026-12-19), ejercicio 16*
+
+Un grifo llena un depósito en 12 h y otro en 6 h. ¿Cuánto tardan abriendo los dos a la vez?
+
+- A) 6 h
+- B) 4 h
+- C) 18 h
+- D) 9 h
+
+**Respuesta: B.** Suma lo que hace cada uno en una hora: 1/12 + 1/6 = 18/72 ⇒ tardan 72/18 = 4. Atajo: producto ÷ suma.
+
+## 4ae3a93fbf · difícil · trabajo_conjunto
+*Test 053 (2026-12-19), ejercicio 17*
+
+Una impresora hace un trabajo en 8 min y otra en 8 min. ¿Cuánto tardan las dos juntas?
+
+- A) 4 min
+- B) 7 min
+- C) 8 min
+- D) 16 min
+
+**Respuesta: A.** Suma lo que hace cada uno en una hora: 1/8 + 1/8 = 16/64 ⇒ tardan 64/16 = 4. Atajo: producto ÷ suma.
+
+## bacb6b433f · difícil · trabajo_conjunto
+*Test 053 (2026-12-19), ejercicio 18*
+
+Un grifo llena un depósito en 12 h y otro en 4 h. ¿Cuánto tardan abriendo los dos a la vez?
+
+- A) 6 h
+- B) 8 h
+- C) 3 h
+- D) 16 h
+
+**Respuesta: C.** Suma lo que hace cada uno en una hora: 1/12 + 1/4 = 16/48 ⇒ tardan 48/16 = 3. Atajo: producto ÷ suma.
+
+## b133045313 · difícil · trabajo_conjunto
+*Test 053 (2026-12-19), ejercicio 19*
+
+Una impresora hace un trabajo en 5 min y otra en 20 min. ¿Cuánto tardan las dos juntas?
+
+- A) 12 min
+- B) 15 min
+- C) 25 min
+- D) 4 min
+
+**Respuesta: D.** Suma lo que hace cada uno en una hora: 1/5 + 1/20 = 25/100 ⇒ tardan 100/25 = 4. Atajo: producto ÷ suma.
+
+## 2271ae6d07 · difícil · trabajo_conjunto
+*Test 053 (2026-12-19), ejercicio 20*
+
+Ana pinta una pared en 8 h y Luis en 8 h. ¿Cuánto tardan trabajando juntos?
+
+- A) 14 h
+- B) 4 h
+- C) 8 h
+- D) 16 h
+
+**Respuesta: B.** Suma lo que hace cada uno en una hora: 1/8 + 1/8 = 16/64 ⇒ tardan 64/16 = 4. Atajo: producto ÷ suma.
+
+## 9ea36fb687 · difícil · trabajo_conjunto
+*Test 053 (2026-12-19), ejercicio 21*
+
+Una impresora hace un trabajo en 6 min y otra en 3 min. ¿Cuánto tardan las dos juntas?
+
+- A) 9 min
+- B) 3 min
+- C) 4 min
+- D) 2 min
+
+**Respuesta: D.** Suma lo que hace cada uno en una hora: 1/6 + 1/3 = 9/18 ⇒ tardan 18/9 = 2. Atajo: producto ÷ suma.
