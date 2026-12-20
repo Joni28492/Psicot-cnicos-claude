@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-77 ejercicios · fácil: 11 · media: 27 · difícil: 39
+78 ejercicios · fácil: 11 · media: 27 · difícil: 40
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1249,3 +1249,21 @@ Según el texto, ¿cuántos trabajadores tenía el área de Hortalizas en 2021?
 - D) 135
 
 **Respuesta: A.** Hortalizas se define a partir de Cereal (80): resulta 90.
+
+## 04f9bc91ed · difícil · condicional
+*Test 054 (2026-12-20), ejercicio 2*
+
+> Una nota de la concejalía de carreteras explica cómo actúa el servicio de nieve.
+
+> Según el documento, si la nevada supera los 20 cm, entonces se cierra el puerto de montaña. Además, siempre que se cierra el puerto de montaña, se suspenden las clases en el valle. No se menciona ninguna otra circunstancia que lleve a esos resultados.
+
+> En la última revisión se constató lo siguiente: la nevada no supera los 20 cm.
+
+A partir de lo anterior, ¿qué se puede afirmar con seguridad?
+
+- A) No puede asegurarse si se suspenden las clases en el valle.
+- B) No se suspenden las clases en el valle
+- C) No se cierra el puerto de montaña
+- D) Se suspenden las clases en el valle
+
+**Respuesta: A.** Que la nevada no supera los 20 cm no impide que se suspenden las clases en el valle por otros motivos: la norma solo dice qué pasa cuando la nevada supera los 20 cm.

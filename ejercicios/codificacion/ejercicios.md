@@ -1,6 +1,6 @@
 # Codificación
 
-134 ejercicios · fácil: 52 · media: 63 · difícil: 19
+138 ejercicios · fácil: 53 · media: 65 · difícil: 20
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1609,3 +1609,51 @@ Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra NIDO?
 - D) 44
 
 **Respuesta: C.** Posiciones: 14(N) + 9(I) + 4(D) + 16(O) = 43. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## a19a13e490 · media · espejo
+*Test 054 (2026-12-20), ejercicio 5*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe LUNA?
+
+- A) ZNFO
+- B) OFMZ
+- C) OFNZ
+- D) PGÑA
+
+**Respuesta: C.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## ae8b9f76a7 · media · digitos
+*Test 054 (2026-12-20), ejercicio 16*
+
+En un código, MBIR = 8741 y HDIM = 3648. Con el mismo código, ¿cómo se escribe BDHI?
+
+- A) 6734
+- B) 7635
+- C) 4367
+- D) 7634
+
+**Respuesta: D.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=7, D=6, H=3, I=4, M=8, R=1.
+
+## f9d71bbec8 · difícil · renombrar
+*Test 054 (2026-12-20), ejercicio 19*
+
+Llamamos amarillo al blanco, rojo al amarillo y blanco al rojo. Con esos nombres, ¿de qué color es el sol?
+
+- A) azul
+- B) rojo
+- C) verde
+- D) amarillo
+
+**Respuesta: B.** El sol es amarillo de verdad, y a ese color ahora lo llamamos rojo.
+
+## 2a95fc41cc · fácil · cesar
+*Test 054 (2026-12-20), ejercicio 22*
+
+En un código, OSO se escribe RVR. Con el mismo código, ¿cómo se escribe PAN?
+
+- A) RCO
+- B) SDP
+- C) TEQ
+- D) SDQ
+
+**Respuesta: B.** Cada letra se desplaza +3 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).

@@ -2426,5 +2426,77 @@
   "truco": "Mira cada mitad por separado: la mitad izquierda sube 2 y la derecha sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 6–5.",
   "imagen": "img/4edd2d5a16.png",
   "tiempo": 30
+ },
+ {
+  "id": "748c2ea0f8",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 25,
+  "subtipo": "domino_espiral",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué ficha de dominó continúa la serie? (en espiral, desde la ficha de inicio hacia fuera)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "Mira cada mitad por separado: la mitad izquierda sube 1 y la derecha se queda igual en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 2–3.",
+  "imagen": "img/748c2ea0f8.png",
+  "tiempo": 30
+ },
+ {
+  "id": "4c036e3f7f",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 26,
+  "subtipo": "domino_fila",
+  "dificultad": "facil",
+  "enunciado": "¿Qué ficha de dominó continúa la serie? (en fila)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "D",
+  "truco": "Mira cada mitad por separado: las dos mitades suben 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 5–2.",
+  "imagen": "img/4c036e3f7f.png",
+  "tiempo": 30
+ },
+ {
+  "id": "afc5c9fa49",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 28,
+  "subtipo": "domino_fila_vertical",
+  "dificultad": "facil",
+  "enunciado": "¿Qué ficha de dominó continúa la serie? (en fila, con las fichas de pie, de izquierda a derecha)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "Mira cada mitad por separado: la mitad superior sube 1 y la inferior sube 2 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 3–1.",
+  "imagen": "img/afc5c9fa49.png",
+  "tiempo": 30
  }
 ]

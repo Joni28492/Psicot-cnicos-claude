@@ -1,6 +1,6 @@
 # Reglas de tres
 
-175 ejercicios · fácil: 56 · media: 79 · difícil: 40
+180 ejercicios · fácil: 57 · media: 82 · difícil: 41
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -2101,3 +2101,63 @@ Una impresora hace un trabajo en 6 min y otra en 3 min. ¿Cuánto tardan las dos
 - D) 2 min
 
 **Respuesta: D.** Suma lo que hace cada uno en una hora: 1/6 + 1/3 = 9/18 ⇒ tardan 18/9 = 2. Atajo: producto ÷ suma.
+
+## 5180b7a0fc · media · compuesta
+*Test 054 (2026-12-20), ejercicio 6*
+
+3 máquinas fabrican 30 piezas en 2 horas. ¿Cuántas piezas fabrican 7 máquinas en 5 horas?
+
+- A) 70
+- B) 75
+- C) 174
+- D) 175
+
+**Respuesta: D.** Piezas por máquina y hora: 30 ÷ (3×2) = 5. Luego 7×5×5 = 175.
+
+## 6c185b6415 · difícil · trabajo_conjunto
+*Test 054 (2026-12-20), ejercicio 11*
+
+Una impresora hace un trabajo en 15 min y otra en 10 min. ¿Cuánto tardan las dos juntas?
+
+- A) 25 min
+- B) 12 min
+- C) 6 min
+- D) 5 min
+
+**Respuesta: C.** Suma lo que hace cada uno en una hora: 1/15 + 1/10 = 25/150 ⇒ tardan 150/25 = 6. Atajo: producto ÷ suma.
+
+## 6b2b13b467 · media · inversa
+*Test 054 (2026-12-20), ejercicio 13*
+
+2 obreros tardan 24 días en hacer una obra. ¿Cuántos días tardarían 24 obreros?
+
+- A) 4 días
+- B) 288 días
+- C) 3 días
+- D) 2 días
+
+**Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 2 × 24 = 48; 48 ÷ 24 = 2.
+
+## e236d0d8a0 · fácil · directa
+*Test 054 (2026-12-20), ejercicio 21*
+
+2 cuadernos cuestan 8 €. ¿Cuánto cuestan 3 cuadernos?
+
+- A) 13 €
+- B) 12 €
+- C) 16 €
+- D) 9 €
+
+**Respuesta: B.** Busca el valor de una unidad: 8 ÷ 2 = 4; luego ×3. No sumes la diferencia (1) al resultado.
+
+## cc7ad671d2 · media · compuesta
+*Test 054 (2026-12-20), ejercicio 23*
+
+5 máquinas fabrican 90 piezas en 6 horas. ¿Cuántas piezas fabrican 4 máquinas en 3 horas?
+
+- A) 72
+- B) 33
+- C) 36
+- D) 45
+
+**Respuesta: C.** Piezas por máquina y hora: 90 ÷ (5×6) = 3. Luego 4×3×3 = 36.

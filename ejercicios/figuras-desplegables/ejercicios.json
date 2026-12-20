@@ -2120,5 +2120,77 @@
   "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
   "imagen": "img/09afb029da.png",
   "tiempo": 30
+ },
+ {
+  "id": "f034f48e7f",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 27,
+  "subtipo": "figura",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (pirámide cuadrada)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/f034f48e7f.png",
+  "tiempo": 30
+ },
+ {
+  "id": "b420a7d2a2",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 29,
+  "subtipo": "figura",
+  "dificultad": "media",
+  "enunciado": "¿Qué desarrollo forma esta figura? (cubo)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.",
+  "imagen": "img/b420a7d2a2.png",
+  "tiempo": 30
+ },
+ {
+  "id": "7d7f0eeb65",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 32,
+  "subtipo": "figura",
+  "dificultad": "facil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (cubo)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "D",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/7d7f0eeb65.png",
+  "tiempo": 30
  }
 ]

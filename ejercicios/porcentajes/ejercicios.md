@@ -1,6 +1,6 @@
 # Porcentajes
 
-181 ejercicios · fácil: 49 · media: 109 · difícil: 23
+186 ejercicios · fácil: 52 · media: 111 · difícil: 23
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2173,3 +2173,63 @@ El 70% de un número es 49. ¿Cuál es el número?
 - D) 21
 
 **Respuesta: A.** 70% = 7/10: 49 son 7 partes de 10. Una parte = 7; el total = 70.
+
+## 54864f876d · media · porcentaje_inverso
+*Test 054 (2026-12-20), ejercicio 7*
+
+El 16⅔% de un número es 21. ¿Cuál es el número?
+
+- A) 126
+- B) 105
+- C) 84
+- D) 42
+
+**Respuesta: A.** 16⅔% = 1/6: 21 son 1 partes de 6. Una parte = 21; el total = 126.
+
+## 2a0c5207be · fácil · que_porcentaje
+*Test 054 (2026-12-20), ejercicio 12*
+
+¿Qué porcentaje de 96 es 84?
+
+- A) 14,29%
+- B) 87,5%
+- C) 12,5%
+- D) 84%
+
+**Respuesta: B.** 84/96 se simplifica a 7/8 = 87,5%.
+
+## e9b3a61d49 · fácil · porcentaje_de
+*Test 054 (2026-12-20), ejercicio 17*
+
+¿Cuánto es el 80% de 100?
+
+- A) 82
+- B) 80
+- C) 79
+- D) 20
+
+**Respuesta: B.** 80% = 4/5. 100 ÷ 5 × 4 = 80.
+
+## 641fa8ce1d · media · iva
+*Test 054 (2026-12-20), ejercicio 18*
+
+Un producto cuesta 99 € con un IVA del 10%. ¿Cuánto costaba sin IVA?
+
+- A) 89 €
+- B) 88 €
+- C) 90 €
+- D) 100 €
+
+**Respuesta: C.** El precio con IVA es el 110% del original: 99 ÷ 1,1 = 90. Restar el 10% al precio final es el error típico.
+
+## eb0b4f375d · fácil · que_porcentaje
+*Test 054 (2026-12-20), ejercicio 20*
+
+¿Qué porcentaje de 35 es 28?
+
+- A) 25%
+- B) 28%
+- C) 20%
+- D) 80%
+
+**Respuesta: D.** 28/35 se simplifica a 4/5 = 80%.

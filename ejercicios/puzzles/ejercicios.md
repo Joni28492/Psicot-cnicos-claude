@@ -1,6 +1,6 @@
 # Puzzles
 
-52 ejercicios · fácil: 10 · media: 37 · difícil: 5
+55 ejercicios · fácil: 10 · media: 40 · difícil: 5
 
 ## 187aa2ca42 · media · puzzle_hueco
 *Test 030 (2026-11-26), ejercicio 31*
@@ -469,3 +469,30 @@ Puzzle de 3×3. En el puzzle faltan 3 piezas. Coloca las 2 piezas sueltas y elig
 ![ejercicio](img/7cd79d4f81.png)
 
 **Respuesta: D.** Coloca cada pieza suelta donde encaje (la 1 en la fila 1, columna 3, la 2 en la fila 2, columna 2). El hueco que queda es el de la fila 2, columna 1: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba entrante, la derecha entrante, abajo entrante, la izquierda plano.
+
+## d517490000 · media · puzzle_hueco
+*Test 054 (2026-12-20), ejercicio 24*
+
+Puzzle de 3×3. ¿Qué pieza completa el puzzle?
+
+![ejercicio](img/d517490000.png)
+
+**Respuesta: B.** El hueco está en la fila 1, columna 2. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba plano, la derecha entrante, abajo saliente, la izquierda entrante.
+
+## 51fea535ac · media · puzzle_hueco
+*Test 054 (2026-12-20), ejercicio 30*
+
+Puzzle de 4×4. ¿Qué pieza completa el puzzle?
+
+![ejercicio](img/51fea535ac.png)
+
+**Respuesta: B.** El hueco está en la fila 4, columna 1. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba entrante, la derecha saliente, abajo plano, la izquierda plano.
+
+## 65fc1e7552 · media · puzzle_sueltas
+*Test 054 (2026-12-20), ejercicio 31*
+
+Puzzle de 2×3. En el puzzle faltan 2 piezas. Coloca las 1 pieza suelta y elige la pieza que falta por colocar.
+
+![ejercicio](img/65fc1e7552.png)
+
+**Respuesta: C.** Coloca cada pieza suelta donde encaje (la 1 en la fila 2, columna 3). El hueco que queda es el de la fila 2, columna 1: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba entrante, la derecha saliente, abajo plano, la izquierda plano.

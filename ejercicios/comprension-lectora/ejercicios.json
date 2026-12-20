@@ -1981,5 +1981,33 @@
   "truco": "Hortalizas se define a partir de Cereal (80): resulta 90.",
   "imagen": null,
   "tiempo": 75
+ },
+ {
+  "id": "04f9bc91ed",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 2,
+  "subtipo": "condicional",
+  "dificultad": "dificil",
+  "enunciado": "A partir de lo anterior, ¿qué se puede afirmar con seguridad?",
+  "texto": [
+   "Una nota de la concejalía de carreteras explica cómo actúa el servicio de nieve.",
+   "Según el documento, si la nevada supera los 20 cm, entonces se cierra el puerto de montaña. Además, siempre que se cierra el puerto de montaña, se suspenden las clases en el valle. No se menciona ninguna otra circunstancia que lleve a esos resultados.",
+   "En la última revisión se constató lo siguiente: la nevada no supera los 20 cm."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "No puede asegurarse si se suspenden las clases en el valle.",
+   "No se suspenden las clases en el valle",
+   "No se cierra el puerto de montaña",
+   "Se suspenden las clases en el valle"
+  ],
+  "correcta": "A",
+  "truco": "Que la nevada no supera los 20 cm no impide que se suspenden las clases en el valle por otros motivos: la norma solo dice qué pasa cuando la nevada supera los 20 cm.",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

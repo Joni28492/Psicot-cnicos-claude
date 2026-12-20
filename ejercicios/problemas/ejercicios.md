@@ -1,6 +1,6 @@
 # Problemas
 
-226 ejercicios · fácil: 77 · media: 103 · difícil: 46
+233 ejercicios · fácil: 81 · media: 105 · difícil: 47
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2713,3 +2713,87 @@ x/2 + x/3 = 15. ¿Cuánto vale x?
 - D) 18
 
 **Respuesta: D.** x/2 + x/3 = 5x/6 = 15 ⇒ x = 15×6/5 = 18.
+
+## c1d57ba494 · media · combinatoria
+*Test 054 (2026-12-20), ejercicio 1*
+
+De un grupo de 7 personas hay que elegir 2 para formar una comisión (sin cargos distintos). ¿Cuántas comisiones posibles hay?
+
+- A) 14
+- B) 21
+- C) 42
+- D) 28
+
+**Respuesta: B.** Combinaciones: 7!/(2!·5!) = 21. Si importara el orden serían 42.
+
+## 1967bbd339 · fácil · cabezas_patas
+*Test 054 (2026-12-20), ejercicio 3*
+
+En una granja hay gallinas y conejos. En total hay 20 cabezas y 50 patas. ¿Cuántos conejos hay?
+
+- A) 15
+- B) 9
+- C) 10
+- D) 5
+
+**Respuesta: D.** Supón que todos son del tipo menor (2): 20×2 = 40. Sobran 10, y cada cambio añade 2. 10 ÷ 2 = 5 conejos.
+
+## c3ea162610 · media · veces
+*Test 054 (2026-12-20), ejercicio 4*
+
+Un padre tiene 5 veces los años de su hijo y entre los dos suman 66. ¿Cuántos años tiene el padre?
+
+- A) 11
+- B) 33
+- C) 61
+- D) 55
+
+**Respuesta: D.** El total son 5+1 = 6 partes iguales: 66 ÷ 6 = 11 (hijo). Padre: 5×11 = 55.
+
+## a84f855c29 · difícil · edades
+*Test 054 (2026-12-20), ejercicio 8*
+
+Ahora una madre tiene 4 veces la edad de su hija. Dentro de 10 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 30
+- B) 80
+- C) 20
+- D) 10
+
+**Respuesta: C.** Con x = edad de la hija: 4x + 10 = 3(x + 10) ⇒ x = 20 ⇒ x = 20. Comprobación: madre 80, dentro de 10 años 90 = 3×30.
+
+## f97eb05e93 · fácil · mas_que
+*Test 054 (2026-12-20), ejercicio 9*
+
+Juan tiene 6 libros más que Sara, y entre los dos suman 70. ¿Cuántos tiene Juan?
+
+- A) 38
+- B) 35
+- C) 41
+- D) 64
+
+**Respuesta: A.** Quita la diferencia al total: 70 − 6 = 64, a medias = 32 (el menor). El mayor es 32 + 6 = 38.
+
+## b56ca3dd5d · fácil · mas_que
+*Test 054 (2026-12-20), ejercicio 10*
+
+Ana tiene 14 euros más que Luis, y entre los dos suman 42. ¿Cuántos tiene Luis?
+
+- A) 28
+- B) 14
+- C) 7
+- D) 21
+
+**Respuesta: B.** Quita la diferencia al total: 42 − 14 = 28, a medias = 14 (el menor). El mayor es 14 + 14 = 28.
+
+## 3495f82a33 · fácil · mas_que
+*Test 054 (2026-12-20), ejercicio 14*
+
+Juan tiene 16 libros más que Sara, y entre los dos suman 72. ¿Cuántos tiene Juan?
+
+- A) 52
+- B) 36
+- C) 56
+- D) 44
+
+**Respuesta: D.** Quita la diferencia al total: 72 − 16 = 56, a medias = 28 (el menor). El mayor es 28 + 16 = 44.

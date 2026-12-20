@@ -3088,5 +3088,101 @@
   "truco": "Posiciones: 14(N) + 9(I) + 4(D) + 16(O) = 43. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "a19a13e490",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 5,
+  "subtipo": "espejo",
+  "dificultad": "media",
+  "enunciado": "Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe LUNA?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "ZNFO",
+   "OFMZ",
+   "OFNZ",
+   "PGÑA"
+  ],
+  "correcta": "C",
+  "truco": "Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "ae8b9f76a7",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 16,
+  "subtipo": "digitos",
+  "dificultad": "media",
+  "enunciado": "En un código, MBIR = 8741 y HDIM = 3648. Con el mismo código, ¿cómo se escribe BDHI?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "6734",
+   "7635",
+   "4367",
+   "7634"
+  ],
+  "correcta": "D",
+  "truco": "Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: B=7, D=6, H=3, I=4, M=8, R=1.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "f9d71bbec8",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 19,
+  "subtipo": "renombrar",
+  "dificultad": "dificil",
+  "enunciado": "Llamamos amarillo al blanco, rojo al amarillo y blanco al rojo. Con esos nombres, ¿de qué color es el sol?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "azul",
+   "rojo",
+   "verde",
+   "amarillo"
+  ],
+  "correcta": "B",
+  "truco": "El sol es amarillo de verdad, y a ese color ahora lo llamamos rojo.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "2a95fc41cc",
+  "test": "psicotecnico_054_facil.pdf",
+  "numero": 54,
+  "fecha": "2026-12-20",
+  "modo": "diario",
+  "n": 22,
+  "subtipo": "cesar",
+  "dificultad": "facil",
+  "enunciado": "En un código, OSO se escribe RVR. Con el mismo código, ¿cómo se escribe PAN?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "RCO",
+   "SDP",
+   "TEQ",
+   "SDQ"
+  ],
+  "correcta": "B",
+  "truco": "Cada letra se desplaza +3 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).",
+  "imagen": null,
+  "tiempo": 20
  }
 ]
