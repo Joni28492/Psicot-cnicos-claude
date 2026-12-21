@@ -1,6 +1,6 @@
 # Series de fichas
 
-108 ejercicios · fácil: 43 · media: 22 · difícil: 43
+112 ejercicios · fácil: 44 · media: 23 · difícil: 45
 
 ## c8c6dc22f1 · fácil · domino_fila
 *Test 010 (2026-11-06), ejercicio 33*
@@ -973,3 +973,39 @@
 ![ejercicio](img/afc5c9fa49.png)
 
 **Respuesta: B.** Mira cada mitad por separado: la mitad superior sube 1 y la inferior sube 2 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 3–1.
+
+## 3db922d6e4 · media · domino_dos_filas
+*Test 055 (2026-12-21), ejercicio 27*
+
+¿Qué ficha de dominó continúa la serie? (en dos filas, de izquierda a derecha y de arriba abajo)
+
+![ejercicio](img/3db922d6e4.png)
+
+**Respuesta: C.** Mira cada mitad por separado: las dos mitades bajan 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 0–6.
+
+## 7d2c3d6a4d · difícil · domino_espiral
+*Test 055 (2026-12-21), ejercicio 28*
+
+¿Qué ficha de dominó continúa la serie? (en espiral, desde la ficha de inicio hacia fuera)
+
+![ejercicio](img/7d2c3d6a4d.png)
+
+**Respuesta: A.** Mira cada mitad por separado: la mitad izquierda sube 3 y la derecha se queda igual en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 3–6.
+
+## d9c62582bd · fácil · domino_fila_vertical
+*Test 055 (2026-12-21), ejercicio 29*
+
+¿Qué ficha de dominó continúa la serie? (en fila, con las fichas de pie, de izquierda a derecha)
+
+![ejercicio](img/d9c62582bd.png)
+
+**Respuesta: B.** Mira cada mitad por separado: la mitad superior se queda igual y la inferior sube 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 0–0.
+
+## 8f2226f8c6 · difícil · domino_circulo
+*Test 055 (2026-12-21), ejercicio 30*
+
+¿Qué ficha de dominó continúa la serie? (en círculo, en el sentido de las agujas del reloj desde la ficha de inicio)
+
+![ejercicio](img/8f2226f8c6.png)
+
+**Respuesta: B.** Mira cada mitad por separado: la mitad izquierda sube 3 y la derecha se queda igual en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 1–4.

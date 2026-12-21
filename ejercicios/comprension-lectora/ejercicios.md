@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-78 ejercicios · fácil: 11 · media: 27 · difícil: 40
+80 ejercicios · fácil: 11 · media: 27 · difícil: 42
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1267,3 +1267,39 @@ A partir de lo anterior, ¿qué se puede afirmar con seguridad?
 - D) Se suspenden las clases en el valle
 
 **Respuesta: A.** Que la nevada no supera los 20 cm no impide que se suspenden las clases en el valle por otros motivos: la norma solo dice qué pasa cuando la nevada supera los 20 cm.
+
+## a2cf347ff2 · difícil · condicional
+*Test 055 (2026-12-21), ejercicio 14*
+
+> Un artículo económico resume la relación entre el petróleo y los precios.
+
+> Según el documento, si sube el precio del petróleo, entonces aumenta el coste del transporte. Además, siempre que aumenta el coste del transporte, suben los precios en el supermercado. No se menciona ninguna otra circunstancia que lleve a esos resultados.
+
+> En la última revisión se constató lo siguiente: suben los precios en el supermercado.
+
+A partir de lo anterior, ¿qué se puede afirmar con seguridad?
+
+- A) No puede asegurarse si sube el precio del petróleo.
+- B) Aumenta el coste del transporte
+- C) No sube el precio del petróleo
+- D) Sube el precio del petróleo
+
+**Respuesta: A.** Los condicionales van en un solo sentido: suben los precios en el supermercado puede deberse a otras causas, así que no se puede asegurar nada sobre si sube el precio del petróleo.
+
+## c7efaa72ae · difícil · orden
+*Test 055 (2026-12-21), ejercicio 25*
+
+> Una academia convocó a cinco aspirantes a una prueba de acceso y registró el momento en que cada uno llegó al aula. Se trata de Ana, Elena, Iván, Lucía y Raúl.
+
+> Elena llegó después de Iván. Raúl llegó justo antes de Iván. Elena llegó justo después de Iván.
+
+> Elena llegó justo antes de Lucía. Ana llegó después de Elena. Raúl llegó antes que Lucía. El aula se abrió a la hora prevista y ninguna persona llegó a la vez que otra.
+
+¿Quién ocupó la cuarta posición?
+
+- A) Elena
+- B) Iván
+- C) Lucía
+- D) Ana
+
+**Respuesta: C.** Encadena las pistas hasta ordenar a todos: Raúl → Iván → Elena → Lucía → Ana. La cuarta posición es la de Lucía.

@@ -1,6 +1,6 @@
 # Problemas
 
-233 ejercicios · fácil: 81 · media: 105 · difícil: 47
+240 ejercicios · fácil: 82 · media: 110 · difícil: 48
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2797,3 +2797,87 @@ Juan tiene 16 libros más que Sara, y entre los dos suman 72. ¿Cuántos tiene J
 - D) 44
 
 **Respuesta: D.** Quita la diferencia al total: 72 − 16 = 56, a medias = 28 (el menor). El mayor es 28 + 16 = 44.
+
+## 03c241bb14 · media · veces
+*Test 055 (2026-12-21), ejercicio 1*
+
+Un padre tiene 4 veces los años de su hijo y entre los dos suman 50. ¿Cuántos años tiene el padre?
+
+- A) 40
+- B) 10
+- C) 25
+- D) 46
+
+**Respuesta: A.** El total son 4+1 = 5 partes iguales: 50 ÷ 5 = 10 (hijo). Padre: 4×10 = 40.
+
+## 9c403881ad · difícil · encuentro
+*Test 055 (2026-12-21), ejercicio 2*
+
+Dos trenes salen a la vez de dos ciudades separadas 180 km y avanzan el uno hacia el otro a 40 y 20 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 9 h
+- B) 4 h
+- C) 13 h
+- D) 3 h
+
+**Respuesta: D.** Se acercan a 40+20 = 60 km/h: 180 ÷ 60 = 3 h.
+
+## a1bb6c43fc · fácil · cabezas_patas
+*Test 055 (2026-12-21), ejercicio 7*
+
+Se venden 26 entradas, unas de 5 € y otras de 3 €, y se recaudan 96 €. ¿Cuántas entradas de 5 € se vendieron?
+
+- A) 17
+- B) 13
+- C) 18
+- D) 9
+
+**Respuesta: D.** Supón que todos son del tipo menor (3): 26×3 = 78. Sobran 18, y cada cambio añade 2. 18 ÷ 2 = 9 entradas de 5 €.
+
+## ad697611a1 · media · veces
+*Test 055 (2026-12-21), ejercicio 15*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 27. ¿Cuántos años tiene el padre?
+
+- A) 25
+- B) 18
+- C) 9
+- D) 13
+
+**Respuesta: B.** El total son 2+1 = 3 partes iguales: 27 ÷ 3 = 9 (hijo). Padre: 2×9 = 18.
+
+## 540071b874 · media · combinatoria
+*Test 055 (2026-12-21), ejercicio 18*
+
+En una liga de 8 equipos todos juegan contra todos a ida y vuelta. ¿Cuántos partidos se juegan?
+
+- A) 64
+- B) 28
+- C) 112
+- D) 56
+
+**Respuesta: D.** Cada equipo juega contra 7 rivales; 8×7 = 56. Si fuera solo ida: 28.
+
+## dcca75b71d · media · ecuacion
+*Test 055 (2026-12-21), ejercicio 20*
+
+La mitad de un número más 15 es igual a sus tres cuartas partes. ¿Qué número es?
+
+- A) 60
+- B) 58
+- C) 65
+- D) 50
+
+**Respuesta: A.** x/2 + 15 = 3x/4 ⇒ 15 = x/4 ⇒ x = 60.
+
+## 6e32504916 · media · ecuacion
+*Test 055 (2026-12-21), ejercicio 24*
+
+Si 5x + 3 = 2x + 18, ¿cuánto vale x?
+
+- A) 6
+- B) 3
+- C) 15
+- D) 5
+
+**Respuesta: D.** Pasa las x a un lado: 3x = 15 ⇒ x = 5.

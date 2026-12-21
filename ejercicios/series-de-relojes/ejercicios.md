@@ -1,6 +1,6 @@
 # Series de relojes
 
-103 ejercicios · fácil: 15 · media: 69 · difícil: 19
+106 ejercicios · fácil: 15 · media: 71 · difícil: 20
 
 ## def99d1bcb · difícil · tarta
 *Test 010 (2026-11-06), ejercicio 29*
@@ -928,3 +928,30 @@
 ![ejercicio](img/82cb9bc82f.png)
 
 **Respuesta: D.** La tarta tiene 12 sectores. En cada paso el bloque relleno gira 1 sector a la derecha.
+
+## 8d3c39f8d4 · difícil · tarta
+*Test 055 (2026-12-21), ejercicio 31*
+
+¿Qué gráfico circular continúa la serie?
+
+![ejercicio](img/8d3c39f8d4.png)
+
+**Respuesta: C.** La tarta tiene 10 sectores. En cada paso el bloque relleno gira 1 sector a la derecha y pierde 1 sector relleno.
+
+## a753f2fd5d · media · puntos
+*Test 055 (2026-12-21), ejercicio 32*
+
+¿Qué círculo continúa la serie?
+
+![ejercicio](img/a753f2fd5d.png)
+
+**Respuesta: C.** Hay 10 posiciones. El punto negro se mueve 2 posiciones en sentido antihorario y el punto blanco 1 posición en sentido antihorario en cada paso.
+
+## a18b213a5a · media · reloj
+*Test 055 (2026-12-21), ejercicio 33*
+
+¿Qué reloj continúa la serie?
+
+![ejercicio](img/a18b213a5a.png)
+
+**Respuesta: B.** Sigue cada aguja por separado: la corta y gruesa retrocede 1 hora en cada reloj y la larga y fina retrocede 3 horas (cada marca es una hora del reloj).

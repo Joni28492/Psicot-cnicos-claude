@@ -2009,5 +2009,61 @@
   "truco": "Que la nevada no supera los 20 cm no impide que se suspenden las clases en el valle por otros motivos: la norma solo dice qué pasa cuando la nevada supera los 20 cm.",
   "imagen": null,
   "tiempo": 60
+ },
+ {
+  "id": "a2cf347ff2",
+  "test": "psicotecnico_055_media.pdf",
+  "numero": 55,
+  "fecha": "2026-12-21",
+  "modo": "diario",
+  "n": 14,
+  "subtipo": "condicional",
+  "dificultad": "dificil",
+  "enunciado": "A partir de lo anterior, ¿qué se puede afirmar con seguridad?",
+  "texto": [
+   "Un artículo económico resume la relación entre el petróleo y los precios.",
+   "Según el documento, si sube el precio del petróleo, entonces aumenta el coste del transporte. Además, siempre que aumenta el coste del transporte, suben los precios en el supermercado. No se menciona ninguna otra circunstancia que lleve a esos resultados.",
+   "En la última revisión se constató lo siguiente: suben los precios en el supermercado."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "No puede asegurarse si sube el precio del petróleo.",
+   "Aumenta el coste del transporte",
+   "No sube el precio del petróleo",
+   "Sube el precio del petróleo"
+  ],
+  "correcta": "A",
+  "truco": "Los condicionales van en un solo sentido: suben los precios en el supermercado puede deberse a otras causas, así que no se puede asegurar nada sobre si sube el precio del petróleo.",
+  "imagen": null,
+  "tiempo": 60
+ },
+ {
+  "id": "c7efaa72ae",
+  "test": "psicotecnico_055_media.pdf",
+  "numero": 55,
+  "fecha": "2026-12-21",
+  "modo": "diario",
+  "n": 25,
+  "subtipo": "orden",
+  "dificultad": "dificil",
+  "enunciado": "¿Quién ocupó la cuarta posición?",
+  "texto": [
+   "Una academia convocó a cinco aspirantes a una prueba de acceso y registró el momento en que cada uno llegó al aula. Se trata de Ana, Elena, Iván, Lucía y Raúl.",
+   "Elena llegó después de Iván. Raúl llegó justo antes de Iván. Elena llegó justo después de Iván.",
+   "Elena llegó justo antes de Lucía. Ana llegó después de Elena. Raúl llegó antes que Lucía. El aula se abrió a la hora prevista y ninguna persona llegó a la vez que otra."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "Elena",
+   "Iván",
+   "Lucía",
+   "Ana"
+  ],
+  "correcta": "C",
+  "truco": "Encadena las pistas hasta ordenar a todos: Raúl → Iván → Elena → Lucía → Ana. La cuarta posición es la de Lucía.",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

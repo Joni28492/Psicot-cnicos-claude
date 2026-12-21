@@ -1,6 +1,6 @@
 # Porcentajes
 
-186 ejercicios · fácil: 52 · media: 111 · difícil: 23
+191 ejercicios · fácil: 54 · media: 114 · difícil: 23
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2233,3 +2233,63 @@ Un producto cuesta 99 € con un IVA del 10%. ¿Cuánto costaba sin IVA?
 - D) 80%
 
 **Respuesta: D.** 28/35 se simplifica a 4/5 = 80%.
+
+## 13f4702f50 · media · iva
+*Test 055 (2026-12-21), ejercicio 4*
+
+Un producto cuesta 660 € con un IVA del 20%. ¿Cuánto costaba sin IVA?
+
+- A) 550 €
+- B) 560 €
+- C) 528 €
+- D) 526 €
+
+**Respuesta: A.** El precio con IVA es el 120% del original: 660 ÷ 1,2 = 550. Restar el 20% al precio final es el error típico.
+
+## ab104008b5 · media · sube_y_baja
+*Test 055 (2026-12-21), ejercicio 5*
+
+Un precio sube un 40% y después baja un 40%. ¿Cuál es el efecto total?
+
+- A) Se queda igual
+- B) Baja un 40%
+- C) Baja un 16%
+- D) Sube un 16%
+
+**Respuesta: C.** Los porcentajes no se compensan: (1+2/5)·(1−2/5) = 1 − 4/25 ⇒ pierde 16%.
+
+## 88290e6465 · fácil · que_porcentaje
+*Test 055 (2026-12-21), ejercicio 10*
+
+¿Qué porcentaje de 60 es 6?
+
+- A) 90%
+- B) 6%
+- C) 10%
+- D) 900%
+
+**Respuesta: C.** 6/60 se simplifica a 1/10 = 10%.
+
+## 240f85f048 · media · sube_y_baja
+*Test 055 (2026-12-21), ejercicio 17*
+
+Un precio baja un 40% y después sube un 40%. ¿Cuál es el efecto total?
+
+- A) Baja un 40%
+- B) Baja un 16%
+- C) Se queda igual
+- D) Sube un 16%
+
+**Respuesta: B.** Los porcentajes no se compensan: (1+2/5)·(1−2/5) = 1 − 4/25 ⇒ pierde 16%.
+
+## b660d77f89 · fácil · porcentaje_de
+*Test 055 (2026-12-21), ejercicio 26*
+
+¿Cuánto es el 25% de 72?
+
+- A) 28
+- B) 18
+- C) 54
+- D) 23
+
+**Respuesta: B.** 25% = 1/4. 72 ÷ 4 × 1 = 18.

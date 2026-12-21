@@ -2368,5 +2368,77 @@
   "truco": "La tarta tiene 12 sectores. En cada paso el bloque relleno gira 1 sector a la derecha.",
   "imagen": "img/82cb9bc82f.png",
   "tiempo": 30
+ },
+ {
+  "id": "8d3c39f8d4",
+  "test": "psicotecnico_055_media.pdf",
+  "numero": 55,
+  "fecha": "2026-12-21",
+  "modo": "diario",
+  "n": 31,
+  "subtipo": "tarta",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué gráfico circular continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "La tarta tiene 10 sectores. En cada paso el bloque relleno gira 1 sector a la derecha y pierde 1 sector relleno.",
+  "imagen": "img/8d3c39f8d4.png",
+  "tiempo": 30
+ },
+ {
+  "id": "a753f2fd5d",
+  "test": "psicotecnico_055_media.pdf",
+  "numero": 55,
+  "fecha": "2026-12-21",
+  "modo": "diario",
+  "n": 32,
+  "subtipo": "puntos",
+  "dificultad": "media",
+  "enunciado": "¿Qué círculo continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "C",
+  "truco": "Hay 10 posiciones. El punto negro se mueve 2 posiciones en sentido antihorario y el punto blanco 1 posición en sentido antihorario en cada paso.",
+  "imagen": "img/a753f2fd5d.png",
+  "tiempo": 30
+ },
+ {
+  "id": "a18b213a5a",
+  "test": "psicotecnico_055_media.pdf",
+  "numero": 55,
+  "fecha": "2026-12-21",
+  "modo": "diario",
+  "n": 33,
+  "subtipo": "reloj",
+  "dificultad": "media",
+  "enunciado": "¿Qué reloj continúa la serie?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "Sigue cada aguja por separado: la corta y gruesa retrocede 1 hora en cada reloj y la larga y fina retrocede 3 horas (cada marca es una hora del reloj).",
+  "imagen": "img/a18b213a5a.png",
+  "tiempo": 30
  }
 ]

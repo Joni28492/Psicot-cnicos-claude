@@ -1,6 +1,6 @@
 # Series
 
-206 ejercicios · fácil: 56 · media: 105 · difícil: 45
+213 ejercicios · fácil: 60 · media: 108 · difícil: 45
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -2885,3 +2885,101 @@
 - D) 1.792
 
 **Respuesta: C.** Cada término se multiplica por 4.
+
+## be630a9e53 · fácil · num_geometrica
+*Test 055 (2026-12-21), ejercicio 6*
+
+¿Qué número continúa la serie?
+
+**5, 15, 45, 135, 405, ?**
+
+- A) 540
+- B) 2.430
+- C) 1.215
+- D) 675
+
+**Respuesta: C.** Cada término se multiplica por 3.
+
+## 4ba6e4c23f · media · letra_numero
+*Test 055 (2026-12-21), ejercicio 8*
+
+¿Qué término continúa la serie?
+
+**N2, P4, S8, V16, Y32, ?**
+
+- A) B65
+- B) B64
+- C) Y64
+- D) C64
+
+**Respuesta: B.** Dos reglas independientes: las letras avanzan 3 y los números hacen ×2. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## b22c64bfef · fácil · letras_salto
+*Test 055 (2026-12-21), ejercicio 9*
+
+¿Qué letra continúa la serie?
+
+**R, T, V, X, Z, ?**
+
+- A) D
+- B) E
+- C) B
+- D) A
+
+**Respuesta: C.** Cada letra avanza 2 posiciones.
+
+## fc0e39abaf · media · num_creciente
+*Test 055 (2026-12-21), ejercicio 11*
+
+¿Qué número continúa la serie?
+
+**13, 15, 20, 28, 39, ?**
+
+- A) 50
+- B) 43
+- C) 55
+- D) 53
+
+**Respuesta: D.** Las diferencias son 2, 5, 8, 11… y crecen 3 cada vez: la siguiente es +14.
+
+## bc87ead1b9 · media · num_alternas
+*Test 055 (2026-12-21), ejercicio 12*
+
+¿Qué número continúa la serie?
+
+**4, 61, 9, 66, 14, 71, 19, ?**
+
+- A) 78
+- B) 24
+- C) 77
+- D) 76
+
+**Respuesta: D.** Dos series entrelazadas: lugares impares +5, lugares pares +5. Toca un lugar par: 71 +5 = 76.
+
+## ae73a8109d · fácil · num_cuadrados
+*Test 055 (2026-12-21), ejercicio 16*
+
+¿Qué número continúa la serie?
+
+**4, 9, 16, 25, 36, ?**
+
+- A) 49
+- B) 46
+- C) 48
+- D) 39
+
+**Respuesta: A.** Son cuadrados: 2², 3², 4²… El siguiente es 7² = 49.
+
+## f86ebc38ba · fácil · num_cuadrados
+*Test 055 (2026-12-21), ejercicio 19*
+
+¿Qué número continúa la serie?
+
+**9, 16, 25, 36, 49, ?**
+
+- A) 54
+- B) 64
+- C) 59
+- D) 128
+
+**Respuesta: B.** Son cuadrados: 3², 4², 5²… El siguiente es 8² = 64.

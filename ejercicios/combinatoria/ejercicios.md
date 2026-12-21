@@ -1,6 +1,6 @@
 # Combinatoria
 
-176 ejercicios · fácil: 61 · media: 77 · difícil: 38
+181 ejercicios · fácil: 62 · media: 81 · difícil: 38
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2113,3 +2113,63 @@ Hay 4 espacios y cada uno se rellena con uno de 4 elementos distintos, pudiendo 
 - D) 24
 
 **Respuesta: B.** Cada espacio tiene 4 opciones, que se repiten: 4×4×4×4 = 4^4 = 256.
+
+## 0d61afd9b2 · fácil · permutaciones
+*Test 055 (2026-12-21), ejercicio 3*
+
+¿De cuántas formas se pueden colocar 7 banderas distintas en un mástil, una encima de otra?
+
+- A) 2.520
+- B) 49
+- C) 5.040
+- D) 720
+
+**Respuesta: C.** Se usan todos y el orden importa: 7! = 7×6×5×4×3×2×1 = 5.040.
+
+## 1d3a68e832 · media · combinaciones
+*Test 055 (2026-12-21), ejercicio 13*
+
+De un grupo de 9 agentes hay que elegir 3 para una patrulla. ¿Cuántas patrullas distintas se pueden formar?
+
+- A) 27
+- B) 504
+- C) 84
+- D) 729
+
+**Respuesta: C.** El orden no importa: 9×8×7 ÷ 3! = 504 ÷ 6 = 84.
+
+## 809d596d3c · media · variaciones
+*Test 055 (2026-12-21), ejercicio 21*
+
+Con 4 libros distintos se llenan 2 huecos de una estantería, uno por hueco. ¿De cuántas formas distintas?
+
+- A) 24
+- B) 6
+- C) 16
+- D) 12
+
+**Respuesta: D.** 4 elementos en 2 espacios sin repetir, importa el orden: 4×3 = 12 (empiezas con 4 opciones y cada espacio tiene una menos).
+
+## 4b7bc0528f · media · permutaciones
+*Test 055 (2026-12-21), ejercicio 22*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden formar reordenando todas las letras de OSO?
+
+- A) 3
+- B) 1
+- C) 6
+- D) 9
+
+**Respuesta: A.** 3! dividido entre las repeticiones (O×2): 6 ÷ 2 = 3.
+
+## 5dd3ded61e · media · combinaciones
+*Test 055 (2026-12-21), ejercicio 23*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 7 puntos de un círculo de 3 en 3?
+
+- A) 21
+- B) 343
+- C) 210
+- D) 35
+
+**Respuesta: D.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.
