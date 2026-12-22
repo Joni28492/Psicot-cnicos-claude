@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-80 ejercicios · fácil: 11 · media: 27 · difícil: 42
+89 ejercicios · fácil: 12 · media: 31 · difícil: 46
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1303,3 +1303,143 @@ A partir de lo anterior, ¿qué se puede afirmar con seguridad?
 - D) Ana
 
 **Respuesta: C.** Encadena las pistas hasta ordenar a todos: Raúl → Iván → Elena → Lucía → Ana. La cuarta posición es la de Lucía.
+
+## edabc325da · difícil · texto_largo
+*Test 056 (2026-12-22), ejercicio 22*
+
+> La Cooperativa Agraria de Castroviejo, fundado en 1993, organiza su actividad en cuatro áreas: Vino, Cereal, Aceite y Fruta. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los socios, y la edición de 2024 dedica un apartado extenso a explicar qué ha cambiado respecto a 2023. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2023, porque entonces se contabilizaba de otro modo.
+
+> En 2023, el área de Vino contaba con 100 trabajadores. El área de Cereal tenía la mitad de trabajadores que el área de Vino. El área de Aceite tenía el doble de trabajadores que el área de Vino. El área de Fruta tenía 30 trabajadores menos que el área de Vino. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2024, la plantilla evolucionó de forma desigual: el área de Vino redujo su plantilla un 20%; el área de Cereal mantuvo su plantilla; el área de Aceite redujo su plantilla un 10%; el área de Fruta aumentó su plantilla un 20%. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2024 fue de 16 millones de euros. Su reparto fue el siguiente: el área de Vino recibió un octavo, el área de Cereal recibió la mitad, el área de Aceite recibió una cuarta parte, y el resto se destinó al área de Fruta. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2024, medida en toneladas procesadas, el área de Vino alcanzó 320, el área de Cereal alcanzó 400, el área de Aceite alcanzó 1.980, el área de Fruta alcanzó 420. En conjunto, la actividad total de 2024 fue un 25% superior a la de 2023. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los trabajadores de nueva incorporación se ha retrasado, que el área de Cereal depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2026, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2024 más de 4 toneladas procesadas por cada profesional y contar con un presupuesto inferior a 4 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 1.200 socios encuestados: el 80% se declaró satisfecho con el servicio de la cooperativa y, de entre estos, el 25% lo valoró como «excelente». La junta que aprobó la memoria se celebró el jueves 8 de febrero de 2024; la auditoría externa comenzó 45 días después de la junta, y el informe de la auditoría se entregó 20 días después de su comienzo.
+
+¿Qué área registró más actividad por cada profesional en el año?
+
+- A) Vino
+- B) Aceite
+- C) Fruta
+- D) Cereal
+
+**Respuesta: B.** Actividad ÷ plantilla actual: Vino 320÷80 = 4; Cereal 400÷50 = 8; Aceite 1980÷180 = 11; Fruta 420÷84 = 5.
+
+## 9c22356577 · media · texto_largo
+*Test 056 (2026-12-22), ejercicio 23*
+
+*(Pregunta sobre el texto del grupo 17165876, más arriba.)*
+
+¿En qué fecha comenzó la auditoría externa?
+
+- A) 17 de marzo
+- B) 25 de marzo
+- C) 31 de marzo
+- D) 24 de marzo
+
+**Respuesta: D.** 8 de febrero + 45 días = 24 de marzo.
+
+## b923a36d87 · difícil · texto_largo
+*Test 056 (2026-12-22), ejercicio 24*
+
+*(Pregunta sobre el texto del grupo 17165876, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es FALSA según el texto?
+
+- A) La dirección prevé revisar el criterio de refuerzo en 2026, no antes.
+- B) Al terminar 2024, el área de Vino tenía más trabajadores que el área de Cereal.
+- C) El área de Vino tenía más trabajadores que el área de Aceite en 2023.
+- D) La dirección considera que las cifras de 2024 no se pueden comparar con las de antes de 2023.
+
+**Respuesta: C.** Las otras tres se comprueban con las cifras del texto; la falsa es: «El área de Vino tenía más trabajadores que el área de Aceite en 2023.»
+
+## dffd59558b · difícil · texto_largo
+*Test 056 (2026-12-22), ejercicio 25*
+
+*(Pregunta sobre el texto del grupo 17165876, más arriba.)*
+
+¿Qué área aumentó más su plantilla en número de personas (no en porcentaje) durante el año?
+
+- A) Fruta
+- B) Vino
+- C) Aceite
+- D) Cereal
+
+**Respuesta: A.** Diferencia de plantilla: Vino -20; Cereal +0; Aceite -20; Fruta +14. El mayor aumento es el de Fruta.
+
+## df39bcebee · media · texto_largo
+*Test 056 (2026-12-22), ejercicio 26*
+
+*(Pregunta sobre el texto del grupo 17165876, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es cierta según el texto?
+
+- A) Al terminar 2024, el área de Fruta tenía más trabajadores que el área de Aceite.
+- B) El área de Fruta tenía más trabajadores que el área de Aceite en 2023.
+- C) El área de Vino recibió más presupuesto que el área de Fruta.
+- D) El área de Aceite recibió más presupuesto que el área de Fruta.
+
+**Respuesta: D.** Comprobando con las cifras del texto, solo es cierta: «El área de Aceite recibió más presupuesto que el área de Fruta.»
+
+## 7cd151285f · difícil · texto_largo
+*Test 056 (2026-12-22), ejercicio 27*
+
+*(Pregunta sobre el texto del grupo 17165876, más arriba.)*
+
+¿Cuántas toneladas procesadas se registraron en total en 2023?
+
+- A) 2.340
+- B) 3.120
+- C) 2.496
+- D) 3.095
+
+**Respuesta: C.** El total de 2024 (3.120) es un 25% mayor que el anterior: 3.120 ÷ 1.25 = 2.496.
+
+## 60e604e2a4 · media · texto_largo
+*Test 056 (2026-12-22), ejercicio 28*
+
+*(Pregunta sobre el texto del grupo 17165876, más arriba.)*
+
+¿Cuántos trabajadores sumaban las cuatro áreas al terminar 2024?
+
+- A) 394
+- B) 414
+- C) 384
+- D) 420
+
+**Respuesta: A.** Suma de las plantillas actualizadas: 80 + 50 + 180 + 84 = 394.
+
+## 51c23d732f · fácil · texto_largo
+*Test 056 (2026-12-22), ejercicio 29*
+
+*(Pregunta sobre el texto del grupo 17165876, más arriba.)*
+
+Según el texto, ¿cuántos trabajadores tenía el área de Aceite en 2023?
+
+- A) 100
+- B) 210
+- C) 180
+- D) 200
+
+**Respuesta: D.** Aceite se define a partir de Vino (100): resulta 200.
+
+## 74c5e4d0b8 · media · texto_largo
+*Test 056 (2026-12-22), ejercicio 30*
+
+*(Pregunta sobre el texto del grupo 17165876, más arriba.)*
+
+¿Cuántos trabajadores tenía el área de Fruta al terminar 2024?
+
+- A) 84
+- B) 81
+- C) 70
+- D) 56
+
+**Respuesta: A.** En 2023 tenía 70 y su plantilla varió un +20%: 84.

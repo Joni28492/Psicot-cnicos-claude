@@ -1,6 +1,6 @@
 # Puzzles
 
-55 ejercicios · fácil: 10 · media: 40 · difícil: 5
+59 ejercicios · fácil: 11 · media: 43 · difícil: 5
 
 ## 187aa2ca42 · media · puzzle_hueco
 *Test 030 (2026-11-26), ejercicio 31*
@@ -496,3 +496,39 @@ Puzzle de 2×3. En el puzzle faltan 2 piezas. Coloca las 1 pieza suelta y elige 
 ![ejercicio](img/65fc1e7552.png)
 
 **Respuesta: C.** Coloca cada pieza suelta donde encaje (la 1 en la fila 2, columna 3). El hueco que queda es el de la fila 2, columna 1: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba entrante, la derecha saliente, abajo plano, la izquierda plano.
+
+## 5b988253d8 · media · puzzle_sueltas
+*Test 056 (2026-12-22), ejercicio 35*
+
+Puzzle de 3×3. En el puzzle faltan 2 piezas. Coloca las 1 pieza suelta y elige la pieza que falta por colocar.
+
+![ejercicio](img/5b988253d8.png)
+
+**Respuesta: C.** Coloca cada pieza suelta donde encaje (la 1 en la fila 2, columna 2). El hueco que queda es el de la fila 1, columna 3: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba plano, la derecha plano, abajo entrante, la izquierda entrante.
+
+## 73e204467d · media · puzzle_hueco
+*Test 056 (2026-12-22), ejercicio 37*
+
+Puzzle de 3×3. ¿Qué pieza completa el puzzle?
+
+![ejercicio](img/73e204467d.png)
+
+**Respuesta: C.** El hueco está en la fila 3, columna 2. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba entrante, la derecha entrante, abajo plano, la izquierda entrante.
+
+## b1ffd60b26 · fácil · puzzle_hueco
+*Test 056 (2026-12-22), ejercicio 41*
+
+Puzzle de 2×3. ¿Qué pieza completa el puzzle?
+
+![ejercicio](img/b1ffd60b26.png)
+
+**Respuesta: A.** El hueco está en la fila 1, columna 3. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba plano, la derecha plano, abajo saliente, la izquierda saliente.
+
+## 6f445cb09b · media · puzzle_sueltas
+*Test 056 (2026-12-22), ejercicio 44*
+
+Puzzle de 3×3. En el puzzle faltan 3 piezas. Coloca las 2 piezas sueltas y elige la pieza que falta por colocar.
+
+![ejercicio](img/6f445cb09b.png)
+
+**Respuesta: C.** Coloca cada pieza suelta donde encaje (la 1 en la fila 2, columna 1, la 2 en la fila 3, columna 1). El hueco que queda es el de la fila 2, columna 2: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba entrante, la derecha entrante, abajo saliente, la izquierda saliente.

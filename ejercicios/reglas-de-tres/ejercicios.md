@@ -1,6 +1,6 @@
 # Reglas de tres
 
-180 ejercicios · fácil: 57 · media: 82 · difícil: 41
+185 ejercicios · fácil: 58 · media: 85 · difícil: 42
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -2161,3 +2161,63 @@ Una impresora hace un trabajo en 15 min y otra en 10 min. ¿Cuánto tardan las d
 - D) 45
 
 **Respuesta: C.** Piezas por máquina y hora: 90 ÷ (5×6) = 3. Luego 4×3×3 = 36.
+
+## c3b89774db · media · compuesta
+*Test 056 (2026-12-22), ejercicio 2*
+
+5 máquinas fabrican 60 piezas en 3 horas. ¿Cuántas piezas fabrican 2 máquinas en 8 horas?
+
+- A) 64
+- B) 59
+- C) 24
+- D) 160
+
+**Respuesta: A.** Piezas por máquina y hora: 60 ÷ (5×3) = 4. Luego 2×8×4 = 64.
+
+## d7f5f28b6e · difícil · trabajo_conjunto
+*Test 056 (2026-12-22), ejercicio 4*
+
+Ana pinta una pared en 40 h y Luis en 10 h. ¿Cuánto tardan trabajando juntos?
+
+- A) 30 h
+- B) 8 h
+- C) 25 h
+- D) 50 h
+
+**Respuesta: B.** Suma lo que hace cada uno en una hora: 1/40 + 1/10 = 50/400 ⇒ tardan 400/50 = 8. Atajo: producto ÷ suma.
+
+## 7dfbca0986 · fácil · directa
+*Test 056 (2026-12-22), ejercicio 9*
+
+3 cuadernos cuestan 24 €. ¿Cuánto cuestan 11 cuadernos?
+
+- A) 32 €
+- B) 88 €
+- C) 89 €
+- D) 48 €
+
+**Respuesta: B.** Busca el valor de una unidad: 24 ÷ 3 = 8; luego ×11. No sumes la diferencia (8) al resultado.
+
+## f21793601d · media · inversa
+*Test 056 (2026-12-22), ejercicio 19*
+
+Un tren a 8 km/h tarda 24 h en llegar. ¿Cuántas horas tardará a 12 km/h?
+
+- A) 15 h
+- B) 16 h
+- C) 11 h
+- D) 36 h
+
+**Respuesta: B.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 24 = 192; 192 ÷ 12 = 16.
+
+## 019c951976 · media · inversa
+*Test 056 (2026-12-22), ejercicio 32*
+
+Con 8 cajeros se atiende la cola en 24 minutos. ¿Cuántos minutos con 6 cajeros?
+
+- A) 18 minutos
+- B) 31 minutos
+- C) 34 minutos
+- D) 32 minutos
+
+**Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 24 = 192; 192 ÷ 6 = 32.

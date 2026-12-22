@@ -1,6 +1,6 @@
 # Combinatoria
 
-181 ejercicios · fácil: 62 · media: 81 · difícil: 38
+185 ejercicios · fácil: 62 · media: 84 · difícil: 39
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2173,3 +2173,51 @@ Con 4 libros distintos se llenan 2 huecos de una estantería, uno por hueco. ¿D
 - D) 35
 
 **Respuesta: D.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.
+
+## 5bd539eff2 · media · permutaciones
+*Test 056 (2026-12-22), ejercicio 3*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden formar reordenando todas las letras de ANA?
+
+- A) 9
+- B) 3
+- C) 6
+- D) 1
+
+**Respuesta: B.** 3! dividido entre las repeticiones (A×2): 6 ÷ 2 = 3.
+
+## 9fc9a9bff5 · media · variaciones
+*Test 056 (2026-12-22), ejercicio 14*
+
+Hay 7 elementos distintos y 4 espacios en fila. Se coloca un elemento en cada espacio sin repetir ninguno. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 840
+- B) 5.040
+- C) 2.401
+- D) 35
+
+**Respuesta: A.** 7 elementos en 4 espacios sin repetir, importa el orden: 7×6×5×4 = 840 (empiezas con 7 opciones y cada espacio tiene una menos).
+
+## 0edbeb489d · media · combinaciones
+*Test 056 (2026-12-22), ejercicio 18*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 6 puntos de un círculo de 3 en 3?
+
+- A) 20
+- B) 216
+- C) 18
+- D) 120
+
+**Respuesta: A.** El orden no importa: 6×5×4 ÷ 3! = 120 ÷ 6 = 20.
+
+## e32fd7972c · difícil · permutaciones
+*Test 056 (2026-12-22), ejercicio 20*
+
+4 amigos se sientan en una fila de 4 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?
+
+- A) 6
+- B) 24
+- C) 4
+- D) 12
+
+**Respuesta: D.** Ana y Luis forman un bloque: 3 elementos → 3! = 6, y el bloque se puede dar la vuelta (×2): 12.

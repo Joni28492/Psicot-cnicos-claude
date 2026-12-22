@@ -1,6 +1,6 @@
 # Codificación
 
-138 ejercicios · fácil: 53 · media: 65 · difícil: 20
+143 ejercicios · fácil: 55 · media: 67 · difícil: 21
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1657,3 +1657,63 @@ En un código, OSO se escribe RVR. Con el mismo código, ¿cómo se escribe PAN?
 - D) SDQ
 
 **Respuesta: B.** Cada letra se desplaza +3 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 14c7d0cdb1 · media · digitos
+*Test 056 (2026-12-22), ejercicio 1*
+
+En un código, NGRI = 4196 y GDNF = 1748. Con el mismo código, ¿cómo se escribe IFDG?
+
+- A) 6871
+- B) 8671
+- C) 6872
+- D) 1786
+
+**Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: D=7, F=8, G=1, I=6, N=4, R=9.
+
+## 12afcdfa3d · fácil · cesar
+*Test 056 (2026-12-22), ejercicio 10*
+
+En un código, NORTE se escribe MÑQSD. Con el mismo código, ¿cómo se escribe PLATO?
+
+- A) PLATO
+- B) ÑJYRN
+- C) OKZSÑ
+- D) OKZSN
+
+**Respuesta: C.** Cada letra se desplaza -1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## c262e94874 · fácil · valor_palabra
+*Test 056 (2026-12-22), ejercicio 11*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra SOL?
+
+- A) 47
+- B) 48
+- C) 49
+- D) 46
+
+**Respuesta: B.** Posiciones: 20(S) + 16(O) + 12(L) = 48. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 936ba112db · difícil · renombrar
+*Test 056 (2026-12-22), ejercicio 12*
+
+Llamamos rojo al azul, verde al rojo y azul al verde. Con esos nombres, ¿de qué color es el cielo?
+
+- A) azul
+- B) rojo
+- C) verde
+- D) amarillo
+
+**Respuesta: B.** El cielo es azul de verdad, y a ese color ahora lo llamamos rojo.
+
+## 1ef06477e8 · media · espejo
+*Test 056 (2026-12-22), ejercicio 17*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe PINO?
+
+- A) KRNL
+- B) LNRK
+- C) KRML
+- D) LSÑM
+
+**Respuesta: A.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.

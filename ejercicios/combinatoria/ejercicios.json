@@ -4168,5 +4168,101 @@
   "truco": "El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "5bd539eff2",
+  "test": "psicotecnico_056_dificil.pdf",
+  "numero": 56,
+  "fecha": "2026-12-22",
+  "modo": "diario",
+  "n": 3,
+  "subtipo": "permutaciones",
+  "dificultad": "media",
+  "enunciado": "¿Cuántas palabras distintas, tengan sentido o no, se pueden formar reordenando todas las letras de ANA?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "9",
+   "3",
+   "6",
+   "1"
+  ],
+  "correcta": "B",
+  "truco": "3! dividido entre las repeticiones (A×2): 6 ÷ 2 = 3.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "9fc9a9bff5",
+  "test": "psicotecnico_056_dificil.pdf",
+  "numero": 56,
+  "fecha": "2026-12-22",
+  "modo": "diario",
+  "n": 14,
+  "subtipo": "variaciones",
+  "dificultad": "media",
+  "enunciado": "Hay 7 elementos distintos y 4 espacios en fila. Se coloca un elemento en cada espacio sin repetir ninguno. ¿De cuántas formas se pueden llenar los espacios?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "840",
+   "5.040",
+   "2.401",
+   "35"
+  ],
+  "correcta": "A",
+  "truco": "7 elementos en 4 espacios sin repetir, importa el orden: 7×6×5×4 = 840 (empiezas con 7 opciones y cada espacio tiene una menos).",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "0edbeb489d",
+  "test": "psicotecnico_056_dificil.pdf",
+  "numero": 56,
+  "fecha": "2026-12-22",
+  "modo": "diario",
+  "n": 18,
+  "subtipo": "combinaciones",
+  "dificultad": "media",
+  "enunciado": "¿Cuántos triángulos distintos se pueden dibujar uniendo 6 puntos de un círculo de 3 en 3?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "20",
+   "216",
+   "18",
+   "120"
+  ],
+  "correcta": "A",
+  "truco": "El orden no importa: 6×5×4 ÷ 3! = 120 ÷ 6 = 20.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "e32fd7972c",
+  "test": "psicotecnico_056_dificil.pdf",
+  "numero": 56,
+  "fecha": "2026-12-22",
+  "modo": "diario",
+  "n": 20,
+  "subtipo": "permutaciones",
+  "dificultad": "dificil",
+  "enunciado": "4 amigos se sientan en una fila de 4 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "6",
+   "24",
+   "4",
+   "12"
+  ],
+  "correcta": "D",
+  "truco": "Ana y Luis forman un bloque: 3 elementos → 3! = 6, y el bloque se puede dar la vuelta (×2): 12.",
+  "imagen": null,
+  "tiempo": 20
  }
 ]

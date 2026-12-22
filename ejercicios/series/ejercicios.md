@@ -1,6 +1,6 @@
 # Series
 
-213 ejercicios · fácil: 60 · media: 108 · difícil: 45
+221 ejercicios · fácil: 62 · media: 113 · difícil: 46
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -2983,3 +2983,115 @@
 - D) 128
 
 **Respuesta: B.** Son cuadrados: 3², 4², 5²… El siguiente es 8² = 64.
+
+## 75f767341f · difícil · num_operaciones
+*Test 056 (2026-12-22), ejercicio 6*
+
+¿Qué número continúa la serie?
+
+**4, 11, 32, 95, 284, ?**
+
+- A) 852
+- B) 1.702
+- C) 851
+- D) 473
+
+**Respuesta: C.** Cada término = anterior ×3 -1.
+
+## bd8effb5e3 · media · num_alternas
+*Test 056 (2026-12-22), ejercicio 7*
+
+¿Qué número continúa la serie?
+
+**13, 77, 15, 74, 17, 71, 19, ?**
+
+- A) 69
+- B) 21
+- C) 65
+- D) 68
+
+**Respuesta: D.** Dos series entrelazadas: lugares impares +2, lugares pares -3. Toca un lugar par: 71 -3 = 68.
+
+## 8b8c1b3972 · fácil · num_aritmetica
+*Test 056 (2026-12-22), ejercicio 8*
+
+¿Qué número continúa la serie?
+
+**15, 23, 31, 39, 47, ?**
+
+- A) 55
+- B) 45
+- C) 56
+- D) 54
+
+**Respuesta: A.** Suma constante: +8 en cada paso.
+
+## 797001b7e3 · media · num_fibonacci
+*Test 056 (2026-12-22), ejercicio 13*
+
+¿Qué número continúa la serie?
+
+**1, 6, 7, 13, 20, ?**
+
+- A) 30
+- B) 27
+- C) 33
+- D) 34
+
+**Respuesta: C.** Cada término es la suma de los dos anteriores.
+
+## 7d9903b360 · media · num_creciente
+*Test 056 (2026-12-22), ejercicio 15*
+
+¿Qué número continúa la serie?
+
+**7, 10, 14, 19, 25, ?**
+
+- A) 27
+- B) 30
+- C) 32
+- D) 31
+
+**Respuesta: C.** Las diferencias son 3, 4, 5, 6… y crecen 1 cada vez: la siguiente es +7.
+
+## 5333736794 · media · letras_creciente
+*Test 056 (2026-12-22), ejercicio 16*
+
+¿Qué letra continúa la serie?
+
+**Z, A, C, F, J, ?**
+
+- A) P
+- B) Ñ
+- C) M
+- D) Q
+
+**Respuesta: B.** Los saltos crecen: +1, +2, +3, +4… el siguiente es +5. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## cdd0cb4847 · media · num_creciente
+*Test 056 (2026-12-22), ejercicio 21*
+
+¿Qué número continúa la serie?
+
+**6, 9, 14, 21, 30, ?**
+
+- A) 39
+- B) 42
+- C) 41
+- D) 38
+
+**Respuesta: C.** Las diferencias son 3, 5, 7, 9… y crecen 2 cada vez: la siguiente es +11.
+
+## 0a1f5c8381 · fácil · num_cuadrados
+*Test 056 (2026-12-22), ejercicio 31*
+
+¿Qué número continúa la serie?
+
+**5, 10, 17, 26, 37, ?**
+
+- A) 60
+- B) 55
+- C) 50
+- D) 53
+
+**Respuesta: C.** Son cuadrados +1: 2², 3², 4²… El siguiente es 7² +1 = 50.
