@@ -1,6 +1,6 @@
 # Puzzles
 
-59 ejercicios · fácil: 11 · media: 43 · difícil: 5
+62 ejercicios · fácil: 12 · media: 44 · difícil: 6
 
 ## 187aa2ca42 · media · puzzle_hueco
 *Test 030 (2026-11-26), ejercicio 31*
@@ -532,3 +532,30 @@ Puzzle de 3×3. En el puzzle faltan 3 piezas. Coloca las 2 piezas sueltas y elig
 ![ejercicio](img/6f445cb09b.png)
 
 **Respuesta: C.** Coloca cada pieza suelta donde encaje (la 1 en la fila 2, columna 1, la 2 en la fila 3, columna 1). El hueco que queda es el de la fila 2, columna 2: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba entrante, la derecha entrante, abajo saliente, la izquierda saliente.
+
+## 8fd69206e5 · fácil · puzzle_hueco
+*Test 057 (2026-12-23), ejercicio 27*
+
+Puzzle de 2×3. ¿Qué pieza completa el puzzle?
+
+![ejercicio](img/8fd69206e5.png)
+
+**Respuesta: A.** El hueco está en la fila 1, columna 2. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba plano, la derecha entrante, abajo saliente, la izquierda saliente.
+
+## 70189fbe68 · media · puzzle_hueco
+*Test 057 (2026-12-23), ejercicio 30*
+
+Puzzle de 3×3. ¿Qué pieza completa el puzzle?
+
+![ejercicio](img/70189fbe68.png)
+
+**Respuesta: B.** El hueco está en la fila 1, columna 1. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba plano, la derecha saliente, abajo saliente, la izquierda plano.
+
+## 8b2837048b · difícil · puzzle_sueltas
+*Test 057 (2026-12-23), ejercicio 31*
+
+Puzzle de 4×4. En el puzzle faltan 3 piezas. Coloca las 2 piezas sueltas y elige la pieza que falta por colocar.
+
+![ejercicio](img/8b2837048b.png)
+
+**Respuesta: A.** Coloca cada pieza suelta donde encaje (la 1 en la fila 4, columna 3, la 2 en la fila 2, columna 4). El hueco que queda es el de la fila 3, columna 3: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba saliente, la derecha saliente, abajo entrante, la izquierda saliente.

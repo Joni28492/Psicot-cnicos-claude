@@ -1,6 +1,6 @@
 # Porcentajes
 
-191 ejercicios · fácil: 54 · media: 114 · difícil: 23
+196 ejercicios · fácil: 54 · media: 118 · difícil: 24
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2293,3 +2293,63 @@ Un precio baja un 40% y después sube un 40%. ¿Cuál es el efecto total?
 - D) 23
 
 **Respuesta: B.** 25% = 1/4. 72 ÷ 4 × 1 = 18.
+
+## 46fe7fea46 · media · sube_y_baja
+*Test 057 (2026-12-23), ejercicio 1*
+
+Un precio sube un 25% y después baja un 25%. ¿Cuál es el efecto total?
+
+- A) Se queda igual
+- B) Sube un 6,25%
+- C) Baja un 25%
+- D) Baja un 6,25%
+
+**Respuesta: D.** Los porcentajes no se compensan: (1+1/4)·(1−1/4) = 1 − 1/16 ⇒ pierde 6,25%.
+
+## 52b711a808 · media · variacion
+*Test 057 (2026-12-23), ejercicio 2*
+
+Un valor pasa de 16 a 8. ¿En qué porcentaje disminuye?
+
+- A) 60%
+- B) 100%
+- C) 25%
+- D) 50%
+
+**Respuesta: D.** Diferencia 8 sobre el valor de partida (16): 1/2 = 50%. Siempre se divide entre el valor inicial.
+
+## f6ffa66dce · difícil · porcentaje_de_porcentaje
+*Test 057 (2026-12-23), ejercicio 9*
+
+En una clase de 200 alumnos, el 25% son chicas y de ellas el 50% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 50
+- B) 150
+- C) 22
+- D) 25
+
+**Respuesta: D.** 1/4 de 200 = 50; 1/2 de eso = 25. Se multiplican las fracciones, no se suman.
+
+## 0e09726e98 · media · descuentos
+*Test 057 (2026-12-23), ejercicio 14*
+
+Una chaqueta de 200 € tiene un 20% de descuento y, sobre el nuevo precio, otro 10%. ¿Cuánto cuesta?
+
+- A) 144 €
+- B) 140 €
+- C) 148 €
+- D) 160 €
+
+**Respuesta: A.** No se suman (30%): se multiplican 80% × 90% = 72% del precio ⇒ 144 €.
+
+## 57fd583f9b · media · sube_y_baja
+*Test 057 (2026-12-23), ejercicio 22*
+
+Un precio baja un 10% y después sube un 10%. ¿Cuál es el efecto total?
+
+- A) Se queda igual
+- B) Baja un 1%
+- C) Baja un 10%
+- D) Sube un 1%
+
+**Respuesta: B.** Los porcentajes no se compensan: (1+1/10)·(1−1/10) = 1 − 1/100 ⇒ pierde 1%.

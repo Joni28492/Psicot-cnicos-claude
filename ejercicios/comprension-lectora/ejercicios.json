@@ -2290,5 +2290,33 @@
   "truco": "En 2023 tenía 70 y su plantilla varió un +20%: 84.",
   "imagen": null,
   "tiempo": 75
+ },
+ {
+  "id": "3c6d5b8001",
+  "test": "psicotecnico_057_media.pdf",
+  "numero": 57,
+  "fecha": "2026-12-23",
+  "modo": "diario",
+  "n": 11,
+  "subtipo": "orden",
+  "dificultad": "media",
+  "enunciado": "¿Quién ocupó la tercera posición?",
+  "texto": [
+   "En la carrera popular del barrio participaron cinco amigos, y la organización anotó el orden en que cruzó cada uno la línea de meta. Se trata de Ana, Elena, Iván, Lucía y Luis.",
+   "Elena llegó justo antes de Lucía. Iván llegó justo antes de Elena.",
+   "Luis llegó justo antes de Ana. Iván llegó justo después de Ana. Nadie abandonó y no hubo ningún empate."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "Ana",
+   "Luis",
+   "Lucía",
+   "Iván"
+  ],
+  "correcta": "D",
+  "truco": "Encadena las pistas hasta ordenar a todos: Luis → Ana → Iván → Elena → Lucía. La tercera posición es la de Iván.",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

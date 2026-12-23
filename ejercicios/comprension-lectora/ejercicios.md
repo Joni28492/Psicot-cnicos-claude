@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-89 ejercicios · fácil: 12 · media: 31 · difícil: 46
+90 ejercicios · fácil: 12 · media: 32 · difícil: 46
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1443,3 +1443,21 @@ Según el texto, ¿cuántos trabajadores tenía el área de Aceite en 2023?
 - D) 56
 
 **Respuesta: A.** En 2023 tenía 70 y su plantilla varió un +20%: 84.
+
+## 3c6d5b8001 · media · orden
+*Test 057 (2026-12-23), ejercicio 11*
+
+> En la carrera popular del barrio participaron cinco amigos, y la organización anotó el orden en que cruzó cada uno la línea de meta. Se trata de Ana, Elena, Iván, Lucía y Luis.
+
+> Elena llegó justo antes de Lucía. Iván llegó justo antes de Elena.
+
+> Luis llegó justo antes de Ana. Iván llegó justo después de Ana. Nadie abandonó y no hubo ningún empate.
+
+¿Quién ocupó la tercera posición?
+
+- A) Ana
+- B) Luis
+- C) Lucía
+- D) Iván
+
+**Respuesta: D.** Encadena las pistas hasta ordenar a todos: Luis → Ana → Iván → Elena → Lucía. La tercera posición es la de Iván.

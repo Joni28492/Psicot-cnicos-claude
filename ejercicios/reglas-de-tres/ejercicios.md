@@ -1,6 +1,6 @@
 # Reglas de tres
 
-185 ejercicios · fácil: 58 · media: 85 · difícil: 42
+190 ejercicios · fácil: 59 · media: 88 · difícil: 43
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -2221,3 +2221,63 @@ Con 8 cajeros se atiende la cola en 24 minutos. ¿Cuántos minutos con 6 cajeros
 - D) 32 minutos
 
 **Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 24 = 192; 192 ÷ 6 = 32.
+
+## 6cd8da14db · media · compuesta
+*Test 057 (2026-12-23), ejercicio 6*
+
+2 máquinas fabrican 72 piezas en 4 horas. ¿Cuántas piezas fabrican 3 máquinas en 5 horas?
+
+- A) 90
+- B) 135
+- C) 140
+- D) 108
+
+**Respuesta: B.** Piezas por máquina y hora: 72 ÷ (2×4) = 9. Luego 3×5×9 = 135.
+
+## bb9beeb17d · media · inversa
+*Test 057 (2026-12-23), ejercicio 8*
+
+Con 5 cajeros se atiende la cola en 12 minutos. ¿Cuántos minutos con 30 cajeros?
+
+- A) 1 minutos
+- B) 5 minutos
+- C) 2 minutos
+- D) 72 minutos
+
+**Respuesta: C.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 5 × 12 = 60; 60 ÷ 30 = 2.
+
+## 422cbce87c · media · inversa
+*Test 057 (2026-12-23), ejercicio 17*
+
+Un tren a 6 km/h tarda 15 h en llegar. ¿Cuántas horas tardará a 2 km/h?
+
+- A) 5 h
+- B) 40 h
+- C) 48 h
+- D) 45 h
+
+**Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 6 × 15 = 90; 90 ÷ 2 = 45.
+
+## 42c2a51136 · fácil · directa
+*Test 057 (2026-12-23), ejercicio 18*
+
+2 kg de naranjas cuestan 4 €. ¿Cuánto cuestan 3 kg?
+
+- A) 8 €
+- B) 6 €
+- C) 7 €
+- D) 5 €
+
+**Respuesta: B.** Busca el valor de una unidad: 4 ÷ 2 = 2; luego ×3. No sumes la diferencia (1) al resultado.
+
+## 8922b51969 · difícil · trabajo_conjunto
+*Test 057 (2026-12-23), ejercicio 20*
+
+Un grifo llena un depósito en 6 h y otro en 12 h. ¿Cuánto tardan abriendo los dos a la vez?
+
+- A) 6 h
+- B) 9 h
+- C) 4 h
+- D) 18 h
+
+**Respuesta: C.** Suma lo que hace cada uno en una hora: 1/6 + 1/12 = 18/72 ⇒ tardan 72/18 = 4. Atajo: producto ÷ suma.

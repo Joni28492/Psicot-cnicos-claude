@@ -1,6 +1,6 @@
 # Codificación
 
-143 ejercicios · fácil: 55 · media: 67 · difícil: 21
+148 ejercicios · fácil: 58 · media: 69 · difícil: 21
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1717,3 +1717,63 @@ Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…
 - D) LSÑM
 
 **Respuesta: A.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## 7a870f19c7 · fácil · cesar
+*Test 057 (2026-12-23), ejercicio 12*
+
+En un código, MESA se escribe LDRZ. Con el mismo código, ¿cómo se escribe FLOR?
+
+- A) FLOR
+- B) DJNP
+- C) EKNQ
+- D) EKÑQ
+
+**Respuesta: D.** Cada letra se desplaza -1 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 60383a44c5 · fácil · cesar
+*Test 057 (2026-12-23), ejercicio 13*
+
+En un código, NUBE se escribe OWDG. Con el mismo código, ¿cómo se escribe ROMA?
+
+- A) TQOC
+- B) SPNB
+- C) TQÑC
+- D) UROD
+
+**Respuesta: C.** Cada letra se desplaza +2 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 647ddb4f93 · media · vocales
+*Test 057 (2026-12-23), ejercicio 15*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe CAMINO?
+
+- A) 4N3M1C
+- B) C5M3N2
+- C) C1M3N4
+- D) 134
+
+**Respuesta: C.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 10ec0bcdd4 · fácil · valor_palabra
+*Test 057 (2026-12-23), ejercicio 19*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra MESA?
+
+- A) 39
+- B) 42
+- C) 40
+- D) 38
+
+**Respuesta: A.** Posiciones: 13(M) + 5(E) + 20(S) + 1(A) = 39. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 6ad7dcdbbe · media · digitos
+*Test 057 (2026-12-23), ejercicio 23*
+
+En un código, TRGO = 4725 y CTER = 8417. Con el mismo código, ¿cómo se escribe GCER?
+
+- A) 2817
+- B) 8217
+- C) 7182
+- D) 2818
+
+**Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: C=8, E=1, G=2, O=5, R=7, T=4.

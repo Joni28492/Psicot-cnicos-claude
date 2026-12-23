@@ -1414,5 +1414,77 @@
   "truco": "Coloca cada pieza suelta donde encaje (la 1 en la fila 2, columna 1, la 2 en la fila 3, columna 1). El hueco que queda es el de la fila 2, columna 2: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba entrante, la derecha entrante, abajo saliente, la izquierda saliente.",
   "imagen": "img/6f445cb09b.png",
   "tiempo": 40
+ },
+ {
+  "id": "8fd69206e5",
+  "test": "psicotecnico_057_media.pdf",
+  "numero": 57,
+  "fecha": "2026-12-23",
+  "modo": "diario",
+  "n": 27,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "facil",
+  "enunciado": "Puzzle de 2×3. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "El hueco está en la fila 1, columna 2. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba plano, la derecha entrante, abajo saliente, la izquierda saliente.",
+  "imagen": "img/8fd69206e5.png",
+  "tiempo": 40
+ },
+ {
+  "id": "70189fbe68",
+  "test": "psicotecnico_057_media.pdf",
+  "numero": 57,
+  "fecha": "2026-12-23",
+  "modo": "diario",
+  "n": 30,
+  "subtipo": "puzzle_hueco",
+  "dificultad": "media",
+  "enunciado": "Puzzle de 3×3. ¿Qué pieza completa el puzzle?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "El hueco está en la fila 1, columna 1. Cada borde de la pieza debe ser el opuesto al de la vecina (saliente con entrante) y los del marco son planos: arriba plano, la derecha saliente, abajo saliente, la izquierda plano.",
+  "imagen": "img/70189fbe68.png",
+  "tiempo": 40
+ },
+ {
+  "id": "8b2837048b",
+  "test": "psicotecnico_057_media.pdf",
+  "numero": 57,
+  "fecha": "2026-12-23",
+  "modo": "diario",
+  "n": 31,
+  "subtipo": "puzzle_sueltas",
+  "dificultad": "dificil",
+  "enunciado": "Puzzle de 4×4. En el puzzle faltan 3 piezas. Coloca las 2 piezas sueltas y elige la pieza que falta por colocar.",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Coloca cada pieza suelta donde encaje (la 1 en la fila 4, columna 3, la 2 en la fila 2, columna 4). El hueco que queda es el de la fila 3, columna 3: cada borde debe ser el opuesto al de su vecina (saliente con entrante) y los bordes del marco son planos. Pieza que falta: arriba saliente, la derecha saliente, abajo entrante, la izquierda saliente.",
+  "imagen": "img/8b2837048b.png",
+  "tiempo": 40
  }
 ]

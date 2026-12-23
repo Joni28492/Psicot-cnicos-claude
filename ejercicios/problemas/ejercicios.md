@@ -1,6 +1,6 @@
 # Problemas
 
-240 ejercicios · fácil: 82 · media: 110 · difícil: 48
+247 ejercicios · fácil: 84 · media: 112 · difícil: 51
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2881,3 +2881,87 @@ Si 5x + 3 = 2x + 18, ¿cuánto vale x?
 - D) 5
 
 **Respuesta: D.** Pasa las x a un lado: 3x = 15 ⇒ x = 5.
+
+## 054ed4e5d6 · fácil · cabezas_patas
+*Test 057 (2026-12-23), ejercicio 3*
+
+En una granja hay gallinas y conejos. En total hay 8 cabezas y 22 patas. ¿Cuántos conejos hay?
+
+- A) 7
+- B) 3
+- C) 5
+- D) 6
+
+**Respuesta: B.** Supón que todos son del tipo menor (2): 8×2 = 16. Sobran 6, y cada cambio añade 2. 6 ÷ 2 = 3 conejos.
+
+## f9ffba4788 · difícil · edades
+*Test 057 (2026-12-23), ejercicio 4*
+
+Ahora una madre tiene 4 veces la edad de su hija. Dentro de 2 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 2
+- B) 16
+- C) 6
+- D) 4
+
+**Respuesta: D.** Con x = edad de la hija: 4x + 2 = 3(x + 2) ⇒ x = 4 ⇒ x = 4. Comprobación: madre 16, dentro de 2 años 18 = 3×6.
+
+## 0c56ddd87e · media · combinatoria
+*Test 057 (2026-12-23), ejercicio 5*
+
+¿Cuántos números de tres cifras distintas se pueden formar con los dígitos 1, 2, 3, 4 y 5?
+
+- A) 60
+- B) 120
+- C) 15
+- D) 125
+
+**Respuesta: A.** 5 opciones para la primera cifra, 4 para la segunda y 3 para la tercera: 5×4×3 = 60.
+
+## 6ea9fa5865 · media · veces
+*Test 057 (2026-12-23), ejercicio 7*
+
+Un padre tiene 5 veces los años de su hijo y entre los dos suman 72. ¿Cuántos años tiene el padre?
+
+- A) 36
+- B) 60
+- C) 12
+- D) 67
+
+**Respuesta: B.** El total son 5+1 = 6 partes iguales: 72 ÷ 6 = 12 (hijo). Padre: 5×12 = 60.
+
+## 42924b9ccd · fácil · mas_que
+*Test 057 (2026-12-23), ejercicio 10*
+
+Juan tiene 6 libros más que Sara, y entre los dos suman 40. ¿Cuántos tiene Sara?
+
+- A) 14
+- B) 20
+- C) 17
+- D) 34
+
+**Respuesta: C.** Quita la diferencia al total: 40 − 6 = 34, a medias = 17 (el menor). El mayor es 17 + 6 = 23.
+
+## 2470408766 · difícil · edades
+*Test 057 (2026-12-23), ejercicio 16*
+
+Ahora una madre tiene 4 veces la edad de su hija. Dentro de 11 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 22
+- B) 11
+- C) 88
+- D) 33
+
+**Respuesta: A.** Con x = edad de la hija: 4x + 11 = 3(x + 11) ⇒ x = 22 ⇒ x = 22. Comprobación: madre 88, dentro de 11 años 99 = 3×33.
+
+## ab778d7272 · difícil · edades
+*Test 057 (2026-12-23), ejercicio 21*
+
+Ahora una madre tiene 3 veces la edad de su hija. Dentro de 6 años tendrá 2 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 5
+- B) 6
+- C) 12
+- D) 18
+
+**Respuesta: B.** Con x = edad de la hija: 3x + 6 = 2(x + 6) ⇒ x = 6 ⇒ x = 6. Comprobación: madre 18, dentro de 6 años 24 = 2×12.
