@@ -4536,5 +4536,101 @@
   "truco": "Los porcentajes no se compensan: (1+1/10)·(1−1/10) = 1 − 1/100 ⇒ pierde 1%.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "d022530598",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 7,
+  "subtipo": "porcentaje_inverso",
+  "dificultad": "media",
+  "enunciado": "El 70% de un número es 133. ¿Cuál es el número?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "190",
+   "57",
+   "532",
+   "266"
+  ],
+  "correcta": "A",
+  "truco": "70% = 7/10: 133 son 7 partes de 10. Una parte = 19; el total = 190.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "44aa0579b9",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 10,
+  "subtipo": "porcentaje_de_porcentaje",
+  "dificultad": "dificil",
+  "enunciado": "En una clase de 100 alumnos, el 40% son chicas y de ellas el 50% lleva gafas. ¿Cuántas chicas llevan gafas?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "90",
+   "19",
+   "20",
+   "40"
+  ],
+  "correcta": "C",
+  "truco": "2/5 de 100 = 40; 1/2 de eso = 20. Se multiplican las fracciones, no se suman.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "20b4d697fb",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 19,
+  "subtipo": "porcentaje_de",
+  "dificultad": "facil",
+  "enunciado": "¿Cuánto es el 5% de 200?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "9",
+   "7",
+   "190",
+   "10"
+  ],
+  "correcta": "D",
+  "truco": "5% = 1/20. 200 ÷ 20 × 1 = 10.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "c6802f60d0",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 27,
+  "subtipo": "porcentaje_de_porcentaje",
+  "dificultad": "dificil",
+  "enunciado": "En una clase de 40 alumnos, el 25% son chicas y de ellas el 40% lleva gafas. ¿Cuántas chicas llevan gafas?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "10",
+   "4",
+   "26",
+   "14"
+  ],
+  "correcta": "B",
+  "truco": "1/4 de 40 = 10; 2/5 de eso = 4. Se multiplican las fracciones, no se suman.",
+  "imagen": null,
+  "tiempo": 20
  }
 ]

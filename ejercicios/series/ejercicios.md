@@ -1,6 +1,6 @@
 # Series
 
-221 ejercicios · fácil: 62 · media: 113 · difícil: 46
+229 ejercicios · fácil: 65 · media: 115 · difícil: 49
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -3095,3 +3095,115 @@
 - D) 53
 
 **Respuesta: C.** Son cuadrados +1: 2², 3², 4²… El siguiente es 7² +1 = 50.
+
+## 01ee52976d · difícil · num_operaciones
+*Test 058 (2026-12-24), ejercicio 2*
+
+¿Qué número continúa la serie?
+
+**4, 6, 10, 18, 34, ?**
+
+- A) 61
+- B) 68
+- C) 50
+- D) 66
+
+**Respuesta: D.** Cada término = anterior ×2 -2.
+
+## f65385972d · fácil · letras_salto
+*Test 058 (2026-12-24), ejercicio 4*
+
+¿Qué letra continúa la serie?
+
+**J, L, N, O, Q, ?**
+
+- A) S
+- B) U
+- C) Q
+- D) R
+
+**Respuesta: A.** Cada letra avanza 2 posiciones. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 4bfaec64ac · media · letra_numero
+*Test 058 (2026-12-24), ejercicio 5*
+
+¿Qué término continúa la serie?
+
+**D1, F3, H5, J7, L9, ?**
+
+- A) N11
+- B) Ñ11
+- C) N12
+- D) L11
+
+**Respuesta: A.** Dos reglas independientes: las letras avanzan 2 y los números hacen +2.
+
+## bc9592795d · difícil · num_operaciones
+*Test 058 (2026-12-24), ejercicio 18*
+
+¿Qué número continúa la serie?
+
+**5, 8, 14, 26, 50, ?**
+
+- A) 100
+- B) 101
+- C) 74
+- D) 98
+
+**Respuesta: D.** Cada término = anterior ×2 -2.
+
+## 18de677f6e · media · num_fibonacci
+*Test 058 (2026-12-24), ejercicio 20*
+
+¿Qué número continúa la serie?
+
+**4, 3, 7, 10, 17, ?**
+
+- A) 27
+- B) 30
+- C) 24
+- D) 28
+
+**Respuesta: A.** Cada término es la suma de los dos anteriores.
+
+## 1c4398d20f · difícil · num_primos_o_triangulares
+*Test 058 (2026-12-24), ejercicio 21*
+
+¿Qué número continúa la serie?
+
+**3, 6, 10, 15, 21, ?**
+
+- A) 28
+- B) 23
+- C) 56
+- D) 27
+
+**Respuesta: A.** Números triangulares: se suma 1 más cada vez a la diferencia anterior (n·(n+1)/2).
+
+## e609388877 · fácil · letras_salto
+*Test 058 (2026-12-24), ejercicio 22*
+
+¿Qué letra continúa la serie?
+
+**U, S, Q, O, N, ?**
+
+- A) Ñ
+- B) M
+- C) J
+- D) L
+
+**Respuesta: D.** Cada letra retrocede 2 posiciones.
+
+## 9ef91a887f · fácil · num_cuadrados
+*Test 058 (2026-12-24), ejercicio 28*
+
+¿Qué número continúa la serie?
+
+**2, 5, 10, 17, 26, ?**
+
+- A) 37
+- B) 36
+- C) 35
+- D) 74
+
+**Respuesta: A.** Son cuadrados +1: 1², 2², 3²… El siguiente es 6² +1 = 37.

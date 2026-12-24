@@ -1,6 +1,6 @@
 # Problemas
 
-247 ejercicios · fácil: 84 · media: 112 · difícil: 51
+255 ejercicios · fácil: 86 · media: 116 · difícil: 53
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -2965,3 +2965,99 @@ Ahora una madre tiene 3 veces la edad de su hija. Dentro de 6 años tendrá 2 ve
 - D) 18
 
 **Respuesta: B.** Con x = edad de la hija: 3x + 6 = 2(x + 6) ⇒ x = 6 ⇒ x = 6. Comprobación: madre 18, dentro de 6 años 24 = 2×12.
+
+## 3867eb5b32 · difícil · edades
+*Test 058 (2026-12-24), ejercicio 6*
+
+Ahora una madre tiene 6 veces la edad de su hija. Dentro de 3 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 3
+- B) 12
+- C) 2
+- D) 5
+
+**Respuesta: C.** Con x = edad de la hija: 6x + 3 = 3(x + 3) ⇒ 3x = 6 ⇒ x = 2. Comprobación: madre 12, dentro de 3 años 15 = 3×5.
+
+## 241bc0fc9d · media · ecuacion
+*Test 058 (2026-12-24), ejercicio 8*
+
+La suma de tres números consecutivos es 39. ¿Cuál es el mayor?
+
+- A) 16
+- B) 15
+- C) 14
+- D) 12
+
+**Respuesta: C.** El de en medio es la media: 39 ÷ 3 = 13. El mayor es 14.
+
+## 9e47e8f20d · media · combinatoria
+*Test 058 (2026-12-24), ejercicio 11*
+
+De un grupo de 5 personas hay que elegir 3 para formar una comisión (sin cargos distintos). ¿Cuántas comisiones posibles hay?
+
+- A) 10
+- B) 60
+- C) 8
+- D) 15
+
+**Respuesta: A.** Combinaciones: 5!/(3!·2!) = 10. Si importara el orden serían 60.
+
+## 1a8fe5a26f · difícil · encuentro
+*Test 058 (2026-12-24), ejercicio 12*
+
+Dos trenes salen a la vez de dos ciudades separadas 300 km y avanzan el uno hacia el otro a 40 y 20 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 5 h
+- B) 10 h
+- C) 15 h
+- D) 7 h
+
+**Respuesta: A.** Se acercan a 40+20 = 60 km/h: 300 ÷ 60 = 5 h.
+
+## 9ab94fb8ec · fácil · cabezas_patas
+*Test 058 (2026-12-24), ejercicio 13*
+
+En una granja hay patos y vacas. En total hay 20 cabezas y 50 patas. ¿Cuántos patos hay?
+
+- A) 5
+- B) 15
+- C) 25
+- D) 18
+
+**Respuesta: B.** Supón que todos son del tipo menor (4): 20×4 = 80. Sobran -30, y cada cambio añade -2. -30 ÷ -2 = 15 patos.
+
+## 4a03f6dc71 · media · ecuacion
+*Test 058 (2026-12-24), ejercicio 16*
+
+Si 5x + 9 = 2x + 24, ¿cuánto vale x?
+
+- A) 8
+- B) 7
+- C) 10
+- D) 5
+
+**Respuesta: D.** Pasa las x a un lado: 3x = 15 ⇒ x = 5.
+
+## 1b84195200 · media · veces
+*Test 058 (2026-12-24), ejercicio 24*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 18. ¿Cuántos años tiene el padre?
+
+- A) 9
+- B) 16
+- C) 12
+- D) 6
+
+**Respuesta: C.** El total son 2+1 = 3 partes iguales: 18 ÷ 3 = 6 (hijo). Padre: 2×6 = 12.
+
+## 6cf60f4d96 · fácil · mas_que
+*Test 058 (2026-12-24), ejercicio 25*
+
+Ana tiene 6 euros más que Luis, y entre los dos suman 46. ¿Cuántos tiene Luis?
+
+- A) 20
+- B) 40
+- C) 23
+- D) 17
+
+**Respuesta: A.** Quita la diferencia al total: 46 − 6 = 40, a medias = 20 (el menor). El mayor es 20 + 6 = 26.

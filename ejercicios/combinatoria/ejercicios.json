@@ -4264,5 +4264,101 @@
   "truco": "Ana y Luis forman un bloque: 3 elementos → 3! = 6, y el bloque se puede dar la vuelta (×2): 12.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "ed68f12ab8",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 1,
+  "subtipo": "combinaciones",
+  "dificultad": "dificil",
+  "enunciado": "De 8 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos hay?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "4.096",
+   "1.680",
+   "70",
+   "32"
+  ],
+  "correcta": "C",
+  "truco": "El orden no importa: 8×7×6×5 ÷ 4! = 1.680 ÷ 24 = 70.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "bb51503762",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 3,
+  "subtipo": "combinaciones",
+  "dificultad": "facil",
+  "enunciado": "En una reunión hay 6 personas y todas se saludan con un apretón de manos. ¿Cuántos apretones hay?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "12",
+   "36",
+   "15",
+   "30"
+  ],
+  "correcta": "C",
+  "truco": "El orden no importa: 6×5 ÷ 2! = 30 ÷ 2 = 15. (atajo: 6×5/2)",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "eff7095052",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 14,
+  "subtipo": "permutaciones",
+  "dificultad": "facil",
+  "enunciado": "¿De cuántas formas se pueden aparcar 6 coches distintos en 6 plazas contiguas?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "120",
+   "360",
+   "36",
+   "720"
+  ],
+  "correcta": "D",
+  "truco": "Se usan todos y el orden importa: 6! = 6×5×4×3×2×1 = 720.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "20bf65155c",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 17,
+  "subtipo": "variaciones",
+  "dificultad": "media",
+  "enunciado": "Un club tiene 6 socios y hay que elegir presidente, secretario y tesorero entre ellos, sin que nadie ocupe dos cargos. ¿De cuántas formas?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "216",
+   "120",
+   "720",
+   "20"
+  ],
+  "correcta": "B",
+  "truco": "6 elementos en 3 espacios sin repetir, importa el orden: 6×5×4 = 120 (empiezas con 6 opciones y cada espacio tiene una menos).",
+  "imagen": null,
+  "tiempo": 20
  }
 ]

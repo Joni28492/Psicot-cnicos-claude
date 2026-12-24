@@ -1,6 +1,6 @@
 # Combinatoria
 
-185 ejercicios · fácil: 62 · media: 84 · difícil: 39
+189 ejercicios · fácil: 64 · media: 85 · difícil: 40
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2221,3 +2221,51 @@ Hay 7 elementos distintos y 4 espacios en fila. Se coloca un elemento en cada es
 - D) 12
 
 **Respuesta: D.** Ana y Luis forman un bloque: 3 elementos → 3! = 6, y el bloque se puede dar la vuelta (×2): 12.
+
+## ed68f12ab8 · difícil · combinaciones
+*Test 058 (2026-12-24), ejercicio 1*
+
+De 8 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos hay?
+
+- A) 4.096
+- B) 1.680
+- C) 70
+- D) 32
+
+**Respuesta: C.** El orden no importa: 8×7×6×5 ÷ 4! = 1.680 ÷ 24 = 70.
+
+## bb51503762 · fácil · combinaciones
+*Test 058 (2026-12-24), ejercicio 3*
+
+En una reunión hay 6 personas y todas se saludan con un apretón de manos. ¿Cuántos apretones hay?
+
+- A) 12
+- B) 36
+- C) 15
+- D) 30
+
+**Respuesta: C.** El orden no importa: 6×5 ÷ 2! = 30 ÷ 2 = 15. (atajo: 6×5/2)
+
+## eff7095052 · fácil · permutaciones
+*Test 058 (2026-12-24), ejercicio 14*
+
+¿De cuántas formas se pueden aparcar 6 coches distintos en 6 plazas contiguas?
+
+- A) 120
+- B) 360
+- C) 36
+- D) 720
+
+**Respuesta: D.** Se usan todos y el orden importa: 6! = 6×5×4×3×2×1 = 720.
+
+## 20bf65155c · media · variaciones
+*Test 058 (2026-12-24), ejercicio 17*
+
+Un club tiene 6 socios y hay que elegir presidente, secretario y tesorero entre ellos, sin que nadie ocupe dos cargos. ¿De cuántas formas?
+
+- A) 216
+- B) 120
+- C) 720
+- D) 20
+
+**Respuesta: B.** 6 elementos en 3 espacios sin repetir, importa el orden: 6×5×4 = 120 (empiezas con 6 opciones y cada espacio tiene una menos).

@@ -1,6 +1,6 @@
 # Porcentajes
 
-196 ejercicios · fácil: 54 · media: 118 · difícil: 24
+200 ejercicios · fácil: 55 · media: 119 · difícil: 26
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2353,3 +2353,51 @@ Un precio baja un 10% y después sube un 10%. ¿Cuál es el efecto total?
 - D) Sube un 1%
 
 **Respuesta: B.** Los porcentajes no se compensan: (1+1/10)·(1−1/10) = 1 − 1/100 ⇒ pierde 1%.
+
+## d022530598 · media · porcentaje_inverso
+*Test 058 (2026-12-24), ejercicio 7*
+
+El 70% de un número es 133. ¿Cuál es el número?
+
+- A) 190
+- B) 57
+- C) 532
+- D) 266
+
+**Respuesta: A.** 70% = 7/10: 133 son 7 partes de 10. Una parte = 19; el total = 190.
+
+## 44aa0579b9 · difícil · porcentaje_de_porcentaje
+*Test 058 (2026-12-24), ejercicio 10*
+
+En una clase de 100 alumnos, el 40% son chicas y de ellas el 50% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 90
+- B) 19
+- C) 20
+- D) 40
+
+**Respuesta: C.** 2/5 de 100 = 40; 1/2 de eso = 20. Se multiplican las fracciones, no se suman.
+
+## 20b4d697fb · fácil · porcentaje_de
+*Test 058 (2026-12-24), ejercicio 19*
+
+¿Cuánto es el 5% de 200?
+
+- A) 9
+- B) 7
+- C) 190
+- D) 10
+
+**Respuesta: D.** 5% = 1/20. 200 ÷ 20 × 1 = 10.
+
+## c6802f60d0 · difícil · porcentaje_de_porcentaje
+*Test 058 (2026-12-24), ejercicio 27*
+
+En una clase de 40 alumnos, el 25% son chicas y de ellas el 40% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 10
+- B) 4
+- C) 26
+- D) 14
+
+**Respuesta: B.** 1/4 de 40 = 10; 2/5 de eso = 4. Se multiplican las fracciones, no se suman.

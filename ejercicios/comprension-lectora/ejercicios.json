@@ -2318,5 +2318,61 @@
   "truco": "Encadena las pistas hasta ordenar a todos: Luis → Ana → Iván → Elena → Lucía. La tercera posición es la de Iván.",
   "imagen": null,
   "tiempo": 60
+ },
+ {
+  "id": "8a47a3dd3f",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 15,
+  "subtipo": "cifras",
+  "dificultad": "media",
+  "enunciado": "¿Cuál fue la cifra de unidades vendidas de agosto?",
+  "texto": [
+   "La tienda de la cooperativa lleva un registro mensual de unidades vendidas. En mayo anotó 1.200.",
+   "En junio, la cifra subió un 50% respecto a mayo.",
+   "En julio, la cifra bajó un 20% respecto a junio. En agosto, la cifra subió un 50% respecto a julio. Todas las variaciones se calculan sobre el mes inmediatamente anterior."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "2.170",
+   "2.160",
+   "1.200",
+   "1.440"
+  ],
+  "correcta": "B",
+  "truco": "mayo: 1.200 → junio: 1.800 → julio: 1.440 → agosto: 2.160. Cada porcentaje se aplica al mes anterior, no al de partida.",
+  "imagen": null,
+  "tiempo": 60
+ },
+ {
+  "id": "65bc692fb9",
+  "test": "psicotecnico_058_dificil.pdf",
+  "numero": 58,
+  "fecha": "2026-12-24",
+  "modo": "diario",
+  "n": 26,
+  "subtipo": "condicional",
+  "dificultad": "dificil",
+  "enunciado": "A partir de lo anterior, ¿qué se puede afirmar con seguridad?",
+  "texto": [
+   "Una memoria anual de la biblioteca explica cómo se financia la sala de lectura.",
+   "Según el documento, si la biblioteca recibe la subvención, entonces se amplía el horario de la sala de lectura. Además, siempre que se amplía el horario de la sala de lectura, aumenta el número de socios. No se menciona ninguna otra circunstancia que lleve a esos resultados.",
+   "En la última revisión se constató lo siguiente: aumenta el número de socios."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "La biblioteca recibe la subvención",
+   "No puede asegurarse si la biblioteca recibe la subvención.",
+   "Se amplía el horario de la sala de lectura",
+   "La biblioteca no recibe la subvención"
+  ],
+  "correcta": "B",
+  "truco": "Los condicionales van en un solo sentido: aumenta el número de socios puede deberse a otras causas, así que no se puede asegurar nada sobre si la biblioteca recibe la subvención.",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

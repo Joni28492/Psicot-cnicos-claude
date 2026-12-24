@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-90 ejercicios · fácil: 12 · media: 32 · difícil: 46
+92 ejercicios · fácil: 12 · media: 33 · difícil: 47
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1461,3 +1461,39 @@ Según el texto, ¿cuántos trabajadores tenía el área de Aceite en 2023?
 - D) Iván
 
 **Respuesta: D.** Encadena las pistas hasta ordenar a todos: Luis → Ana → Iván → Elena → Lucía. La tercera posición es la de Iván.
+
+## 8a47a3dd3f · media · cifras
+*Test 058 (2026-12-24), ejercicio 15*
+
+> La tienda de la cooperativa lleva un registro mensual de unidades vendidas. En mayo anotó 1.200.
+
+> En junio, la cifra subió un 50% respecto a mayo.
+
+> En julio, la cifra bajó un 20% respecto a junio. En agosto, la cifra subió un 50% respecto a julio. Todas las variaciones se calculan sobre el mes inmediatamente anterior.
+
+¿Cuál fue la cifra de unidades vendidas de agosto?
+
+- A) 2.170
+- B) 2.160
+- C) 1.200
+- D) 1.440
+
+**Respuesta: B.** mayo: 1.200 → junio: 1.800 → julio: 1.440 → agosto: 2.160. Cada porcentaje se aplica al mes anterior, no al de partida.
+
+## 65bc692fb9 · difícil · condicional
+*Test 058 (2026-12-24), ejercicio 26*
+
+> Una memoria anual de la biblioteca explica cómo se financia la sala de lectura.
+
+> Según el documento, si la biblioteca recibe la subvención, entonces se amplía el horario de la sala de lectura. Además, siempre que se amplía el horario de la sala de lectura, aumenta el número de socios. No se menciona ninguna otra circunstancia que lleve a esos resultados.
+
+> En la última revisión se constató lo siguiente: aumenta el número de socios.
+
+A partir de lo anterior, ¿qué se puede afirmar con seguridad?
+
+- A) La biblioteca recibe la subvención
+- B) No puede asegurarse si la biblioteca recibe la subvención.
+- C) Se amplía el horario de la sala de lectura
+- D) La biblioteca no recibe la subvención
+
+**Respuesta: B.** Los condicionales van en un solo sentido: aumenta el número de socios puede deberse a otras causas, así que no se puede asegurar nada sobre si la biblioteca recibe la subvención.
