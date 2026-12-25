@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-92 ejercicios · fácil: 12 · media: 33 · difícil: 47
+100 ejercicios · fácil: 13 · media: 35 · difícil: 52
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1497,3 +1497,129 @@ A partir de lo anterior, ¿qué se puede afirmar con seguridad?
 - D) La biblioteca no recibe la subvención
 
 **Respuesta: B.** Los condicionales van en un solo sentido: aumenta el número de socios puede deberse a otras causas, así que no se puede asegurar nada sobre si la biblioteca recibe la subvención.
+
+## baaeb17fcd · media · texto_largo
+*Test 059 (2026-12-25), ejercicio 20*
+
+> El Hospital Comarcal de Valverde del Sur, fundado en 1950, organiza su actividad en cuatro áreas: Traumatología, Radiología, Urgencias y Cardiología. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los pacientes, y la edición de 2021 dedica un apartado extenso a explicar qué ha cambiado respecto a 2020. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2020, porque entonces se contabilizaba de otro modo.
+
+> En 2020, el área de Traumatología contaba con 60 profesionales. El área de Radiología tenía tres cuartas partes de los profesionales del área de Traumatología. El área de Urgencias tenía la mitad de profesionales que el área de Traumatología. El área de Cardiología tenía 10 profesionales menos que el área de Radiología. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2021, la plantilla evolucionó de forma desigual: el área de Traumatología aumentó su plantilla un 25%; el área de Radiología redujo su plantilla un 20%; el área de Urgencias aumentó su plantilla un 10%; el área de Cardiología mantuvo su plantilla. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2021 fue de 48 millones de euros. Su reparto fue el siguiente: el área de Traumatología recibió un octavo, el área de Radiología recibió la mitad, el área de Urgencias recibió una cuarta parte, y el resto se destinó al área de Cardiología. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2021, medida en atenciones, el área de Traumatología alcanzó 375, el área de Radiología alcanzó 288, el área de Urgencias alcanzó 363, el área de Cardiología alcanzó 420. En conjunto, la actividad total de 2021 fue un 20% superior a la de 2020. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los profesionales de nueva incorporación se ha retrasado, que el área de Radiología depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2023, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2021 más de 5 atenciones por cada profesional y contar con un presupuesto inferior a 12 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 1.200 pacientes encuestados: el 70% se declaró satisfecho con la atención recibida y, de entre estos, el 25% la calificó de «excelente». La junta que aprobó la memoria se celebró el miércoles 2 de junio de 2021; la auditoría externa comenzó 60 días después de la junta, y el informe de la auditoría se entregó 15 días después de su comienzo.
+
+¿Cuántos profesionales tenía el área de Radiología al terminar 2021?
+
+- A) 45
+- B) 54
+- C) 33
+- D) 36
+
+**Respuesta: D.** En 2020 tenía 45 y su plantilla varió un -20%: 36.
+
+## a00e08e292 · media · texto_largo
+*Test 059 (2026-12-25), ejercicio 21*
+
+*(Pregunta sobre el texto del grupo fe237cd9, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es cierta según el texto?
+
+- A) El criterio de refuerzo admite excepciones a juicio de la dirección.
+- B) La dirección prevé revisar el criterio de refuerzo en 2022.
+- C) El área de Radiología registró más atenciones en total que el área de Traumatología.
+- D) La dirección prevé revisar el criterio de refuerzo en 2023, no antes.
+
+**Respuesta: D.** Comprobando con las cifras del texto, solo es cierta: «La dirección prevé revisar el criterio de refuerzo en 2023, no antes.»
+
+## da0070962e · difícil · texto_largo
+*Test 059 (2026-12-25), ejercicio 22*
+
+*(Pregunta sobre el texto del grupo fe237cd9, más arriba.)*
+
+¿Cuántas atenciones se registraron en total en 2020?
+
+- A) 1.156
+- B) 1.426
+- C) 1.205
+- D) 1.446
+
+**Respuesta: C.** El total de 2021 (1.446) es un 20% mayor que el anterior: 1.446 ÷ 1.2 = 1.205.
+
+## f6052002a6 · difícil · texto_largo
+*Test 059 (2026-12-25), ejercicio 23*
+
+*(Pregunta sobre el texto del grupo fe237cd9, más arriba.)*
+
+Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plantilla?
+
+- A) Radiología
+- B) Cardiología
+- C) Traumatología
+- D) Urgencias
+
+**Respuesta: B.** Hay que cumplir las dos condiciones: más de 5 por profesional y menos de 12 millones. Traumatología: 5 y 6 M€; Radiología: 8 y 24 M€; Urgencias: 11 y 12 M€; Cardiología: 12 y 6 M€. Solo las cumple Cardiología.
+
+## 04fa259d76 · fácil · texto_largo
+*Test 059 (2026-12-25), ejercicio 24*
+
+*(Pregunta sobre el texto del grupo fe237cd9, más arriba.)*
+
+Según el texto, ¿cuántos profesionales tenía el área de Urgencias en 2020?
+
+- A) 33
+- B) 40
+- C) 60
+- D) 30
+
+**Respuesta: D.** Urgencias se define a partir de Traumatología (60): resulta 30.
+
+## 7c873eade8 · difícil · texto_largo
+*Test 059 (2026-12-25), ejercicio 25*
+
+*(Pregunta sobre el texto del grupo fe237cd9, más arriba.)*
+
+¿Qué día de la semana se entregó el informe de la auditoría?
+
+- A) lunes
+- B) miércoles
+- C) martes
+- D) jueves
+
+**Respuesta: A.** Junta: miércoles 2 de junio. +60 días = 1 de agosto; +15 días = 16 de agosto, que cae en lunes.
+
+## 1a5e7df6c7 · difícil · texto_largo
+*Test 059 (2026-12-25), ejercicio 26*
+
+*(Pregunta sobre el texto del grupo fe237cd9, más arriba.)*
+
+¿Cuántos pacientes la calificaron de «excelente»?
+
+- A) 210
+- B) 300
+- C) 840
+- D) 360
+
+**Respuesta: A.** El 25% se aplica solo a los satisfechos: 840 × 25% = 210.
+
+## a59e4036f0 · difícil · texto_largo
+*Test 059 (2026-12-25), ejercicio 27*
+
+*(Pregunta sobre el texto del grupo fe237cd9, más arriba.)*
+
+¿Qué área aumentó más su plantilla en número de personas (no en porcentaje) durante el año?
+
+- A) Cardiología
+- B) Traumatología
+- C) Urgencias
+- D) Radiología
+
+**Respuesta: B.** Diferencia de plantilla: Traumatología +15; Radiología -9; Urgencias +3; Cardiología +0. El mayor aumento es el de Traumatología.

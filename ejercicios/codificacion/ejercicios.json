@@ -3424,5 +3424,101 @@
   "truco": "Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: C=8, E=1, G=2, O=5, R=7, T=4.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "c42cf2bec3",
+  "test": "psicotecnico_059_dificil.pdf",
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "modo": "diario",
+  "n": 2,
+  "subtipo": "digitos",
+  "dificultad": "media",
+  "enunciado": "En un código, OMDR = 6497 y EMFR = 3417. Con el mismo código, ¿cómo se escribe OFFR?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "6118",
+   "1617",
+   "7116",
+   "6117"
+  ],
+  "correcta": "D",
+  "truco": "Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: D=9, E=3, F=1, M=4, O=6, R=7.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "162f6d96cc",
+  "test": "psicotecnico_059_dificil.pdf",
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "modo": "diario",
+  "n": 17,
+  "subtipo": "cesar",
+  "dificultad": "facil",
+  "enunciado": "En un código, AGUA se escribe CIWC. Con el mismo código, ¿cómo se escribe LUNA?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "ÑXPD",
+   "MVÑB",
+   "NWOC",
+   "NWPC"
+  ],
+  "correcta": "C",
+  "truco": "Cada letra se desplaza +2 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "9f5d791341",
+  "test": "psicotecnico_059_dificil.pdf",
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "modo": "diario",
+  "n": 18,
+  "subtipo": "renombrar",
+  "dificultad": "dificil",
+  "enunciado": "Llamamos amarillo al azul, rojo al amarillo y azul al rojo. Con esos nombres, ¿de qué color es la sangre?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "amarillo",
+   "azul",
+   "rojo",
+   "verde"
+  ],
+  "correcta": "B",
+  "truco": "La sangre es rojo de verdad, y a ese color ahora lo llamamos azul.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "ff486968e2",
+  "test": "psicotecnico_059_dificil.pdf",
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "modo": "diario",
+  "n": 29,
+  "subtipo": "valor_palabra",
+  "dificultad": "facil",
+  "enunciado": "Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra MAR?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "34",
+   "33",
+   "36",
+   "32"
+  ],
+  "correcta": "B",
+  "truco": "Posiciones: 13(M) + 1(A) + 19(R) = 33. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.",
+  "imagen": null,
+  "tiempo": 20
  }
 ]

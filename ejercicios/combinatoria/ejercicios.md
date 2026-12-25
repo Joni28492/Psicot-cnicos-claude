@@ -1,6 +1,6 @@
 # Combinatoria
 
-189 ejercicios · fácil: 64 · media: 85 · difícil: 40
+194 ejercicios · fácil: 67 · media: 87 · difícil: 40
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2269,3 +2269,63 @@ Un club tiene 6 socios y hay que elegir presidente, secretario y tesorero entre 
 - D) 20
 
 **Respuesta: B.** 6 elementos en 3 espacios sin repetir, importa el orden: 6×5×4 = 120 (empiezas con 6 opciones y cada espacio tiene una menos).
+
+## 4feacd3239 · fácil · permutaciones
+*Test 059 (2026-12-25), ejercicio 1*
+
+En una fila de fotos se colocan 4 personas. ¿De cuántas formas distintas pueden colocarse?
+
+- A) 24
+- B) 6
+- C) 12
+- D) 16
+
+**Respuesta: A.** Se usan todos y el orden importa: 4! = 4×3×2×1 = 24.
+
+## 6dd9c688d2 · fácil · combinaciones
+*Test 059 (2026-12-25), ejercicio 6*
+
+Se quieren trazar rectas que unan 7 puntos de un círculo, tomados de dos en dos. ¿Cuántas rectas salen (sin tres puntos alineados)?
+
+- A) 49
+- B) 14
+- C) 42
+- D) 21
+
+**Respuesta: D.** El orden no importa: 7×6 ÷ 2! = 42 ÷ 2 = 21. (atajo: 7×6/2)
+
+## be4d7d3a02 · media · combinaciones
+*Test 059 (2026-12-25), ejercicio 12*
+
+¿Cuántos tríos distintos se pueden formar con 6 amigos?
+
+- A) 20
+- B) 18
+- C) 120
+- D) 216
+
+**Respuesta: A.** El orden no importa: 6×5×4 ÷ 3! = 120 ÷ 6 = 20.
+
+## 77d75795ed · fácil · variaciones
+*Test 059 (2026-12-25), ejercicio 15*
+
+Se pintan 2 casillas en fila con uno de 6 colores, pudiendo repetir colores. ¿Cuántas formas hay?
+
+- A) 36
+- B) 12
+- C) 30
+- D) 15
+
+**Respuesta: A.** Cada espacio tiene 6 opciones, que se repiten: 6×6 = 6^2 = 36.
+
+## ce90f25a63 · media · combinaciones
+*Test 059 (2026-12-25), ejercicio 16*
+
+De un grupo de 7 agentes hay que elegir 3 para una patrulla. ¿Cuántas patrullas distintas se pueden formar?
+
+- A) 35
+- B) 210
+- C) 21
+- D) 343
+
+**Respuesta: A.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.

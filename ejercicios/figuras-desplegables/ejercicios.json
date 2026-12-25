@@ -2360,5 +2360,101 @@
   "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
   "imagen": "img/f6021912b5.png",
   "tiempo": 30
+ },
+ {
+  "id": "e40c9a5d45",
+  "test": "psicotecnico_059_dificil.pdf",
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "modo": "diario",
+  "n": 33,
+  "subtipo": "figura",
+  "dificultad": "media",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (cubo)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "D",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/e40c9a5d45.png",
+  "tiempo": 30
+ },
+ {
+  "id": "a8f2000052",
+  "test": "psicotecnico_059_dificil.pdf",
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "modo": "diario",
+  "n": 39,
+  "subtipo": "figura",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (pirámide cuadrada)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "A",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/a8f2000052.png",
+  "tiempo": 30
+ },
+ {
+  "id": "469eb5317a",
+  "test": "psicotecnico_059_dificil.pdf",
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "modo": "diario",
+  "n": 40,
+  "subtipo": "figura",
+  "dificultad": "facil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (cubo)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "D",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/469eb5317a.png",
+  "tiempo": 30
+ },
+ {
+  "id": "c943794115",
+  "test": "psicotecnico_059_dificil.pdf",
+  "numero": 59,
+  "fecha": "2026-12-25",
+  "modo": "diario",
+  "n": 41,
+  "subtipo": "figura",
+  "dificultad": "dificil",
+  "enunciado": "¿Qué figura se forma al plegar este desarrollo? (octaedro)",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correcta": "B",
+  "truco": "Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.",
+  "imagen": "img/c943794115.png",
+  "tiempo": 30
  }
 ]

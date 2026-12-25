@@ -1,6 +1,6 @@
 # Codificación
 
-148 ejercicios · fácil: 58 · media: 69 · difícil: 21
+152 ejercicios · fácil: 60 · media: 70 · difícil: 22
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1777,3 +1777,51 @@ En un código, TRGO = 4725 y CTER = 8417. Con el mismo código, ¿cómo se escri
 - D) 2818
 
 **Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: C=8, E=1, G=2, O=5, R=7, T=4.
+
+## c42cf2bec3 · media · digitos
+*Test 059 (2026-12-25), ejercicio 2*
+
+En un código, OMDR = 6497 y EMFR = 3417. Con el mismo código, ¿cómo se escribe OFFR?
+
+- A) 6118
+- B) 1617
+- C) 7116
+- D) 6117
+
+**Respuesta: D.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: D=9, E=3, F=1, M=4, O=6, R=7.
+
+## 162f6d96cc · fácil · cesar
+*Test 059 (2026-12-25), ejercicio 17*
+
+En un código, AGUA se escribe CIWC. Con el mismo código, ¿cómo se escribe LUNA?
+
+- A) ÑXPD
+- B) MVÑB
+- C) NWOC
+- D) NWPC
+
+**Respuesta: C.** Cada letra se desplaza +2 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 9f5d791341 · difícil · renombrar
+*Test 059 (2026-12-25), ejercicio 18*
+
+Llamamos amarillo al azul, rojo al amarillo y azul al rojo. Con esos nombres, ¿de qué color es la sangre?
+
+- A) amarillo
+- B) azul
+- C) rojo
+- D) verde
+
+**Respuesta: B.** La sangre es rojo de verdad, y a ese color ahora lo llamamos azul.
+
+## ff486968e2 · fácil · valor_palabra
+*Test 059 (2026-12-25), ejercicio 29*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra MAR?
+
+- A) 34
+- B) 33
+- C) 36
+- D) 32
+
+**Respuesta: B.** Posiciones: 13(M) + 1(A) + 19(R) = 33. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.

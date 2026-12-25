@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-102 ejercicios · fácil: 15 · media: 22 · difícil: 65
+106 ejercicios · fácil: 16 · media: 23 · difícil: 67
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -917,5 +917,41 @@
 ¿Qué figura se forma al plegar este desarrollo? (prisma triangular)
 
 ![ejercicio](img/f6021912b5.png)
+
+**Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## e40c9a5d45 · media · figura
+*Test 059 (2026-12-25), ejercicio 33*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/e40c9a5d45.png)
+
+**Respuesta: D.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## a8f2000052 · difícil · figura
+*Test 059 (2026-12-25), ejercicio 39*
+
+¿Qué figura se forma al plegar este desarrollo? (pirámide cuadrada)
+
+![ejercicio](img/a8f2000052.png)
+
+**Respuesta: A.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 469eb5317a · fácil · figura
+*Test 059 (2026-12-25), ejercicio 40*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/469eb5317a.png)
+
+**Respuesta: D.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## c943794115 · difícil · figura
+*Test 059 (2026-12-25), ejercicio 41*
+
+¿Qué figura se forma al plegar este desarrollo? (octaedro)
+
+![ejercicio](img/c943794115.png)
 
 **Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.

@@ -1,6 +1,6 @@
 # Reglas de tres
 
-190 ejercicios · fácil: 59 · media: 88 · difícil: 43
+195 ejercicios · fácil: 60 · media: 91 · difícil: 44
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -2281,3 +2281,63 @@ Un grifo llena un depósito en 6 h y otro en 12 h. ¿Cuánto tardan abriendo los
 - D) 18 h
 
 **Respuesta: C.** Suma lo que hace cada uno en una hora: 1/6 + 1/12 = 18/72 ⇒ tardan 72/18 = 4. Atajo: producto ÷ suma.
+
+## b6e1d2a5d8 · fácil · directa
+*Test 059 (2026-12-25), ejercicio 7*
+
+6 cuadernos cuestan 15 €. ¿Cuánto cuestan 3 cuadernos?
+
+- A) 8,5 €
+- B) 30 €
+- C) 12 €
+- D) 7,5 €
+
+**Respuesta: D.** Busca el valor de una unidad: 15 ÷ 6 = 2,5; luego ×3. No sumes la diferencia (-3) al resultado.
+
+## 97a4c08498 · difícil · trabajo_conjunto
+*Test 059 (2026-12-25), ejercicio 11*
+
+Ana pinta una pared en 10 h y Luis en 40 h. ¿Cuánto tardan trabajando juntos?
+
+- A) 25 h
+- B) 30 h
+- C) 50 h
+- D) 8 h
+
+**Respuesta: D.** Suma lo que hace cada uno en una hora: 1/10 + 1/40 = 50/400 ⇒ tardan 400/50 = 8. Atajo: producto ÷ suma.
+
+## 88afb2c7d9 · media · compuesta
+*Test 059 (2026-12-25), ejercicio 13*
+
+3 máquinas fabrican 72 piezas en 3 horas. ¿Cuántas piezas fabrican 6 máquinas en 4 horas?
+
+- A) 144
+- B) 192
+- C) 190
+- D) 96
+
+**Respuesta: B.** Piezas por máquina y hora: 72 ÷ (3×3) = 8. Luego 6×4×8 = 192.
+
+## ff59d62ca3 · media · compuesta
+*Test 059 (2026-12-25), ejercicio 19*
+
+4 máquinas fabrican 24 piezas en 2 horas. ¿Cuántas piezas fabrican 6 máquinas en 5 horas?
+
+- A) 60
+- B) 36
+- C) 95
+- D) 90
+
+**Respuesta: D.** Piezas por máquina y hora: 24 ÷ (4×2) = 3. Luego 6×5×3 = 90.
+
+## 43ad4f31ee · media · inversa
+*Test 059 (2026-12-25), ejercicio 30*
+
+Con 3 cajeros se atiende la cola en 15 minutos. ¿Cuántos minutos con 5 cajeros?
+
+- A) 8 minutos
+- B) 4 minutos
+- C) 25 minutos
+- D) 9 minutos
+
+**Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 3 × 15 = 45; 45 ÷ 5 = 9.
