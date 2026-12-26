@@ -1,6 +1,6 @@
 # Combinatoria
 
-194 ejercicios · fácil: 67 · media: 87 · difícil: 40
+213 ejercicios · fácil: 74 · media: 93 · difícil: 46
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2329,3 +2329,231 @@ De un grupo de 7 agentes hay que elegir 3 para una patrulla. ¿Cuántas patrulla
 - D) 343
 
 **Respuesta: A.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.
+
+## 28cd0df415 · fácil · variaciones
+*Test 060 (2026-12-26), ejercicio 1*
+
+Hay 2 espacios y cada uno se rellena con uno de 3 elementos distintos, pudiendo repetirse. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 4
+- B) 9
+- C) 3
+- D) 6
+
+**Respuesta: B.** Cada espacio tiene 3 opciones, que se repiten: 3×3 = 3^2 = 9.
+
+## 67890ca936 · fácil · combinaciones
+*Test 060 (2026-12-26), ejercicio 2*
+
+¿Cuántas parejas distintas se pueden formar con 8 alumnos?
+
+- A) 16
+- B) 64
+- C) 56
+- D) 28
+
+**Respuesta: D.** El orden no importa: 8×7 ÷ 2! = 56 ÷ 2 = 28. (atajo: 8×7/2)
+
+## 37bfcd0396 · fácil · permutaciones
+*Test 060 (2026-12-26), ejercicio 3*
+
+6 corredores llegan a meta sin empates. ¿De cuántas formas distintas puede quedar la clasificación?
+
+- A) 36
+- B) 360
+- C) 720
+- D) 120
+
+**Respuesta: C.** Se usan todos y el orden importa: 6! = 6×5×4×3×2×1 = 720.
+
+## f51f18008e · fácil · variaciones
+*Test 060 (2026-12-26), ejercicio 4*
+
+Se pintan 2 casillas en fila con uno de 5 colores, pudiendo repetir colores. ¿Cuántas formas hay?
+
+- A) 10
+- B) 16
+- C) 25
+- D) 20
+
+**Respuesta: C.** Cada espacio tiene 5 opciones, que se repiten: 5×5 = 5^2 = 25.
+
+## cbacf77149 · fácil · permutaciones
+*Test 060 (2026-12-26), ejercicio 5*
+
+¿De cuántas formas se pueden aparcar 4 coches distintos en 4 plazas contiguas?
+
+- A) 16
+- B) 12
+- C) 6
+- D) 24
+
+**Respuesta: D.** Se usan todos y el orden importa: 4! = 4×3×2×1 = 24.
+
+## ee99a065de · fácil · combinaciones
+*Test 060 (2026-12-26), ejercicio 6*
+
+En un torneo juegan 6 equipos y todos juegan contra todos una sola vez. ¿Cuántos partidos hay?
+
+- A) 15
+- B) 30
+- C) 12
+- D) 36
+
+**Respuesta: A.** El orden no importa: 6×5 ÷ 2! = 30 ÷ 2 = 15. (atajo: 6×5/2)
+
+## 91294abdcc · fácil · permutaciones
+*Test 060 (2026-12-26), ejercicio 7*
+
+5 corredores llegan a meta sin empates. ¿De cuántas formas distintas puede quedar la clasificación?
+
+- A) 25
+- B) 60
+- C) 24
+- D) 120
+
+**Respuesta: D.** Se usan todos y el orden importa: 5! = 5×4×3×2×1 = 120.
+
+## 93b34e4c63 · media · combinaciones
+*Test 060 (2026-12-26), ejercicio 8*
+
+De un grupo de 9 agentes hay que elegir 3 para una patrulla. ¿Cuántas patrullas distintas se pueden formar?
+
+- A) 84
+- B) 729
+- C) 504
+- D) 27
+
+**Respuesta: A.** El orden no importa: 9×8×7 ÷ 3! = 504 ÷ 6 = 84.
+
+## 36dcac3e65 · media · variaciones
+*Test 060 (2026-12-26), ejercicio 9*
+
+8 corredores compiten y se reparten medallas a los 2 primeros puestos. ¿De cuántas formas pueden quedar los puestos del podio?
+
+- A) 56
+- B) 28
+- C) 64
+- D) 40.320
+
+**Respuesta: A.** 8 elementos en 2 espacios sin repetir, importa el orden: 8×7 = 56 (empiezas con 8 opciones y cada espacio tiene una menos).
+
+## 6b8af22b49 · media · combinaciones
+*Test 060 (2026-12-26), ejercicio 10*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 7 puntos de un círculo de 3 en 3?
+
+- A) 210
+- B) 343
+- C) 35
+- D) 21
+
+**Respuesta: C.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.
+
+## ff49f3001e · media · variaciones
+*Test 060 (2026-12-26), ejercicio 11*
+
+Con 5 libros distintos se llenan 3 huecos de una estantería, uno por hueco. ¿De cuántas formas distintas?
+
+- A) 60
+- B) 120
+- C) 10
+- D) 125
+
+**Respuesta: A.** 5 elementos en 3 espacios sin repetir, importa el orden: 5×4×3 = 60 (empiezas con 5 opciones y cada espacio tiene una menos).
+
+## 513b510ea6 · media · permutaciones
+*Test 060 (2026-12-26), ejercicio 13*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden formar reordenando todas las letras de CACAO?
+
+- A) 120
+- B) 60
+- C) 30
+- D) 15
+
+**Respuesta: C.** 5! dividido entre las repeticiones (C×2, A×2): 120 ÷ 4 = 30.
+
+## 25213b9258 · media · variaciones
+*Test 060 (2026-12-26), ejercicio 14*
+
+¿Cuántos códigos de 2 cifras distintas se pueden formar con las cifras del 1 al 6?
+
+- A) 720
+- B) 15
+- C) 30
+- D) 36
+
+**Respuesta: C.** 6 elementos en 2 espacios sin repetir, importa el orden: 6×5 = 30 (empiezas con 6 opciones y cada espacio tiene una menos).
+
+## e517134ea4 · difícil · permutaciones
+*Test 060 (2026-12-26), ejercicio 15*
+
+4 amigos se sientan en una fila de 4 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?
+
+- A) 4
+- B) 12
+- C) 6
+- D) 24
+
+**Respuesta: B.** Ana y Luis forman un bloque: 3 elementos → 3! = 6, y el bloque se puede dar la vuelta (×2): 12.
+
+## a02a6070b6 · difícil · combinaciones
+*Test 060 (2026-12-26), ejercicio 17*
+
+De 7 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos hay?
+
+- A) 35
+- B) 2.401
+- C) 28
+- D) 840
+
+**Respuesta: A.** El orden no importa: 7×6×5×4 ÷ 4! = 840 ÷ 24 = 35.
+
+## 278b280e00 · difícil · combinaciones
+*Test 060 (2026-12-26), ejercicio 18*
+
+¿Cuántos grupos de 4 alumnos se pueden formar en una clase de 7?
+
+- A) 35
+- B) 2.401
+- C) 840
+- D) 28
+
+**Respuesta: A.** El orden no importa: 7×6×5×4 ÷ 4! = 840 ÷ 24 = 35.
+
+## ad2a36a1dc · difícil · permutaciones
+*Test 060 (2026-12-26), ejercicio 19*
+
+6 amigos se sientan en una fila de 6 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?
+
+- A) 240
+- B) 48
+- C) 720
+- D) 120
+
+**Respuesta: A.** Ana y Luis forman un bloque: 5 elementos → 5! = 120, y el bloque se puede dar la vuelta (×2): 240.
+
+## fee4974d70 · difícil · permutaciones
+*Test 060 (2026-12-26), ejercicio 20*
+
+5 amigos se sientan en una fila de 5 sillas. ¿De cuántas formas pueden sentarse si dos de ellos, Ana y Luis, quieren estar siempre juntos?
+
+- A) 12
+- B) 120
+- C) 48
+- D) 24
+
+**Respuesta: C.** Ana y Luis forman un bloque: 4 elementos → 4! = 24, y el bloque se puede dar la vuelta (×2): 48.
+
+## d3f9fd8046 · difícil · combinaciones
+*Test 060 (2026-12-26), ejercicio 21*
+
+¿Cuántos grupos de 4 alumnos se pueden formar en una clase de 9?
+
+- A) 6.561
+- B) 3.024
+- C) 126
+- D) 36
+
+**Respuesta: C.** El orden no importa: 9×8×7×6 ÷ 4! = 3.024 ÷ 24 = 126.

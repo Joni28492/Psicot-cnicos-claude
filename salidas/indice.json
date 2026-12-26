@@ -13897,5 +13897,183 @@
     "correcta": "B"
    }
   ]
+ },
+ {
+  "numero": 60,
+  "fecha": "2026-12-26",
+  "archivo": "psicotecnico_060_especifico_combinatoria_variable.pdf",
+  "modo": "especifico",
+  "tema": "Combinatoria",
+  "dificultad": "variable",
+  "ejercicios": [
+   {
+    "n": 1,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "variaciones",
+    "dificultad": "facil",
+    "correcta": "B"
+   },
+   {
+    "n": 2,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "combinaciones",
+    "dificultad": "facil",
+    "correcta": "D"
+   },
+   {
+    "n": 3,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "permutaciones",
+    "dificultad": "facil",
+    "correcta": "C"
+   },
+   {
+    "n": 4,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "variaciones",
+    "dificultad": "facil",
+    "correcta": "C"
+   },
+   {
+    "n": 5,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "permutaciones",
+    "dificultad": "facil",
+    "correcta": "D"
+   },
+   {
+    "n": 6,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "combinaciones",
+    "dificultad": "facil",
+    "correcta": "A"
+   },
+   {
+    "n": 7,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "permutaciones",
+    "dificultad": "facil",
+    "correcta": "D"
+   },
+   {
+    "n": 8,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "combinaciones",
+    "dificultad": "media",
+    "correcta": "A"
+   },
+   {
+    "n": 9,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "variaciones",
+    "dificultad": "media",
+    "correcta": "A"
+   },
+   {
+    "n": 10,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "combinaciones",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 11,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "variaciones",
+    "dificultad": "media",
+    "correcta": "A"
+   },
+   {
+    "n": 12,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "combinaciones",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 13,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "permutaciones",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 14,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "variaciones",
+    "dificultad": "media",
+    "correcta": "C"
+   },
+   {
+    "n": 15,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "permutaciones",
+    "dificultad": "dificil",
+    "correcta": "B"
+   },
+   {
+    "n": 16,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "permutaciones",
+    "dificultad": "dificil",
+    "correcta": "D"
+   },
+   {
+    "n": 17,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "combinaciones",
+    "dificultad": "dificil",
+    "correcta": "A"
+   },
+   {
+    "n": 18,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "combinaciones",
+    "dificultad": "dificil",
+    "correcta": "A"
+   },
+   {
+    "n": 19,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "permutaciones",
+    "dificultad": "dificil",
+    "correcta": "A"
+   },
+   {
+    "n": 20,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "permutaciones",
+    "dificultad": "dificil",
+    "correcta": "C"
+   },
+   {
+    "n": 21,
+    "grupo": null,
+    "tipo": "Combinatoria",
+    "subtipo": "combinaciones",
+    "dificultad": "dificil",
+    "correcta": "C"
+   }
+  ]
  }
 ]
