@@ -1,6 +1,6 @@
 # Porcentajes
 
-200 ejercicios · fácil: 55 · media: 119 · difícil: 26
+205 ejercicios · fácil: 58 · media: 120 · difícil: 27
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2401,3 +2401,63 @@ En una clase de 40 alumnos, el 25% son chicas y de ellas el 40% lleva gafas. ¿C
 - D) 14
 
 **Respuesta: B.** 1/4 de 40 = 10; 2/5 de eso = 4. Se multiplican las fracciones, no se suman.
+
+## b9f36ff71b · fácil · porcentaje_de
+*Test 061 (2026-12-27), ejercicio 6*
+
+¿Cuánto es el 62,5% de 304?
+
+- A) 114
+- B) 185
+- C) 38
+- D) 190
+
+**Respuesta: D.** 62,5% = 5/8. 304 ÷ 8 × 5 = 190.
+
+## e2875a3c6d · media · porcentaje_inverso
+*Test 061 (2026-12-27), ejercicio 13*
+
+El 75% de un número es 69. ¿Cuál es el número?
+
+- A) 138
+- B) 276
+- C) 23
+- D) 92
+
+**Respuesta: D.** 75% = 3/4: 69 son 3 partes de 4. Una parte = 23; el total = 92.
+
+## 877e1691f7 · difícil · porcentaje_de_porcentaje
+*Test 061 (2026-12-27), ejercicio 14*
+
+En una clase de 240 alumnos, el 10% son chicas y de ellas el 50% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 22
+- B) 12
+- C) 24
+- D) 144
+
+**Respuesta: B.** 1/10 de 240 = 24; 1/2 de eso = 12. Se multiplican las fracciones, no se suman.
+
+## 3ba40030fb · fácil · porcentaje_de
+*Test 061 (2026-12-27), ejercicio 16*
+
+¿Cuánto es el 66⅔% de 600?
+
+- A) 200
+- B) 395
+- C) 397
+- D) 400
+
+**Respuesta: D.** 66⅔% = 2/3. 600 ÷ 3 × 2 = 400.
+
+## 7c334b42fa · fácil · que_porcentaje
+*Test 061 (2026-12-27), ejercicio 17*
+
+¿Qué porcentaje de 80 es 10?
+
+- A) 87,5%
+- B) 12,5%
+- C) 10%
+- D) 700%
+
+**Respuesta: B.** 10/80 se simplifica a 1/8 = 12,5%.

@@ -2575,5 +2575,33 @@
   "truco": "Diferencia de plantilla: Traumatología +15; Radiología -9; Urgencias +3; Cardiología +0. El mayor aumento es el de Traumatología.",
   "imagen": null,
   "tiempo": 75
+ },
+ {
+  "id": "e3986ac127",
+  "test": "psicotecnico_061_facil.pdf",
+  "numero": 61,
+  "fecha": "2026-12-27",
+  "modo": "diario",
+  "n": 26,
+  "subtipo": "reglas",
+  "dificultad": "media",
+  "enunciado": "¿A cuántas de las cuatro solicitudes se les concederá la beca de comedor?",
+  "texto": [
+   "La beca de comedor se concede a las familias que vivan a más de 5 km del colegio o cuyos ingresos mensuales sean inferiores a 1800 €. En ningún caso se concede si la familia ya recibe otra ayuda para el mismo fin.",
+   "Se recibieron cuatro solicitudes. La familia Navarro vive a 8 km del colegio y tiene unos ingresos de 2.100 € al mes, aunque ya recibe otra ayuda para el comedor. La familia García vive a 4 km del colegio y tiene unos ingresos de 2.100 € al mes. La familia Ortega vive a 11 km del colegio y tiene unos ingresos de 2.300 € al mes. La familia López vive a 11 km del colegio y tiene unos ingresos de 2.000 € al mes.",
+   "Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "0",
+   "1",
+   "3",
+   "2"
+  ],
+  "correcta": "D",
+  "truco": "Comprueba cada caso con la norma: familia Navarro: no (ya recibe otra ayuda); familia García: no (ni vive lejos ni ingresa poco); familia Ortega: sí (vive lejos o ingresa poco); familia López: sí (vive lejos o ingresa poco).",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

@@ -1,6 +1,6 @@
 # Combinatoria
 
-213 ejercicios · fácil: 74 · media: 93 · difícil: 46
+218 ejercicios · fácil: 74 · media: 97 · difícil: 47
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2557,3 +2557,63 @@ De 7 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos
 - D) 36
 
 **Respuesta: C.** El orden no importa: 9×8×7×6 ÷ 4! = 3.024 ÷ 24 = 126.
+
+## c9a1022dde · media · variaciones
+*Test 061 (2026-12-27), ejercicio 15*
+
+5 corredores compiten y se reparten medallas a los 3 primeros puestos. ¿De cuántas formas pueden quedar los puestos del podio?
+
+- A) 60
+- B) 10
+- C) 125
+- D) 120
+
+**Respuesta: A.** 5 elementos en 3 espacios sin repetir, importa el orden: 5×4×3 = 60 (empiezas con 5 opciones y cada espacio tiene una menos).
+
+## 50063e400e · media · combinaciones
+*Test 061 (2026-12-27), ejercicio 18*
+
+¿Cuántos tríos distintos se pueden formar con 9 amigos?
+
+- A) 729
+- B) 84
+- C) 27
+- D) 504
+
+**Respuesta: B.** El orden no importa: 9×8×7 ÷ 3! = 504 ÷ 6 = 84.
+
+## cce1879ee7 · media · variaciones
+*Test 061 (2026-12-27), ejercicio 19*
+
+¿Cuántos códigos de 4 cifras distintas se pueden formar con las cifras del 1 al 6?
+
+- A) 15
+- B) 360
+- C) 1.296
+- D) 720
+
+**Respuesta: B.** 6 elementos en 4 espacios sin repetir, importa el orden: 6×5×4×3 = 360 (empiezas con 6 opciones y cada espacio tiene una menos).
+
+## c7b18d4b62 · media · permutaciones
+*Test 061 (2026-12-27), ejercicio 24*
+
+¿Cuántas palabras distintas, tengan sentido o no, se pueden formar reordenando todas las letras de RADAR?
+
+- A) 15
+- B) 30
+- C) 60
+- D) 120
+
+**Respuesta: B.** 5! dividido entre las repeticiones (R×2, A×2): 120 ÷ 4 = 30.
+
+## 0bb9855404 · difícil · permutaciones
+*Test 061 (2026-12-27), ejercicio 25*
+
+¿De cuántas formas se pueden sentar 5 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 120
+- B) 25
+- C) 24
+- D) 6
+
+**Respuesta: C.** Se fija a una persona y las demás se ordenan: (5−1)! = 24.

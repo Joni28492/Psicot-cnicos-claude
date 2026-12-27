@@ -1,6 +1,6 @@
 # Series
 
-237 ejercicios · fácil: 67 · media: 120 · difícil: 50
+245 ejercicios · fácil: 70 · media: 124 · difícil: 51
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -3319,3 +3319,115 @@
 - D) 38
 
 **Respuesta: C.** Son cuadrados -1: 2², 3², 4²… El siguiente es 7² -1 = 48.
+
+## d59dd39d7d · media · letras_creciente
+*Test 061 (2026-12-27), ejercicio 4*
+
+¿Qué letra continúa la serie?
+
+**C, E, H, L, P, ?**
+
+- A) V
+- B) T
+- C) Y
+- D) X
+
+**Respuesta: A.** Los saltos crecen: +2, +3, +4, +5… el siguiente es +6. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 41b55416c6 · fácil · num_geometrica
+*Test 061 (2026-12-27), ejercicio 7*
+
+¿Qué número continúa la serie?
+
+**4, 12, 36, 108, 324, ?**
+
+- A) 973
+- B) 540
+- C) 432
+- D) 972
+
+**Respuesta: D.** Cada término se multiplica por 3.
+
+## 90e6b536c0 · fácil · num_aritmetica
+*Test 061 (2026-12-27), ejercicio 10*
+
+¿Qué número continúa la serie?
+
+**31, 28, 25, 22, 19, ?**
+
+- A) 16
+- B) 32
+- C) 17
+- D) 15
+
+**Respuesta: A.** Suma constante: -3 en cada paso.
+
+## 25d1033e6f · media · letra_numero
+*Test 061 (2026-12-27), ejercicio 12*
+
+¿Qué término continúa la serie?
+
+**R2, T3, V4, X5, Z6, ?**
+
+- A) C7
+- B) B8
+- C) Z7
+- D) B7
+
+**Respuesta: D.** Dos reglas independientes: las letras avanzan 2 y los números hacen +1.
+
+## f108560193 · media · num_fibonacci
+*Test 061 (2026-12-27), ejercicio 20*
+
+¿Qué número continúa la serie?
+
+**1, 7, 8, 15, 23, ?**
+
+- A) 43
+- B) 31
+- C) 39
+- D) 38
+
+**Respuesta: D.** Cada término es la suma de los dos anteriores.
+
+## be6203e6eb · fácil · num_geometrica
+*Test 061 (2026-12-27), ejercicio 21*
+
+¿Qué número continúa la serie?
+
+**1, 4, 16, 64, 256, ?**
+
+- A) 448
+- B) 1.029
+- C) 320
+- D) 1.024
+
+**Respuesta: D.** Cada término se multiplica por 4.
+
+## ad790f8721 · media · num_creciente
+*Test 061 (2026-12-27), ejercicio 22*
+
+¿Qué número continúa la serie?
+
+**17, 20, 25, 32, 41, ?**
+
+- A) 55
+- B) 47
+- C) 52
+- D) 50
+
+**Respuesta: C.** Las diferencias son 3, 5, 7, 9… y crecen 2 cada vez: la siguiente es +11.
+
+## 30d76f7326 · difícil · num_primos_o_triangulares
+*Test 061 (2026-12-27), ejercicio 27*
+
+¿Qué número continúa la serie?
+
+**10, 15, 21, 28, 36, ?**
+
+- A) 42
+- B) 40
+- C) 44
+- D) 45
+
+**Respuesta: D.** Números triangulares: se suma 1 más cada vez a la diferencia anterior (n·(n+1)/2).

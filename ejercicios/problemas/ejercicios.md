@@ -1,6 +1,6 @@
 # Problemas
 
-255 ejercicios · fácil: 86 · media: 116 · difícil: 53
+263 ejercicios · fácil: 90 · media: 119 · difícil: 54
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -3061,3 +3061,99 @@ Ana tiene 6 euros más que Luis, y entre los dos suman 46. ¿Cuántos tiene Luis
 - D) 17
 
 **Respuesta: A.** Quita la diferencia al total: 46 − 6 = 40, a medias = 20 (el menor). El mayor es 20 + 6 = 26.
+
+## caa12a84a5 · fácil · cabezas_patas
+*Test 061 (2026-12-27), ejercicio 1*
+
+En un aparcamiento hay motos y coches. En total hay 19 vehículos y 52 ruedas. ¿Cuántos coches hay?
+
+- A) 14
+- B) 13
+- C) 12
+- D) 7
+
+**Respuesta: D.** Supón que todos son del tipo menor (2): 19×2 = 38. Sobran 14, y cada cambio añade 2. 14 ÷ 2 = 7 coches.
+
+## f0597049d9 · difícil · edades
+*Test 061 (2026-12-27), ejercicio 2*
+
+Ahora una madre tiene 4 veces la edad de su hija. Dentro de 9 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 27
+- B) 9
+- C) 72
+- D) 18
+
+**Respuesta: D.** Con x = edad de la hija: 4x + 9 = 3(x + 9) ⇒ x = 18 ⇒ x = 18. Comprobación: madre 72, dentro de 9 años 81 = 3×27.
+
+## 19d666b6f3 · media · combinatoria
+*Test 061 (2026-12-27), ejercicio 3*
+
+De un grupo de 6 personas hay que elegir 2 para formar una comisión (sin cargos distintos). ¿Cuántas comisiones posibles hay?
+
+- A) 15
+- B) 30
+- C) 21
+- D) 12
+
+**Respuesta: A.** Combinaciones: 6!/(2!·4!) = 15. Si importara el orden serían 30.
+
+## b30159b5c6 · fácil · mas_que
+*Test 061 (2026-12-27), ejercicio 5*
+
+Juan tiene 4 libros más que Sara, y entre los dos suman 42. ¿Cuántos tiene Juan?
+
+- A) 21
+- B) 25
+- C) 23
+- D) 38
+
+**Respuesta: C.** Quita la diferencia al total: 42 − 4 = 38, a medias = 19 (el menor). El mayor es 19 + 4 = 23.
+
+## 1dc4e7959f · fácil · mas_que
+*Test 061 (2026-12-27), ejercicio 8*
+
+Marta tiene 14 años más que Pablo, y entre los dos suman 90. ¿Cuántos tiene Marta?
+
+- A) 45
+- B) 76
+- C) 59
+- D) 52
+
+**Respuesta: D.** Quita la diferencia al total: 90 − 14 = 76, a medias = 38 (el menor). El mayor es 38 + 14 = 52.
+
+## 93917a1e29 · fácil · cabezas_patas
+*Test 061 (2026-12-27), ejercicio 9*
+
+En una caja hay monedas de 1 € y de 2 €. Hay 30 monedas que suman 48 €. ¿Cuántas monedas de 2 € hay?
+
+- A) 18
+- B) 19
+- C) 12
+- D) 24
+
+**Respuesta: A.** Supón que todos son del tipo menor (1): 30×1 = 30. Sobran 18, y cada cambio añade 1. 18 ÷ 1 = 18 monedas de 2 €.
+
+## 047f9d9cd9 · media · ecuacion
+*Test 061 (2026-12-27), ejercicio 11*
+
+La suma de tres números consecutivos es 84. ¿Cuál es el mayor?
+
+- A) 29
+- B) 34
+- C) 58
+- D) 32
+
+**Respuesta: A.** El de en medio es la media: 84 ÷ 3 = 28. El mayor es 29.
+
+## 3d55b57951 · media · veces
+*Test 061 (2026-12-27), ejercicio 23*
+
+Un padre tiene 3 veces los años de su hijo y entre los dos suman 44. ¿Cuántos años tiene el padre?
+
+- A) 33
+- B) 41
+- C) 11
+- D) 22
+
+**Respuesta: A.** El total son 3+1 = 4 partes iguales: 44 ÷ 4 = 11 (hijo). Padre: 3×11 = 33.

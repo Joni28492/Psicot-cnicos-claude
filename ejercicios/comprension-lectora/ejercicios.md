@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-100 ejercicios · fácil: 13 · media: 35 · difícil: 52
+101 ejercicios · fácil: 13 · media: 36 · difícil: 52
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1623,3 +1623,21 @@ Según el texto, ¿cuántos profesionales tenía el área de Urgencias en 2020?
 - D) Radiología
 
 **Respuesta: B.** Diferencia de plantilla: Traumatología +15; Radiología -9; Urgencias +3; Cardiología +0. El mayor aumento es el de Traumatología.
+
+## e3986ac127 · media · reglas
+*Test 061 (2026-12-27), ejercicio 26*
+
+> La beca de comedor se concede a las familias que vivan a más de 5 km del colegio o cuyos ingresos mensuales sean inferiores a 1800 €. En ningún caso se concede si la familia ya recibe otra ayuda para el mismo fin.
+
+> Se recibieron cuatro solicitudes. La familia Navarro vive a 8 km del colegio y tiene unos ingresos de 2.100 € al mes, aunque ya recibe otra ayuda para el comedor. La familia García vive a 4 km del colegio y tiene unos ingresos de 2.100 € al mes. La familia Ortega vive a 11 km del colegio y tiene unos ingresos de 2.300 € al mes. La familia López vive a 11 km del colegio y tiene unos ingresos de 2.000 € al mes.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A cuántas de las cuatro solicitudes se les concederá la beca de comedor?
+
+- A) 0
+- B) 1
+- C) 3
+- D) 2
+
+**Respuesta: D.** Comprueba cada caso con la norma: familia Navarro: no (ya recibe otra ayuda); familia García: no (ni vive lejos ni ingresa poco); familia Ortega: sí (vive lejos o ingresa poco); familia López: sí (vive lejos o ingresa poco).
