@@ -2603,5 +2603,61 @@
   "truco": "Comprueba cada caso con la norma: familia Navarro: no (ya recibe otra ayuda); familia García: no (ni vive lejos ni ingresa poco); familia Ortega: sí (vive lejos o ingresa poco); familia López: sí (vive lejos o ingresa poco).",
   "imagen": null,
   "tiempo": 60
+ },
+ {
+  "id": "b9afdf3ce6",
+  "test": "psicotecnico_062_media.pdf",
+  "numero": 62,
+  "fecha": "2026-12-28",
+  "modo": "diario",
+  "n": 3,
+  "subtipo": "condicional",
+  "dificultad": "media",
+  "enunciado": "A partir de lo anterior, ¿qué se puede afirmar con seguridad?",
+  "texto": [
+   "La confederación hidrográfica publica su plan de actuación ante crecidas.",
+   "Según el documento, si el río supera la cota de alerta, entonces se abren las compuertas del embalse. Además, siempre que se abren las compuertas del embalse, se avisa a los vecinos de la ribera. No se menciona ninguna otra circunstancia que lleve a esos resultados.",
+   "En la última revisión se constató lo siguiente: no se avisa a los vecinos de la ribera."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "El río no supera la cota de alerta",
+   "Se abren las compuertas del embalse",
+   "El río supera la cota de alerta",
+   "El río supera la cota de alerta y no se abren las compuertas del embalse"
+  ],
+  "correcta": "A",
+  "truco": "Si el río supera la cota de alerta, entonces se avisa a los vecinos de la ribera (por la cadena). Como no se avisa a los vecinos de la ribera, no puede haber ocurrido que el río supera la cota de alerta: el río no supera la cota de alerta.",
+  "imagen": null,
+  "tiempo": 60
+ },
+ {
+  "id": "dee6265cdf",
+  "test": "psicotecnico_062_media.pdf",
+  "numero": 62,
+  "fecha": "2026-12-28",
+  "modo": "diario",
+  "n": 24,
+  "subtipo": "condicional",
+  "dificultad": "media",
+  "enunciado": "A partir de lo anterior, ¿qué se puede afirmar con seguridad?",
+  "texto": [
+   "El reglamento del club deportivo fija cómo se abre la venta de entradas.",
+   "Según el documento, si el equipo gana el sábado, entonces el equipo se clasifica para la final. Además, siempre que el equipo se clasifica para la final, el club abre la venta de entradas. No se menciona ninguna otra circunstancia que lleve a esos resultados.",
+   "En la última revisión se constató lo siguiente: el club no abre la venta de entradas."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "El equipo se clasifica para la final",
+   "El equipo gana el sábado",
+   "El equipo gana el sábado y el equipo no se clasifica para la final",
+   "El equipo no gana el sábado"
+  ],
+  "correcta": "D",
+  "truco": "Si el equipo gana el sábado, entonces el club abre la venta de entradas (por la cadena). Como el club no abre la venta de entradas, no puede haber ocurrido que el equipo gana el sábado: el equipo no gana el sábado.",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

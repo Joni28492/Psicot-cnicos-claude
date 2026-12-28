@@ -1,6 +1,6 @@
 # Codificación
 
-152 ejercicios · fácil: 60 · media: 70 · difícil: 22
+157 ejercicios · fácil: 62 · media: 72 · difícil: 23
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1825,3 +1825,63 @@ Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra MAR?
 - D) 32
 
 **Respuesta: B.** Posiciones: 13(M) + 1(A) + 19(R) = 33. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## e11dc6a014 · fácil · valor_palabra
+*Test 062 (2026-12-28), ejercicio 1*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra OJO?
+
+- A) 40
+- B) 43
+- C) 42
+- D) 41
+
+**Respuesta: C.** Posiciones: 16(O) + 10(J) + 16(O) = 42. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## f036c940c0 · fácil · valor_palabra
+*Test 062 (2026-12-28), ejercicio 2*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra LUNA?
+
+- A) 49
+- B) 48
+- C) 52
+- D) 50
+
+**Respuesta: A.** Posiciones: 12(L) + 22(U) + 14(N) + 1(A) = 49. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.
+
+## 099b603a0f · difícil · renombrar
+*Test 062 (2026-12-28), ejercicio 7*
+
+Llamamos negro al blanco, rojo al negro y blanco al rojo. Con esos nombres, ¿de qué color es la nieve?
+
+- A) negro
+- B) verde
+- C) rojo
+- D) azul
+
+**Respuesta: A.** La nieve es blanco de verdad, y a ese color ahora lo llamamos negro.
+
+## c8bd972764 · media · vocales
+*Test 062 (2026-12-28), ejercicio 17*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe CAMISA?
+
+- A) C5M3S5
+- B) 131
+- C) C1M3S1
+- D) 1S3M1C
+
+**Respuesta: C.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 846d6e5641 · media · digitos
+*Test 062 (2026-12-28), ejercicio 20*
+
+En un código, BNSA = 5394 y BTDN = 5173. Con el mismo código, ¿cómo se escribe STSN?
+
+- A) 3919
+- B) 9194
+- C) 9193
+- D) 1993
+
+**Respuesta: C.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: A=4, B=5, D=7, N=3, S=9, T=1.

@@ -5056,5 +5056,101 @@
   "truco": "Se fija a una persona y las demás se ordenan: (5−1)! = 24.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "3101c8059b",
+  "test": "psicotecnico_062_media.pdf",
+  "numero": 62,
+  "fecha": "2026-12-28",
+  "modo": "diario",
+  "n": 9,
+  "subtipo": "permutaciones",
+  "dificultad": "facil",
+  "enunciado": "¿De cuántas formas se pueden colocar 7 banderas distintas en un mástil, una encima de otra?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "49",
+   "2.520",
+   "720",
+   "5.040"
+  ],
+  "correcta": "D",
+  "truco": "Se usan todos y el orden importa: 7! = 7×6×5×4×3×2×1 = 5.040.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "b682a03a16",
+  "test": "psicotecnico_062_media.pdf",
+  "numero": 62,
+  "fecha": "2026-12-28",
+  "modo": "diario",
+  "n": 12,
+  "subtipo": "combinaciones",
+  "dificultad": "media",
+  "enunciado": "¿Cuántos triángulos distintos se pueden dibujar uniendo 7 puntos de un círculo de 3 en 3?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "35",
+   "210",
+   "21",
+   "343"
+  ],
+  "correcta": "A",
+  "truco": "El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "1e734a3d73",
+  "test": "psicotecnico_062_media.pdf",
+  "numero": 62,
+  "fecha": "2026-12-28",
+  "modo": "diario",
+  "n": 15,
+  "subtipo": "variaciones",
+  "dificultad": "media",
+  "enunciado": "Con 9 libros distintos se llenan 3 huecos de una estantería, uno por hueco. ¿De cuántas formas distintas?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "729",
+   "504",
+   "362.880",
+   "84"
+  ],
+  "correcta": "B",
+  "truco": "9 elementos en 3 espacios sin repetir, importa el orden: 9×8×7 = 504 (empiezas con 9 opciones y cada espacio tiene una menos).",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "466c9595f6",
+  "test": "psicotecnico_062_media.pdf",
+  "numero": 62,
+  "fecha": "2026-12-28",
+  "modo": "diario",
+  "n": 23,
+  "subtipo": "permutaciones",
+  "dificultad": "dificil",
+  "enunciado": "¿De cuántas formas se pueden sentar 6 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "720",
+   "24",
+   "120",
+   "36"
+  ],
+  "correcta": "C",
+  "truco": "Se fija a una persona y las demás se ordenan: (6−1)! = 120.",
+  "imagen": null,
+  "tiempo": 20
  }
 ]

@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-101 ejercicios · fácil: 13 · media: 36 · difícil: 52
+103 ejercicios · fácil: 13 · media: 38 · difícil: 52
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1641,3 +1641,39 @@ Según el texto, ¿cuántos profesionales tenía el área de Urgencias en 2020?
 - D) 2
 
 **Respuesta: D.** Comprueba cada caso con la norma: familia Navarro: no (ya recibe otra ayuda); familia García: no (ni vive lejos ni ingresa poco); familia Ortega: sí (vive lejos o ingresa poco); familia López: sí (vive lejos o ingresa poco).
+
+## b9afdf3ce6 · media · condicional
+*Test 062 (2026-12-28), ejercicio 3*
+
+> La confederación hidrográfica publica su plan de actuación ante crecidas.
+
+> Según el documento, si el río supera la cota de alerta, entonces se abren las compuertas del embalse. Además, siempre que se abren las compuertas del embalse, se avisa a los vecinos de la ribera. No se menciona ninguna otra circunstancia que lleve a esos resultados.
+
+> En la última revisión se constató lo siguiente: no se avisa a los vecinos de la ribera.
+
+A partir de lo anterior, ¿qué se puede afirmar con seguridad?
+
+- A) El río no supera la cota de alerta
+- B) Se abren las compuertas del embalse
+- C) El río supera la cota de alerta
+- D) El río supera la cota de alerta y no se abren las compuertas del embalse
+
+**Respuesta: A.** Si el río supera la cota de alerta, entonces se avisa a los vecinos de la ribera (por la cadena). Como no se avisa a los vecinos de la ribera, no puede haber ocurrido que el río supera la cota de alerta: el río no supera la cota de alerta.
+
+## dee6265cdf · media · condicional
+*Test 062 (2026-12-28), ejercicio 24*
+
+> El reglamento del club deportivo fija cómo se abre la venta de entradas.
+
+> Según el documento, si el equipo gana el sábado, entonces el equipo se clasifica para la final. Además, siempre que el equipo se clasifica para la final, el club abre la venta de entradas. No se menciona ninguna otra circunstancia que lleve a esos resultados.
+
+> En la última revisión se constató lo siguiente: el club no abre la venta de entradas.
+
+A partir de lo anterior, ¿qué se puede afirmar con seguridad?
+
+- A) El equipo se clasifica para la final
+- B) El equipo gana el sábado
+- C) El equipo gana el sábado y el equipo no se clasifica para la final
+- D) El equipo no gana el sábado
+
+**Respuesta: D.** Si el equipo gana el sábado, entonces el club abre la venta de entradas (por la cadena). Como el club no abre la venta de entradas, no puede haber ocurrido que el equipo gana el sábado: el equipo no gana el sábado.

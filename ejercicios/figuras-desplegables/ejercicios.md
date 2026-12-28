@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-106 ejercicios · fácil: 16 · media: 23 · difícil: 67
+110 ejercicios · fácil: 16 · media: 26 · difícil: 68
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -955,3 +955,39 @@
 ![ejercicio](img/c943794115.png)
 
 **Respuesta: B.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 8584fdbf0f · media · figura
+*Test 062 (2026-12-28), ejercicio 27*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/8584fdbf0f.png)
+
+**Respuesta: A.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 75f79699ff · difícil · figura
+*Test 062 (2026-12-28), ejercicio 28*
+
+¿Qué figura se forma al plegar este desarrollo? (octaedro)
+
+![ejercicio](img/75f79699ff.png)
+
+**Respuesta: C.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 17b3777847 · media · figura
+*Test 062 (2026-12-28), ejercicio 30*
+
+¿Qué desarrollo forma esta figura? (cubo)
+
+![ejercicio](img/17b3777847.png)
+
+**Respuesta: D.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## b25cdab3ee · media · figura
+*Test 062 (2026-12-28), ejercicio 34*
+
+¿Qué figura se forma al plegar este desarrollo? (cubo)
+
+![ejercicio](img/b25cdab3ee.png)
+
+**Respuesta: C.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.

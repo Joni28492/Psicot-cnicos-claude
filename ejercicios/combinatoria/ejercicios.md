@@ -1,6 +1,6 @@
 # Combinatoria
 
-218 ejercicios · fácil: 74 · media: 97 · difícil: 47
+222 ejercicios · fácil: 75 · media: 99 · difícil: 48
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2617,3 +2617,51 @@ De 7 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos
 - D) 6
 
 **Respuesta: C.** Se fija a una persona y las demás se ordenan: (5−1)! = 24.
+
+## 3101c8059b · fácil · permutaciones
+*Test 062 (2026-12-28), ejercicio 9*
+
+¿De cuántas formas se pueden colocar 7 banderas distintas en un mástil, una encima de otra?
+
+- A) 49
+- B) 2.520
+- C) 720
+- D) 5.040
+
+**Respuesta: D.** Se usan todos y el orden importa: 7! = 7×6×5×4×3×2×1 = 5.040.
+
+## b682a03a16 · media · combinaciones
+*Test 062 (2026-12-28), ejercicio 12*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 7 puntos de un círculo de 3 en 3?
+
+- A) 35
+- B) 210
+- C) 21
+- D) 343
+
+**Respuesta: A.** El orden no importa: 7×6×5 ÷ 3! = 210 ÷ 6 = 35.
+
+## 1e734a3d73 · media · variaciones
+*Test 062 (2026-12-28), ejercicio 15*
+
+Con 9 libros distintos se llenan 3 huecos de una estantería, uno por hueco. ¿De cuántas formas distintas?
+
+- A) 729
+- B) 504
+- C) 362.880
+- D) 84
+
+**Respuesta: B.** 9 elementos en 3 espacios sin repetir, importa el orden: 9×8×7 = 504 (empiezas con 9 opciones y cada espacio tiene una menos).
+
+## 466c9595f6 · difícil · permutaciones
+*Test 062 (2026-12-28), ejercicio 23*
+
+¿De cuántas formas se pueden sentar 6 personas alrededor de una mesa redonda si solo importa quién está al lado de quién (los giros no cuentan)?
+
+- A) 720
+- B) 24
+- C) 120
+- D) 36
+
+**Respuesta: C.** Se fija a una persona y las demás se ordenan: (6−1)! = 120.

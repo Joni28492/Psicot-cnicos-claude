@@ -1,6 +1,6 @@
 # Reglas de tres
 
-195 ejercicios · fácil: 60 · media: 91 · difícil: 44
+200 ejercicios · fácil: 62 · media: 93 · difícil: 45
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -2341,3 +2341,63 @@ Con 3 cajeros se atiende la cola en 15 minutos. ¿Cuántos minutos con 5 cajeros
 - D) 9 minutos
 
 **Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 3 × 15 = 45; 45 ÷ 5 = 9.
+
+## 5597fb3e16 · fácil · directa
+*Test 062 (2026-12-28), ejercicio 4*
+
+6 kg de naranjas cuestan 15 €. ¿Cuánto cuestan 7 kg?
+
+- A) 17,5 €
+- B) 18,5 €
+- C) 30 €
+- D) 16 €
+
+**Respuesta: A.** Busca el valor de una unidad: 15 ÷ 6 = 2,5; luego ×7. No sumes la diferencia (1) al resultado.
+
+## a7029b0061 · difícil · trabajo_conjunto
+*Test 062 (2026-12-28), ejercicio 6*
+
+Una impresora hace un trabajo en 12 min y otra en 4 min. ¿Cuánto tardan las dos juntas?
+
+- A) 3 min
+- B) 16 min
+- C) 8 min
+- D) 2 min
+
+**Respuesta: A.** Suma lo que hace cada uno en una hora: 1/12 + 1/4 = 16/48 ⇒ tardan 48/16 = 3. Atajo: producto ÷ suma.
+
+## 876f246a36 · media · compuesta
+*Test 062 (2026-12-28), ejercicio 18*
+
+3 máquinas fabrican 54 piezas en 6 horas. ¿Cuántas piezas fabrican 7 máquinas en 2 horas?
+
+- A) 41
+- B) 18
+- C) 42
+- D) 126
+
+**Respuesta: C.** Piezas por máquina y hora: 54 ÷ (3×6) = 3. Luego 7×2×3 = 42.
+
+## 9f529bb546 · media · inversa
+*Test 062 (2026-12-28), ejercicio 19*
+
+Un tren a 8 km/h tarda 8 h en llegar. ¿Cuántas horas tardará a 4 km/h?
+
+- A) 16 h
+- B) 4 h
+- C) 14 h
+- D) 13 h
+
+**Respuesta: A.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 8 = 64; 64 ÷ 4 = 16.
+
+## 1332e5142c · fácil · directa
+*Test 062 (2026-12-28), ejercicio 22*
+
+Un grifo vierte 15 litros en 6 minutos. ¿Cuántos litros vierte en 5 minutos?
+
+- A) 18 litros
+- B) 12,5 litros
+- C) 14 litros
+- D) 13,5 litros
+
+**Respuesta: B.** Busca el valor de una unidad: 15 ÷ 6 = 2,5; luego ×5. No sumes la diferencia (-1) al resultado.

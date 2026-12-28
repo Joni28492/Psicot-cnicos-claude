@@ -1,6 +1,6 @@
 # Series
 
-245 ejercicios · fácil: 70 · media: 124 · difícil: 51
+252 ejercicios · fácil: 73 · media: 128 · difícil: 51
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -3431,3 +3431,101 @@
 - D) 45
 
 **Respuesta: D.** Números triangulares: se suma 1 más cada vez a la diferencia anterior (n·(n+1)/2).
+
+## c9e04ac23f · fácil · num_geometrica
+*Test 062 (2026-12-28), ejercicio 5*
+
+¿Qué número continúa la serie?
+
+**1, 2, 4, 8, 16, ?**
+
+- A) 64
+- B) 32
+- C) 24
+- D) 42
+
+**Respuesta: B.** Cada término se multiplica por 2.
+
+## c1f96fabbe · media · num_alternas
+*Test 062 (2026-12-28), ejercicio 10*
+
+¿Qué número continúa la serie?
+
+**8, 45, 11, 43, 14, 41, 17, ?**
+
+- A) 20
+- B) 40
+- C) 37
+- D) 39
+
+**Respuesta: D.** Dos series entrelazadas: lugares impares +3, lugares pares -2. Toca un lugar par: 41 -2 = 39.
+
+## c33ebc3af6 · media · num_creciente
+*Test 062 (2026-12-28), ejercicio 11*
+
+¿Qué número continúa la serie?
+
+**1, 4, 10, 19, 31, ?**
+
+- A) 43
+- B) 46
+- C) 36
+- D) 44
+
+**Respuesta: B.** Las diferencias son 3, 6, 9, 12… y crecen 3 cada vez: la siguiente es +15.
+
+## 186f3a9471 · media · num_creciente
+*Test 062 (2026-12-28), ejercicio 13*
+
+¿Qué número continúa la serie?
+
+**17, 18, 22, 29, 39, ?**
+
+- A) 49
+- B) 62
+- C) 47
+- D) 52
+
+**Respuesta: D.** Las diferencias son 1, 4, 7, 10… y crecen 3 cada vez: la siguiente es +13.
+
+## c4e057eac7 · media · num_creciente
+*Test 062 (2026-12-28), ejercicio 14*
+
+¿Qué número continúa la serie?
+
+**8, 9, 11, 14, 18, ?**
+
+- A) 33
+- B) 22
+- C) 21
+- D) 23
+
+**Respuesta: D.** Las diferencias son 1, 2, 3, 4… y crecen 1 cada vez: la siguiente es +5.
+
+## 67d4cb32fa · fácil · num_geometrica
+*Test 062 (2026-12-28), ejercicio 16*
+
+¿Qué número continúa la serie?
+
+**1, 3, 9, 27, 81, ?**
+
+- A) 108
+- B) 243
+- C) 135
+- D) 242
+
+**Respuesta: B.** Cada término se multiplica por 3.
+
+## ad34b9dea6 · fácil · letras_salto
+*Test 062 (2026-12-28), ejercicio 21*
+
+¿Qué letra continúa la serie?
+
+**V, S, P, N, K, ?**
+
+- A) E
+- B) K
+- C) H
+- D) J
+
+**Respuesta: C.** Cada letra retrocede 3 posiciones.
