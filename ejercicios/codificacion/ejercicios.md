@@ -1,6 +1,6 @@
 # Codificación
 
-157 ejercicios · fácil: 62 · media: 72 · difícil: 23
+162 ejercicios · fácil: 63 · media: 74 · difícil: 25
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1885,3 +1885,63 @@ En un código, BNSA = 5394 y BTDN = 5173. Con el mismo código, ¿cómo se escri
 - D) 1993
 
 **Respuesta: C.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: A=4, B=5, D=7, N=3, S=9, T=1.
+
+## 64e35865c2 · fácil · cesar
+*Test 063 (2026-12-29), ejercicio 3*
+
+En un código, LAGO se escribe NCIQ. Con el mismo código, ¿cómo se escribe MANO?
+
+- A) NBÑP
+- B) ODPR
+- C) OCPQ
+- D) ÑCOQ
+
+**Respuesta: D.** Cada letra se desplaza +2 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 7e03993748 · media · vocales
+*Test 063 (2026-12-29), ejercicio 4*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe VENTANA?
+
+- A) 1N1TN2V
+- B) V4NT5N5
+- C) 211
+- D) V2NT1N1
+
+**Respuesta: D.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 6d118e4d4f · difícil · renombrar
+*Test 063 (2026-12-29), ejercicio 7*
+
+Llamamos amarillo al negro, rojo al amarillo y negro al rojo. Con esos nombres, ¿de qué color es el carbón?
+
+- A) amarillo
+- B) rojo
+- C) verde
+- D) azul
+
+**Respuesta: A.** El carbón es negro de verdad, y a ese color ahora lo llamamos amarillo.
+
+## 18035438dd · difícil · renombrar
+*Test 063 (2026-12-29), ejercicio 21*
+
+Llamamos verde al negro, rojo al verde y negro al rojo. Con esos nombres, ¿de qué color es el carbón?
+
+- A) verde
+- B) rojo
+- C) azul
+- D) amarillo
+
+**Respuesta: A.** El carbón es negro de verdad, y a ese color ahora lo llamamos verde.
+
+## b055d7c0a2 · media · vocales
+*Test 063 (2026-12-29), ejercicio 29*
+
+Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonantes no cambian. ¿Cómo se escribe CAMINO?
+
+- A) 134
+- B) 4N3M1C
+- C) C1M3N4
+- D) C5M3N2
+
+**Respuesta: C.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.

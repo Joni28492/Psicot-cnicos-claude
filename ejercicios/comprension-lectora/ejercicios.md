@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-103 ejercicios · fácil: 13 · media: 38 · difícil: 52
+109 ejercicios · fácil: 14 · media: 41 · difícil: 54
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1677,3 +1677,101 @@ A partir de lo anterior, ¿qué se puede afirmar con seguridad?
 - D) El equipo no gana el sábado
 
 **Respuesta: D.** Si el equipo gana el sábado, entonces el club abre la venta de entradas (por la cadena). Como el club no abre la venta de entradas, no puede haber ocurrido que el equipo gana el sábado: el equipo no gana el sábado.
+
+## 003fd98a42 · media · texto_largo
+*Test 063 (2026-12-29), ejercicio 9*
+
+> La Cooperativa Agraria de Santa Marina, fundado en 1984, organiza su actividad en cuatro áreas: Fruta, Hortalizas, Cereal y Aceite. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los socios, y la edición de 2023 dedica un apartado extenso a explicar qué ha cambiado respecto a 2022. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2022, porque entonces se contabilizaba de otro modo.
+
+> En 2022, el área de Fruta contaba con 60 trabajadores. El área de Hortalizas tenía tres cuartas partes de los trabajadores del área de Fruta. El área de Cereal tenía 30 trabajadores más que el área de Hortalizas. El área de Aceite tenía 10 trabajadores menos que el área de Cereal. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2023, la plantilla evolucionó de forma desigual: el área de Fruta redujo su plantilla un 20%; el área de Hortalizas mantuvo su plantilla; el área de Cereal mantuvo su plantilla; el área de Aceite aumentó su plantilla un 20%. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2023 fue de 32 millones de euros. Su reparto fue el siguiente: el área de Fruta recibió un octavo, el área de Hortalizas recibió un octavo, el área de Cereal recibió la mitad, y el resto se destinó al área de Aceite. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2023, medida en toneladas procesadas, el área de Fruta alcanzó 432, el área de Hortalizas alcanzó 225, el área de Cereal alcanzó 525, el área de Aceite alcanzó 1.014. En conjunto, la actividad total de 2023 fue un 50% superior a la de 2022. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los trabajadores de nueva incorporación se ha retrasado, que el área de Hortalizas depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2025, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2023 más de 7 toneladas procesadas por cada profesional y contar con un presupuesto inferior a 8 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 1.600 socios encuestados: el 80% se declaró satisfecho con el servicio de la cooperativa y, de entre estos, el 20% lo valoró como «excelente». La junta que aprobó la memoria se celebró el viernes 10 de marzo de 2023; la auditoría externa comenzó 30 días después de la junta, y el informe de la auditoría se entregó 10 días después de su comienzo.
+
+¿Cuál de las siguientes afirmaciones es cierta según el texto?
+
+- A) El área de Hortalizas registró más toneladas procesadas en total que el área de Cereal.
+- B) Al terminar 2023, el área de Cereal tenía más trabajadores que el área de Aceite.
+- C) El área de Cereal recibió más presupuesto que el área de Aceite.
+- D) El área de Hortalizas registró más toneladas procesadas en total que el área de Aceite.
+
+**Respuesta: C.** Comprobando con las cifras del texto, solo es cierta: «El área de Cereal recibió más presupuesto que el área de Aceite.»
+
+## f0c8123622 · difícil · texto_largo
+*Test 063 (2026-12-29), ejercicio 10*
+
+*(Pregunta sobre el texto del grupo 90f542ad, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es FALSA según el texto?
+
+- A) El área de Fruta recibió más presupuesto que el área de Cereal.
+- B) Al terminar 2023, el área de Aceite tenía más trabajadores que el área de Cereal.
+- C) Alguna de las áreas redujo su plantilla en 2023.
+- D) El área de Fruta registró más toneladas procesadas en total que el área de Hortalizas.
+
+**Respuesta: A.** Las otras tres se comprueban con las cifras del texto; la falsa es: «El área de Fruta recibió más presupuesto que el área de Cereal.»
+
+## 30b62dfd78 · media · texto_largo
+*Test 063 (2026-12-29), ejercicio 11*
+
+*(Pregunta sobre el texto del grupo 90f542ad, más arriba.)*
+
+¿Qué cantidad, en millones de euros, recibió el área de Aceite?
+
+- A) 18
+- B) 8
+- C) 24
+- D) 4
+
+**Respuesta: B.** Las tres primeras áreas suman 24 de 32; el resto, 8 millones.
+
+## f1839e5cfb · media · texto_largo
+*Test 063 (2026-12-29), ejercicio 12*
+
+*(Pregunta sobre el texto del grupo 90f542ad, más arriba.)*
+
+¿Cuántos trabajadores sumaban las cuatro áreas al terminar 2023?
+
+- A) 246
+- B) 236
+- C) 245
+- D) 266
+
+**Respuesta: A.** Suma de las plantillas actualizadas: 48 + 45 + 75 + 78 = 246.
+
+## 67fba12431 · difícil · texto_largo
+*Test 063 (2026-12-29), ejercicio 13*
+
+*(Pregunta sobre el texto del grupo 90f542ad, más arriba.)*
+
+¿Cuántas toneladas procesadas se registraron en total en 2022?
+
+- A) 2.196
+- B) 2.146
+- C) 1.464
+- D) 1.098
+
+**Respuesta: C.** El total de 2023 (2.196) es un 50% mayor que el anterior: 2.196 ÷ 1.5 = 1.464.
+
+## 822ef9f765 · fácil · texto_largo
+*Test 063 (2026-12-29), ejercicio 14*
+
+*(Pregunta sobre el texto del grupo 90f542ad, más arriba.)*
+
+Según el texto, ¿cuántos trabajadores tenía el área de Hortalizas en 2022?
+
+- A) 60
+- B) 55
+- C) 42
+- D) 45
+
+**Respuesta: D.** Hortalizas se define a partir de Fruta (60): resulta 45.

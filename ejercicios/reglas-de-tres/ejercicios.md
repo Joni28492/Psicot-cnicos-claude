@@ -1,6 +1,6 @@
 # Reglas de tres
 
-200 ejercicios · fácil: 62 · media: 93 · difícil: 45
+205 ejercicios · fácil: 63 · media: 96 · difícil: 46
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -2401,3 +2401,63 @@ Un grifo vierte 15 litros en 6 minutos. ¿Cuántos litros vierte en 5 minutos?
 - D) 13,5 litros
 
 **Respuesta: B.** Busca el valor de una unidad: 15 ÷ 6 = 2,5; luego ×5. No sumes la diferencia (-1) al resultado.
+
+## 330cf7a875 · difícil · trabajo_conjunto
+*Test 063 (2026-12-29), ejercicio 8*
+
+Ana pinta una pared en 6 h y Luis en 12 h. ¿Cuánto tardan trabajando juntos?
+
+- A) 6 h
+- B) 18 h
+- C) 4 h
+- D) 9 h
+
+**Respuesta: C.** Suma lo que hace cada uno en una hora: 1/6 + 1/12 = 18/72 ⇒ tardan 72/18 = 4. Atajo: producto ÷ suma.
+
+## d0b15af51b · media · inversa
+*Test 063 (2026-12-29), ejercicio 18*
+
+Con 4 cajeros se atiende la cola en 20 minutos. ¿Cuántos minutos con 5 cajeros?
+
+- A) 18 minutos
+- B) 21 minutos
+- C) 16 minutos
+- D) 25 minutos
+
+**Respuesta: C.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 4 × 20 = 80; 80 ÷ 5 = 16.
+
+## 9a5a309562 · media · inversa
+*Test 063 (2026-12-29), ejercicio 19*
+
+6 bombas vacían una piscina en 12 horas. ¿Cuántas horas tardarían 12 bombas?
+
+- A) 8 horas
+- B) 1 horas
+- C) 6 horas
+- D) 24 horas
+
+**Respuesta: C.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 6 × 12 = 72; 72 ÷ 12 = 6.
+
+## 40bdd5af49 · media · compuesta
+*Test 063 (2026-12-29), ejercicio 22*
+
+6 máquinas fabrican 84 piezas en 2 horas. ¿Cuántas piezas fabrican 7 máquinas en 5 horas?
+
+- A) 98
+- B) 210
+- C) 245
+- D) 248
+
+**Respuesta: C.** Piezas por máquina y hora: 84 ÷ (6×2) = 7. Luego 7×5×7 = 245.
+
+## 42bf050bff · fácil · directa
+*Test 063 (2026-12-29), ejercicio 24*
+
+En un mapa, 5 cm equivalen a 7,5 km. ¿A cuántos km equivalen 12 cm?
+
+- A) 14,5 km
+- B) 19 km
+- C) 18 km
+- D) 15 km
+
+**Respuesta: C.** Busca el valor de una unidad: 7,5 ÷ 5 = 1,5; luego ×12. No sumes la diferencia (7) al resultado.

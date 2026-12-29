@@ -1,6 +1,6 @@
 # Porcentajes
 
-205 ejercicios · fácil: 58 · media: 120 · difícil: 27
+210 ejercicios · fácil: 58 · media: 125 · difícil: 27
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2461,3 +2461,63 @@ En una clase de 240 alumnos, el 10% son chicas y de ellas el 50% lleva gafas. ¿
 - D) 700%
 
 **Respuesta: B.** 10/80 se simplifica a 1/8 = 12,5%.
+
+## f4848253d3 · media · iva
+*Test 063 (2026-12-29), ejercicio 5*
+
+Un producto cuesta 88 € con un IVA del 10%. ¿Cuánto costaba sin IVA?
+
+- A) 90 €
+- B) 80 €
+- C) 78 €
+- D) 79 €
+
+**Respuesta: B.** El precio con IVA es el 110% del original: 88 ÷ 1,1 = 80. Restar el 10% al precio final es el error típico.
+
+## 6e7fc6bc0a · media · variacion
+*Test 063 (2026-12-29), ejercicio 15*
+
+Un valor pasa de 56 a 42. ¿En qué porcentaje disminuye?
+
+- A) 25%
+- B) 50%
+- C) 12,5%
+- D) 33⅓%
+
+**Respuesta: A.** Diferencia 14 sobre el valor de partida (56): 1/4 = 25%. Siempre se divide entre el valor inicial.
+
+## 83d5c79bd9 · media · descuentos
+*Test 063 (2026-12-29), ejercicio 16*
+
+Una chaqueta de 60 € tiene un 10% de descuento y, sobre el nuevo precio, otro 50%. ¿Cuánto cuesta?
+
+- A) 31 €
+- B) 54 €
+- C) 24 €
+- D) 27 €
+
+**Respuesta: D.** No se suman (60%): se multiplican 90% × 50% = 45% del precio ⇒ 27 €.
+
+## c5bd471991 · media · porcentaje_inverso
+*Test 063 (2026-12-29), ejercicio 17*
+
+El 16⅔% de un número es 30. ¿Cuál es el número?
+
+- A) 60
+- B) 150
+- C) 180
+- D) 120
+
+**Respuesta: C.** 16⅔% = 1/6: 30 son 1 partes de 6. Una parte = 30; el total = 180.
+
+## 9d023961f7 · media · variacion
+*Test 063 (2026-12-29), ejercicio 25*
+
+Un valor pasa de 40 a 20. ¿En qué porcentaje disminuye?
+
+- A) 25%
+- B) 50%
+- C) 60%
+- D) 100%
+
+**Respuesta: B.** Diferencia 20 sobre el valor de partida (40): 1/2 = 50%. Siempre se divide entre el valor inicial.

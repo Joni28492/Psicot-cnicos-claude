@@ -1,6 +1,6 @@
 # Problemas
 
-263 ejercicios · fácil: 90 · media: 119 · difícil: 54
+271 ejercicios · fácil: 93 · media: 122 · difícil: 56
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -3157,3 +3157,99 @@ Un padre tiene 3 veces los años de su hijo y entre los dos suman 44. ¿Cuántos
 - D) 22
 
 **Respuesta: A.** El total son 3+1 = 4 partes iguales: 44 ÷ 4 = 11 (hijo). Padre: 3×11 = 33.
+
+## f02aa3dcc8 · difícil · encuentro
+*Test 063 (2026-12-29), ejercicio 1*
+
+Dos trenes salen a la vez de dos ciudades separadas 400 km y avanzan el uno hacia el otro a 45 y 35 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 8 h
+- B) 5 h
+- C) 11 h
+- D) 7 h
+
+**Respuesta: B.** Se acercan a 45+35 = 80 km/h: 400 ÷ 80 = 5 h.
+
+## e7e8c91228 · media · ecuacion
+*Test 063 (2026-12-29), ejercicio 2*
+
+La mitad de un número más 15 es igual a sus tres cuartas partes. ¿Qué número es?
+
+- A) 120
+- B) 61
+- C) 60
+- D) 58
+
+**Respuesta: C.** x/2 + 15 = 3x/4 ⇒ 15 = x/4 ⇒ x = 60.
+
+## 398476fcdb · media · combinatoria
+*Test 063 (2026-12-29), ejercicio 6*
+
+De un grupo de 7 personas hay que elegir 3 para formar una comisión (sin cargos distintos). ¿Cuántas comisiones posibles hay?
+
+- A) 42
+- B) 35
+- C) 210
+- D) 21
+
+**Respuesta: B.** Combinaciones: 7!/(3!·4!) = 35. Si importara el orden serían 210.
+
+## 7b67e39fd3 · fácil · mas_que
+*Test 063 (2026-12-29), ejercicio 20*
+
+Juan tiene 20 libros más que Sara, y entre los dos suman 100. ¿Cuántos tiene Sara?
+
+- A) 80
+- B) 40
+- C) 30
+- D) 50
+
+**Respuesta: B.** Quita la diferencia al total: 100 − 20 = 80, a medias = 40 (el menor). El mayor es 40 + 20 = 60.
+
+## 8776c4c5f2 · fácil · cabezas_patas
+*Test 063 (2026-12-29), ejercicio 23*
+
+En una granja hay gallinas y conejos. En total hay 20 cabezas y 74 patas. ¿Cuántos conejos hay?
+
+- A) 3
+- B) 17
+- C) 34
+- D) 21
+
+**Respuesta: B.** Supón que todos son del tipo menor (2): 20×2 = 40. Sobran 34, y cada cambio añade 2. 34 ÷ 2 = 17 conejos.
+
+## c91ffd97e2 · fácil · cabezas_patas
+*Test 063 (2026-12-29), ejercicio 26*
+
+Se venden 16 entradas, unas de 5 € y otras de 3 €, y se recaudan 64 €. ¿Cuántas entradas de 5 € se vendieron?
+
+- A) 16
+- B) 8
+- C) 3
+- D) 12
+
+**Respuesta: B.** Supón que todos son del tipo menor (3): 16×3 = 48. Sobran 16, y cada cambio añade 2. 16 ÷ 2 = 8 entradas de 5 €.
+
+## 0e32a52152 · media · ecuacion
+*Test 063 (2026-12-29), ejercicio 27*
+
+x/2 + x/3 = 40. ¿Cuánto vale x?
+
+- A) 58
+- B) 48
+- C) 50
+- D) 53
+
+**Respuesta: B.** x/2 + x/3 = 5x/6 = 40 ⇒ x = 40×6/5 = 48.
+
+## 7546ea2f2c · difícil · edades
+*Test 063 (2026-12-29), ejercicio 28*
+
+Ahora una madre tiene 4 veces la edad de su hija. Dentro de 5 años tendrá 3 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 10
+- B) 5
+- C) 15
+- D) 40
+
+**Respuesta: A.** Con x = edad de la hija: 4x + 5 = 3(x + 5) ⇒ x = 10 ⇒ x = 10. Comprobación: madre 40, dentro de 5 años 45 = 3×15.
