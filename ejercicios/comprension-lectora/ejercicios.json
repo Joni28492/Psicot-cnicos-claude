@@ -2812,5 +2812,33 @@
   "truco": "Hortalizas se define a partir de Fruta (60): resulta 45.",
   "imagen": null,
   "tiempo": 75
+ },
+ {
+  "id": "9adcb9ec4a",
+  "test": "psicotecnico_064_dificil.pdf",
+  "numero": 64,
+  "fecha": "2026-12-30",
+  "modo": "diario",
+  "n": 5,
+  "subtipo": "cifras",
+  "dificultad": "media",
+  "enunciado": "¿Cuál fue la cifra de préstamos de libros de junio?",
+  "texto": [
+   "La biblioteca del barrio lleva un registro mensual de préstamos de libros. En marzo anotó 1.200.",
+   "En abril, la cifra bajó un 50% respecto a marzo.",
+   "En mayo, la cifra subió un 50% respecto a abril. En junio, la cifra bajó un 10% respecto a mayo. Todas las variaciones se calculan sobre el mes inmediatamente anterior."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "1.200",
+   "810",
+   "900",
+   "1.080"
+  ],
+  "correcta": "B",
+  "truco": "marzo: 1.200 → abril: 600 → mayo: 900 → junio: 810. Cada porcentaje se aplica al mes anterior, no al de partida.",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

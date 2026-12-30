@@ -1,6 +1,6 @@
 # Series
 
-252 ejercicios · fácil: 73 · media: 128 · difícil: 51
+261 ejercicios · fácil: 74 · media: 132 · difícil: 55
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -3529,3 +3529,129 @@
 - D) J
 
 **Respuesta: C.** Cada letra retrocede 3 posiciones.
+
+## e91e026992 · difícil · num_dos_operaciones
+*Test 064 (2026-12-30), ejercicio 1*
+
+¿Qué número continúa la serie?
+
+**5, 9, 18, 22, 44, ?**
+
+- A) 88
+- B) 48
+- C) 66
+- D) 46
+
+**Respuesta: B.** Se alternan dos operaciones: +4 y ×2.
+
+## 5d5b17fe9f · difícil · num_operaciones
+*Test 064 (2026-12-30), ejercicio 4*
+
+¿Qué número continúa la serie?
+
+**2, 8, 26, 80, 242, ?**
+
+- A) 723
+- B) 728
+- C) 726
+- D) 404
+
+**Respuesta: B.** Cada término = anterior ×3 +2.
+
+## 3146b2b564 · media · num_alternas
+*Test 064 (2026-12-30), ejercicio 11*
+
+¿Qué número continúa la serie?
+
+**8, 49, 13, 45, 18, 41, 23, ?**
+
+- A) 36
+- B) 37
+- C) 28
+- D) 38
+
+**Respuesta: B.** Dos series entrelazadas: lugares impares +5, lugares pares -4. Toca un lugar par: 41 -4 = 37.
+
+## 3750852640 · media · num_fibonacci
+*Test 064 (2026-12-30), ejercicio 12*
+
+¿Qué número continúa la serie?
+
+**1, 6, 7, 13, 20, ?**
+
+- A) 30
+- B) 34
+- C) 27
+- D) 33
+
+**Respuesta: D.** Cada término es la suma de los dos anteriores.
+
+## 34e34b79e8 · difícil · num_primos_o_triangulares
+*Test 064 (2026-12-30), ejercicio 14*
+
+¿Qué número continúa la serie?
+
+**5, 7, 11, 13, 17, ?**
+
+- A) 16
+- B) 17
+- C) 19
+- D) 21
+
+**Respuesta: C.** Son los números primos consecutivos.
+
+## 709c46ced0 · media · letras_creciente
+*Test 064 (2026-12-30), ejercicio 18*
+
+¿Qué letra continúa la serie?
+
+**V, X, A, E, J, ?**
+
+- A) Ñ
+- B) R
+- C) Q
+- D) O
+
+**Respuesta: D.** Los saltos crecen: +2, +3, +4, +5… el siguiente es +6. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 656962db6e · fácil · num_cuadrados
+*Test 064 (2026-12-30), ejercicio 20*
+
+¿Qué número continúa la serie?
+
+**0, 3, 8, 15, 24, ?**
+
+- A) 35
+- B) 70
+- C) 25
+- D) 38
+
+**Respuesta: A.** Son cuadrados -1: 1², 2², 3²… El siguiente es 6² -1 = 35.
+
+## 5e69dc0112 · media · letras_alternas
+*Test 064 (2026-12-30), ejercicio 24*
+
+¿Qué letra continúa la serie?
+
+**O, I, R, J, U, K, X, ?**
+
+- A) A
+- B) Ñ
+- C) M
+- D) L
+
+**Respuesta: D.** Son dos series entrelazadas: posiciones impares +3 y pares +1. Falta la de las pares. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 39a52dbc66 · difícil · num_operaciones
+*Test 064 (2026-12-30), ejercicio 29*
+
+¿Qué número continúa la serie?
+
+**5, 12, 26, 54, 110, ?**
+
+- A) 220
+- B) 222
+- C) 166
+- D) 227
+
+**Respuesta: B.** Cada término = anterior ×2 +2.

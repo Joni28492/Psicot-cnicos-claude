@@ -1,6 +1,6 @@
 # Problemas
 
-271 ejercicios · fácil: 93 · media: 122 · difícil: 56
+280 ejercicios · fácil: 97 · media: 125 · difícil: 58
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -3253,3 +3253,111 @@ Ahora una madre tiene 4 veces la edad de su hija. Dentro de 5 años tendrá 3 ve
 - D) 40
 
 **Respuesta: A.** Con x = edad de la hija: 4x + 5 = 3(x + 5) ⇒ x = 10 ⇒ x = 10. Comprobación: madre 40, dentro de 5 años 45 = 3×15.
+
+## e542213c35 · difícil · encuentro
+*Test 064 (2026-12-30), ejercicio 2*
+
+Dos trenes salen a la vez de dos ciudades separadas 720 km y avanzan el uno hacia el otro a 70 y 50 km/h. ¿Cuánto tardan en cruzarse?
+
+- A) 14 h
+- B) 7 h
+- C) 6 h
+- D) 10 h
+
+**Respuesta: C.** Se acercan a 70+50 = 120 km/h: 720 ÷ 120 = 6 h.
+
+## d9e017d4eb · fácil · mas_que
+*Test 064 (2026-12-30), ejercicio 7*
+
+Ana tiene 16 euros más que Luis, y entre los dos suman 46. ¿Cuántos tiene Luis?
+
+- A) 30
+- B) 7
+- C) 15
+- D) 23
+
+**Respuesta: C.** Quita la diferencia al total: 46 − 16 = 30, a medias = 15 (el menor). El mayor es 15 + 16 = 31.
+
+## 9e00137077 · media · combinatoria
+*Test 064 (2026-12-30), ejercicio 16*
+
+En una reunión hay 8 personas y todas se saludan con un apretón de manos. ¿Cuántos apretones hay?
+
+- A) 32
+- B) 8
+- C) 28
+- D) 56
+
+**Respuesta: C.** 8×7/2 = 28 (cada pareja una sola vez).
+
+## 389ced3731 · media · ecuacion
+*Test 064 (2026-12-30), ejercicio 19*
+
+La mitad de un número más 8 es igual a sus tres cuartas partes. ¿Qué número es?
+
+- A) 32
+- B) 30
+- C) 42
+- D) 31
+
+**Respuesta: A.** x/2 + 8 = 3x/4 ⇒ 8 = x/4 ⇒ x = 32.
+
+## 57371ba9a6 · fácil · cabezas_patas
+*Test 064 (2026-12-30), ejercicio 21*
+
+En un aparcamiento hay motos y coches. En total hay 23 vehículos y 58 ruedas. ¿Cuántos coches hay?
+
+- A) 6
+- B) 10
+- C) 12
+- D) 17
+
+**Respuesta: A.** Supón que todos son del tipo menor (2): 23×2 = 46. Sobran 12, y cada cambio añade 2. 12 ÷ 2 = 6 coches.
+
+## a930a8161e · fácil · cabezas_patas
+*Test 064 (2026-12-30), ejercicio 25*
+
+Se venden 18 entradas, unas de 5 € y otras de 3 €, y se recaudan 86 €. ¿Cuántas entradas de 5 € se vendieron?
+
+- A) 20
+- B) 16
+- C) 2
+- D) 32
+
+**Respuesta: B.** Supón que todos son del tipo menor (3): 18×3 = 54. Sobran 32, y cada cambio añade 2. 32 ÷ 2 = 16 entradas de 5 €.
+
+## 1a66d424ec · difícil · edades
+*Test 064 (2026-12-30), ejercicio 27*
+
+Ahora una madre tiene 3 veces la edad de su hija. Dentro de 12 años tendrá 2 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 36
+- B) 24
+- C) 12
+- D) 14
+
+**Respuesta: C.** Con x = edad de la hija: 3x + 12 = 2(x + 12) ⇒ x = 12 ⇒ x = 12. Comprobación: madre 36, dentro de 12 años 48 = 2×24.
+
+## 3ca5b39c2c · fácil · mas_que
+*Test 064 (2026-12-30), ejercicio 30*
+
+Juan tiene 12 libros más que Sara, y entre los dos suman 58. ¿Cuántos tiene Juan?
+
+- A) 41
+- B) 46
+- C) 29
+- D) 35
+
+**Respuesta: D.** Quita la diferencia al total: 58 − 12 = 46, a medias = 23 (el menor). El mayor es 23 + 12 = 35.
+
+## 27c5e3930a · media · ecuacion
+*Test 064 (2026-12-30), ejercicio 31*
+
+x/2 + x/3 = 35. ¿Cuánto vale x?
+
+- A) 52
+- B) 47
+- C) 42
+- D) 84
+
+**Respuesta: C.** x/2 + x/3 = 5x/6 = 35 ⇒ x = 35×6/5 = 42.

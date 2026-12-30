@@ -1,6 +1,6 @@
 # Porcentajes
 
-210 ejercicios · fácil: 58 · media: 125 · difícil: 27
+215 ejercicios · fácil: 60 · media: 128 · difícil: 27
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2521,3 +2521,63 @@ Un valor pasa de 40 a 20. ¿En qué porcentaje disminuye?
 - D) 100%
 
 **Respuesta: B.** Diferencia 20 sobre el valor de partida (40): 1/2 = 50%. Siempre se divide entre el valor inicial.
+
+## 4fa84b8e49 · media · porcentaje_inverso
+*Test 064 (2026-12-30), ejercicio 8*
+
+El 12,5% de un número es 4. ¿Cuál es el número?
+
+- A) 28
+- B) 8
+- C) 32
+- D) 16
+
+**Respuesta: C.** 12,5% = 1/8: 4 son 1 partes de 8. Una parte = 4; el total = 32.
+
+## 489b51c150 · media · porcentaje_inverso
+*Test 064 (2026-12-30), ejercicio 9*
+
+El 12,5% de un número es 10. ¿Cuál es el número?
+
+- A) 20
+- B) 80
+- C) 70
+- D) 40
+
+**Respuesta: B.** 12,5% = 1/8: 10 son 1 partes de 8. Una parte = 10; el total = 80.
+
+## 6ce2d6ada8 · media · iva
+*Test 064 (2026-12-30), ejercicio 13*
+
+Un producto cuesta 11 € con un IVA del 10%. ¿Cuánto costaba sin IVA?
+
+- A) 20 €
+- B) 10 €
+- C) 8 €
+- D) 9 €
+
+**Respuesta: B.** El precio con IVA es el 110% del original: 11 ÷ 1,1 = 10. Restar el 10% al precio final es el error típico.
+
+## 936bad0fdd · fácil · que_porcentaje
+*Test 064 (2026-12-30), ejercicio 22*
+
+¿Qué porcentaje de 80 es 48?
+
+- A) 66⅔%
+- B) 40%
+- C) 48%
+- D) 60%
+
+**Respuesta: D.** 48/80 se simplifica a 3/5 = 60%.
+
+## 46c296e192 · fácil · porcentaje_de
+*Test 064 (2026-12-30), ejercicio 28*
+
+¿Cuánto es el 30% de 330?
+
+- A) 231
+- B) 99
+- C) 33
+- D) 96
+
+**Respuesta: B.** 30% = 3/10. 330 ÷ 10 × 3 = 99.

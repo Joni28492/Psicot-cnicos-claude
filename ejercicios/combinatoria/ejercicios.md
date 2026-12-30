@@ -1,6 +1,6 @@
 # Combinatoria
 
-222 ejercicios · fácil: 75 · media: 99 · difícil: 48
+227 ejercicios · fácil: 77 · media: 100 · difícil: 50
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2665,3 +2665,63 @@ Con 9 libros distintos se llenan 3 huecos de una estantería, uno por hueco. ¿D
 - D) 36
 
 **Respuesta: C.** Se fija a una persona y las demás se ordenan: (6−1)! = 120.
+
+## f921c4a33f · media · variaciones
+*Test 064 (2026-12-30), ejercicio 6*
+
+¿Cuántos códigos de 2 cifras distintas se pueden formar con las cifras del 1 al 6?
+
+- A) 30
+- B) 15
+- C) 36
+- D) 720
+
+**Respuesta: A.** 6 elementos en 2 espacios sin repetir, importa el orden: 6×5 = 30 (empiezas con 6 opciones y cada espacio tiene una menos).
+
+## 4d6206349b · fácil · permutaciones
+*Test 064 (2026-12-30), ejercicio 10*
+
+¿De cuántas formas se pueden colocar 6 banderas distintas en un mástil, una encima de otra?
+
+- A) 720
+- B) 120
+- C) 360
+- D) 36
+
+**Respuesta: A.** Se usan todos y el orden importa: 6! = 6×5×4×3×2×1 = 720.
+
+## a915261415 · fácil · permutaciones
+*Test 064 (2026-12-30), ejercicio 15*
+
+¿De cuántas formas se pueden aparcar 4 coches distintos en 4 plazas contiguas?
+
+- A) 24
+- B) 16
+- C) 6
+- D) 12
+
+**Respuesta: A.** Se usan todos y el orden importa: 4! = 4×3×2×1 = 24.
+
+## 480c41b46b · difícil · combinaciones
+*Test 064 (2026-12-30), ejercicio 17*
+
+¿Cuántos grupos de 4 alumnos se pueden formar en una clase de 8?
+
+- A) 4.096
+- B) 1.680
+- C) 32
+- D) 70
+
+**Respuesta: D.** El orden no importa: 8×7×6×5 ÷ 4! = 1.680 ÷ 24 = 70.
+
+## ebada92245 · difícil · combinaciones
+*Test 064 (2026-12-30), ejercicio 23*
+
+De 9 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos hay?
+
+- A) 36
+- B) 3.024
+- C) 6.561
+- D) 126
+
+**Respuesta: D.** El orden no importa: 9×8×7×6 ÷ 4! = 3.024 ÷ 24 = 126.

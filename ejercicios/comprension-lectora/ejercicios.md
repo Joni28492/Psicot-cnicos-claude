@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-109 ejercicios · fácil: 14 · media: 41 · difícil: 54
+110 ejercicios · fácil: 14 · media: 42 · difícil: 54
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1775,3 +1775,21 @@ Según el texto, ¿cuántos trabajadores tenía el área de Hortalizas en 2022?
 - D) 45
 
 **Respuesta: D.** Hortalizas se define a partir de Fruta (60): resulta 45.
+
+## 9adcb9ec4a · media · cifras
+*Test 064 (2026-12-30), ejercicio 5*
+
+> La biblioteca del barrio lleva un registro mensual de préstamos de libros. En marzo anotó 1.200.
+
+> En abril, la cifra bajó un 50% respecto a marzo.
+
+> En mayo, la cifra subió un 50% respecto a abril. En junio, la cifra bajó un 10% respecto a mayo. Todas las variaciones se calculan sobre el mes inmediatamente anterior.
+
+¿Cuál fue la cifra de préstamos de libros de junio?
+
+- A) 1.200
+- B) 810
+- C) 900
+- D) 1.080
+
+**Respuesta: B.** marzo: 1.200 → abril: 600 → mayo: 900 → junio: 810. Cada porcentaje se aplica al mes anterior, no al de partida.
