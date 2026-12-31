@@ -2840,5 +2840,61 @@
   "truco": "marzo: 1.200 → abril: 600 → mayo: 900 → junio: 810. Cada porcentaje se aplica al mes anterior, no al de partida.",
   "imagen": null,
   "tiempo": 60
+ },
+ {
+  "id": "0cca28730f",
+  "test": "psicotecnico_065_media.pdf",
+  "numero": 65,
+  "fecha": "2026-12-31",
+  "modo": "diario",
+  "n": 9,
+  "subtipo": "cifras",
+  "dificultad": "facil",
+  "enunciado": "¿Cuál fue la cifra de préstamos de libros de abril?",
+  "texto": [
+   "La biblioteca del barrio lleva un registro mensual de préstamos de libros. En febrero anotó 400.",
+   "En marzo, la cifra bajó un 20% respecto a febrero.",
+   "En abril, la cifra subió un 50% respecto a marzo. Todas las variaciones se calculan sobre el mes inmediatamente anterior."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "320",
+   "480",
+   "520",
+   "400"
+  ],
+  "correcta": "B",
+  "truco": "febrero: 400 → marzo: 320 → abril: 480. Cada porcentaje se aplica al mes anterior, no al de partida.",
+  "imagen": null,
+  "tiempo": 60
+ },
+ {
+  "id": "eaa01443d1",
+  "test": "psicotecnico_065_media.pdf",
+  "numero": 65,
+  "fecha": "2026-12-31",
+  "modo": "diario",
+  "n": 17,
+  "subtipo": "reglas",
+  "dificultad": "media",
+  "enunciado": "¿A cuántas de las cuatro solicitudes se les concederá el bono joven?",
+  "texto": [
+   "El bono joven de transporte pueden obtenerlo las personas empadronadas en la ciudad que tengan entre 16 y 30 años, ambos incluidos. Las personas con carné de familia numerosa pueden obtenerlo a cualquier edad, pero también deben estar empadronadas.",
+   "Se recibieron cuatro solicitudes. Iván tiene 31 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Lucía tiene 33 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Sara tiene 33 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Pedro tiene 31 años, figura en el padrón de la ciudad y presenta carné de familia numerosa.",
+   "Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores."
+  ],
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "0",
+   "4",
+   "2",
+   "1"
+  ],
+  "correcta": "B",
+  "truco": "Comprueba cada caso con la norma: Iván: sí (familia numerosa); Lucía: sí (familia numerosa); Sara: sí (familia numerosa); Pedro: sí (familia numerosa).",
+  "imagen": null,
+  "tiempo": 60
  }
 ]

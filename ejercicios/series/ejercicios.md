@@ -1,6 +1,6 @@
 # Series
 
-261 ejercicios · fácil: 74 · media: 132 · difícil: 55
+268 ejercicios · fácil: 77 · media: 135 · difícil: 56
 
 ## c7ba381178 · fácil · num_cuadrados
 *Test 010 (2026-11-06), ejercicio 2*
@@ -3655,3 +3655,101 @@
 - D) 227
 
 **Respuesta: B.** Cada término = anterior ×2 +2.
+
+## 78c49621e4 · fácil · letras_salto
+*Test 065 (2026-12-31), ejercicio 2*
+
+¿Qué letra continúa la serie?
+
+**P, S, V, Y, B, ?**
+
+- A) H
+- B) D
+- C) G
+- D) E
+
+**Respuesta: D.** Cada letra avanza 3 posiciones.
+
+## f64d313434 · fácil · letras_salto
+*Test 065 (2026-12-31), ejercicio 3*
+
+¿Qué letra continúa la serie?
+
+**M, K, I, G, E, ?**
+
+- A) F
+- B) C
+- C) A
+- D) B
+
+**Respuesta: B.** Cada letra retrocede 2 posiciones.
+
+## 6db0623536 · difícil · num_primos_o_triangulares
+*Test 065 (2026-12-31), ejercicio 7*
+
+¿Qué número continúa la serie?
+
+**5, 7, 11, 13, 17, ?**
+
+- A) 21
+- B) 9
+- C) 18
+- D) 19
+
+**Respuesta: D.** Son los números primos consecutivos.
+
+## 4bccefafe8 · media · num_fibonacci
+*Test 065 (2026-12-31), ejercicio 12*
+
+¿Qué número continúa la serie?
+
+**1, 5, 6, 11, 17, ?**
+
+- A) 23
+- B) 29
+- C) 30
+- D) 28
+
+**Respuesta: D.** Cada término es la suma de los dos anteriores.
+
+## c8a09b00d4 · media · num_creciente
+*Test 065 (2026-12-31), ejercicio 15*
+
+¿Qué número continúa la serie?
+
+**19, 20, 24, 31, 41, ?**
+
+- A) 51
+- B) 55
+- C) 54
+- D) 44
+
+**Respuesta: C.** Las diferencias son 1, 4, 7, 10… y crecen 3 cada vez: la siguiente es +13.
+
+## 8ad86eb4aa · media · letras_alternas
+*Test 065 (2026-12-31), ejercicio 16*
+
+¿Qué letra continúa la serie?
+
+**E, C, H, A, K, Y, N, ?**
+
+- A) W
+- B) P
+- C) U
+- D) V
+
+**Respuesta: A.** Son dos series entrelazadas: posiciones impares +3 y pares -2. Falta la de las pares. Ojo: en el alfabeto español la Ñ va entre la N y la O (27 letras).
+
+## 9fafecf422 · fácil · num_cuadrados
+*Test 065 (2026-12-31), ejercicio 22*
+
+¿Qué número continúa la serie?
+
+**4, 9, 16, 25, 36, ?**
+
+- A) 49
+- B) 39
+- C) 48
+- D) 51
+
+**Respuesta: A.** Son cuadrados: 2², 3², 4²… El siguiente es 7² = 49.

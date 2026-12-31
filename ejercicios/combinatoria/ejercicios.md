@@ -1,6 +1,6 @@
 # Combinatoria
 
-227 ejercicios · fácil: 77 · media: 100 · difícil: 50
+231 ejercicios · fácil: 80 · media: 101 · difícil: 50
 
 ## 4701578049 · media · permutaciones
 *Test 010 (2026-11-06), ejercicio 5*
@@ -2725,3 +2725,51 @@ De 9 candidatos se elige un comité de 4 personas. ¿Cuántos comités distintos
 - D) 126
 
 **Respuesta: D.** El orden no importa: 9×8×7×6 ÷ 4! = 3.024 ÷ 24 = 126.
+
+## 519405f59c · media · combinaciones
+*Test 065 (2026-12-31), ejercicio 8*
+
+¿Cuántos triángulos distintos se pueden dibujar uniendo 8 puntos de un círculo de 3 en 3?
+
+- A) 56
+- B) 24
+- C) 336
+- D) 512
+
+**Respuesta: A.** El orden no importa: 8×7×6 ÷ 3! = 336 ÷ 6 = 56.
+
+## 0c41e8e884 · fácil · combinaciones
+*Test 065 (2026-12-31), ejercicio 13*
+
+En un torneo juegan 10 equipos y todos juegan contra todos una sola vez. ¿Cuántos partidos hay?
+
+- A) 20
+- B) 90
+- C) 45
+- D) 100
+
+**Respuesta: C.** El orden no importa: 10×9 ÷ 2! = 90 ÷ 2 = 45. (atajo: 10×9/2)
+
+## c2f631f898 · fácil · permutaciones
+*Test 065 (2026-12-31), ejercicio 18*
+
+¿De cuántas formas se pueden aparcar 6 coches distintos en 6 plazas contiguas?
+
+- A) 720
+- B) 36
+- C) 120
+- D) 360
+
+**Respuesta: A.** Se usan todos y el orden importa: 6! = 6×5×4×3×2×1 = 720.
+
+## 5fcba6dad8 · fácil · variaciones
+*Test 065 (2026-12-31), ejercicio 23*
+
+Hay 3 espacios y cada uno se rellena con uno de 7 elementos distintos, pudiendo repetirse. ¿De cuántas formas se pueden llenar los espacios?
+
+- A) 343
+- B) 21
+- C) 35
+- D) 210
+
+**Respuesta: A.** Cada espacio tiene 7 opciones, que se repiten: 7×7×7 = 7^3 = 343.

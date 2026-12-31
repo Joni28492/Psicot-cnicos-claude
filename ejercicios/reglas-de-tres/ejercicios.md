@@ -1,6 +1,6 @@
 # Reglas de tres
 
-205 ejercicios · fácil: 63 · media: 96 · difícil: 46
+210 ejercicios · fácil: 65 · media: 97 · difícil: 48
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -2461,3 +2461,63 @@ En un mapa, 5 cm equivalen a 7,5 km. ¿A cuántos km equivalen 12 cm?
 - D) 15 km
 
 **Respuesta: C.** Busca el valor de una unidad: 7,5 ÷ 5 = 1,5; luego ×12. No sumes la diferencia (7) al resultado.
+
+## dceb126620 · difícil · trabajo_conjunto
+*Test 065 (2026-12-31), ejercicio 5*
+
+Un grifo llena un depósito en 15 h y otro en 10 h. ¿Cuánto tardan abriendo los dos a la vez?
+
+- A) 25 h
+- B) 5 h
+- C) 12 h
+- D) 6 h
+
+**Respuesta: D.** Suma lo que hace cada uno en una hora: 1/15 + 1/10 = 25/150 ⇒ tardan 150/25 = 6. Atajo: producto ÷ suma.
+
+## f0b086ac04 · difícil · trabajo_conjunto
+*Test 065 (2026-12-31), ejercicio 6*
+
+Una impresora hace un trabajo en 5 min y otra en 20 min. ¿Cuánto tardan las dos juntas?
+
+- A) 15 min
+- B) 4 min
+- C) 25 min
+- D) 12 min
+
+**Respuesta: B.** Suma lo que hace cada uno en una hora: 1/5 + 1/20 = 25/100 ⇒ tardan 100/25 = 4. Atajo: producto ÷ suma.
+
+## d140dd67c9 · media · inversa
+*Test 065 (2026-12-31), ejercicio 10*
+
+8 bombas vacían una piscina en 24 horas. ¿Cuántas horas tardarían 4 bombas?
+
+- A) 12 horas
+- B) 58 horas
+- C) 47 horas
+- D) 48 horas
+
+**Respuesta: D.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 8 × 24 = 192; 192 ÷ 4 = 48.
+
+## 7921245ac5 · fácil · directa
+*Test 065 (2026-12-31), ejercicio 14*
+
+En un mapa, 2 cm equivalen a 8 km. ¿A cuántos km equivalen 3 cm?
+
+- A) 12 km
+- B) 9 km
+- C) 16 km
+- D) 13 km
+
+**Respuesta: A.** Busca el valor de una unidad: 8 ÷ 2 = 4; luego ×3. No sumes la diferencia (1) al resultado.
+
+## b4cd210588 · fácil · directa
+*Test 065 (2026-12-31), ejercicio 21*
+
+En un mapa, 8 cm equivalen a 20 km. ¿A cuántos km equivalen 14 cm?
+
+- A) 35 km
+- B) 36 km
+- C) 40 km
+- D) 26 km
+
+**Respuesta: A.** Busca el valor de una unidad: 20 ÷ 8 = 2,5; luego ×14. No sumes la diferencia (6) al resultado.

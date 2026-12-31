@@ -1,6 +1,6 @@
 # Codificación
 
-162 ejercicios · fácil: 63 · media: 74 · difícil: 25
+167 ejercicios · fácil: 64 · media: 77 · difícil: 26
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -1945,3 +1945,63 @@ Se sustituyen las vocales por números (A=1, E=2, I=3, O=4, U=5) y las consonant
 - D) C5M3N2
 
 **Respuesta: C.** Recorre la palabra letra a letra; no cambies el orden ni borres consonantes.
+
+## 65bb006ef7 · media · digitos
+*Test 065 (2026-12-31), ejercicio 4*
+
+En un código, RCDF = 8719 y LCDT = 2714. Con el mismo código, ¿cómo se escribe FTTC?
+
+- A) 7449
+- B) 9447
+- C) 4947
+- D) 9448
+
+**Respuesta: B.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: C=7, D=1, F=9, L=2, R=8, T=4.
+
+## 884494e517 · media · digitos
+*Test 065 (2026-12-31), ejercicio 11*
+
+En un código, SAON = 7526 y SFRO = 7192. Con el mismo código, ¿cómo se escribe NFAO?
+
+- A) 6153
+- B) 1652
+- C) 6152
+- D) 2516
+
+**Respuesta: C.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: A=5, F=1, N=6, O=2, R=9, S=7.
+
+## 86ffd1eff9 · difícil · renombrar
+*Test 065 (2026-12-31), ejercicio 19*
+
+Llamamos rojo al negro, blanco al rojo y negro al blanco. Con esos nombres, ¿de qué color es la nieve?
+
+- A) rojo
+- B) verde
+- C) azul
+- D) negro
+
+**Respuesta: D.** La nieve es blanco de verdad, y a ese color ahora lo llamamos negro.
+
+## 7552ca4e21 · fácil · cesar
+*Test 065 (2026-12-31), ejercicio 20*
+
+En un código, LUNA se escribe ÑXPD. Con el mismo código, ¿cómo se escribe ROMA?
+
+- A) UROD
+- B) VSPE
+- C) TQÑC
+- D) URPD
+
+**Respuesta: A.** Cada letra se desplaza +3 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## 8584f952d4 · media · espejo
+*Test 065 (2026-12-31), ejercicio 24*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe FLOR?
+
+- A) UOLI
+- B) VPMJ
+- C) TÑKH
+- D) ILOU
+
+**Respuesta: A.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.

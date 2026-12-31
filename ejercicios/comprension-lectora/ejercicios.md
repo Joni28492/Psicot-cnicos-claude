@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-110 ejercicios · fácil: 14 · media: 42 · difícil: 54
+112 ejercicios · fácil: 15 · media: 43 · difícil: 54
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1793,3 +1793,39 @@ Según el texto, ¿cuántos trabajadores tenía el área de Hortalizas en 2022?
 - D) 1.080
 
 **Respuesta: B.** marzo: 1.200 → abril: 600 → mayo: 900 → junio: 810. Cada porcentaje se aplica al mes anterior, no al de partida.
+
+## 0cca28730f · fácil · cifras
+*Test 065 (2026-12-31), ejercicio 9*
+
+> La biblioteca del barrio lleva un registro mensual de préstamos de libros. En febrero anotó 400.
+
+> En marzo, la cifra bajó un 20% respecto a febrero.
+
+> En abril, la cifra subió un 50% respecto a marzo. Todas las variaciones se calculan sobre el mes inmediatamente anterior.
+
+¿Cuál fue la cifra de préstamos de libros de abril?
+
+- A) 320
+- B) 480
+- C) 520
+- D) 400
+
+**Respuesta: B.** febrero: 400 → marzo: 320 → abril: 480. Cada porcentaje se aplica al mes anterior, no al de partida.
+
+## eaa01443d1 · media · reglas
+*Test 065 (2026-12-31), ejercicio 17*
+
+> El bono joven de transporte pueden obtenerlo las personas empadronadas en la ciudad que tengan entre 16 y 30 años, ambos incluidos. Las personas con carné de familia numerosa pueden obtenerlo a cualquier edad, pero también deben estar empadronadas.
+
+> Se recibieron cuatro solicitudes. Iván tiene 31 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Lucía tiene 33 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Sara tiene 33 años, figura en el padrón de la ciudad y presenta carné de familia numerosa. Pedro tiene 31 años, figura en el padrón de la ciudad y presenta carné de familia numerosa.
+
+> Las solicitudes se resolvieron el mismo día aplicando solo las condiciones anteriores.
+
+¿A cuántas de las cuatro solicitudes se les concederá el bono joven?
+
+- A) 0
+- B) 4
+- C) 2
+- D) 1
+
+**Respuesta: B.** Comprueba cada caso con la norma: Iván: sí (familia numerosa); Lucía: sí (familia numerosa); Sara: sí (familia numerosa); Pedro: sí (familia numerosa).

@@ -5272,5 +5272,101 @@
   "truco": "El orden no importa: 9×8×7×6 ÷ 4! = 3.024 ÷ 24 = 126.",
   "imagen": null,
   "tiempo": 20
+ },
+ {
+  "id": "519405f59c",
+  "test": "psicotecnico_065_media.pdf",
+  "numero": 65,
+  "fecha": "2026-12-31",
+  "modo": "diario",
+  "n": 8,
+  "subtipo": "combinaciones",
+  "dificultad": "media",
+  "enunciado": "¿Cuántos triángulos distintos se pueden dibujar uniendo 8 puntos de un círculo de 3 en 3?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "56",
+   "24",
+   "336",
+   "512"
+  ],
+  "correcta": "A",
+  "truco": "El orden no importa: 8×7×6 ÷ 3! = 336 ÷ 6 = 56.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "0c41e8e884",
+  "test": "psicotecnico_065_media.pdf",
+  "numero": 65,
+  "fecha": "2026-12-31",
+  "modo": "diario",
+  "n": 13,
+  "subtipo": "combinaciones",
+  "dificultad": "facil",
+  "enunciado": "En un torneo juegan 10 equipos y todos juegan contra todos una sola vez. ¿Cuántos partidos hay?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "20",
+   "90",
+   "45",
+   "100"
+  ],
+  "correcta": "C",
+  "truco": "El orden no importa: 10×9 ÷ 2! = 90 ÷ 2 = 45. (atajo: 10×9/2)",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "c2f631f898",
+  "test": "psicotecnico_065_media.pdf",
+  "numero": 65,
+  "fecha": "2026-12-31",
+  "modo": "diario",
+  "n": 18,
+  "subtipo": "permutaciones",
+  "dificultad": "facil",
+  "enunciado": "¿De cuántas formas se pueden aparcar 6 coches distintos en 6 plazas contiguas?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "720",
+   "36",
+   "120",
+   "360"
+  ],
+  "correcta": "A",
+  "truco": "Se usan todos y el orden importa: 6! = 6×5×4×3×2×1 = 720.",
+  "imagen": null,
+  "tiempo": 20
+ },
+ {
+  "id": "5fcba6dad8",
+  "test": "psicotecnico_065_media.pdf",
+  "numero": 65,
+  "fecha": "2026-12-31",
+  "modo": "diario",
+  "n": 23,
+  "subtipo": "variaciones",
+  "dificultad": "facil",
+  "enunciado": "Hay 3 espacios y cada uno se rellena con uno de 7 elementos distintos, pudiendo repetirse. ¿De cuántas formas se pueden llenar los espacios?",
+  "texto": null,
+  "grupo": null,
+  "destacado": null,
+  "opciones": [
+   "343",
+   "21",
+   "35",
+   "210"
+  ],
+  "correcta": "A",
+  "truco": "Cada espacio tiene 7 opciones, que se repiten: 7×7×7 = 7^3 = 343.",
+  "imagen": null,
+  "tiempo": 20
  }
 ]
