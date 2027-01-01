@@ -1,6 +1,6 @@
 # Porcentajes
 
-215 ejercicios · fácil: 60 · media: 128 · difícil: 27
+220 ejercicios · fácil: 62 · media: 131 · difícil: 27
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2581,3 +2581,63 @@ Un producto cuesta 11 € con un IVA del 10%. ¿Cuánto costaba sin IVA?
 - D) 96
 
 **Respuesta: B.** 30% = 3/10. 330 ÷ 10 × 3 = 99.
+
+## 73e8ede142 · media · porcentaje_inverso
+*Test 066 (2027-01-01), ejercicio 1*
+
+El 15% de un número es 75. ¿Cuál es el número?
+
+- A) 300
+- B) 500
+- C) 425
+- D) 150
+
+**Respuesta: B.** 15% = 3/20: 75 son 3 partes de 20. Una parte = 25; el total = 500.
+
+## 5d55deef60 · fácil · porcentaje_de
+*Test 066 (2027-01-01), ejercicio 20*
+
+¿Cuánto es el 15% de 180?
+
+- A) 27
+- B) 9
+- C) 153
+- D) 22
+
+**Respuesta: A.** 15% = 3/20. 180 ÷ 20 × 3 = 27.
+
+## bfae4a5294 · fácil · porcentaje_de
+*Test 066 (2027-01-01), ejercicio 22*
+
+¿Cuánto es el 5% de 420?
+
+- A) 399
+- B) 19
+- C) 21
+- D) 20
+
+**Respuesta: C.** 5% = 1/20. 420 ÷ 20 × 1 = 21.
+
+## a4874573f1 · media · porcentaje_inverso
+*Test 066 (2027-01-01), ejercicio 23*
+
+El 87,5% de un número es 182. ¿Cuál es el número?
+
+- A) 26
+- B) 364
+- C) 208
+- D) 728
+
+**Respuesta: C.** 87,5% = 7/8: 182 son 7 partes de 8. Una parte = 26; el total = 208.
+
+## dd6a621eae · media · variacion
+*Test 066 (2027-01-01), ejercicio 26*
+
+Un valor pasa de 24 a 16. ¿En qué porcentaje disminuye?
+
+- A) 50%
+- B) 33⅓%
+- C) 66⅔%
+- D) 16⅔%
+
+**Respuesta: B.** Diferencia 8 sobre el valor de partida (24): 1/3 = 33⅓%. Siempre se divide entre el valor inicial.

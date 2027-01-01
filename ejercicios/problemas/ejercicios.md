@@ -1,6 +1,6 @@
 # Problemas
 
-280 ejercicios · fácil: 97 · media: 125 · difícil: 58
+286 ejercicios · fácil: 100 · media: 127 · difícil: 59
 
 ## a360241e75 · fácil · cabezas_patas
 *Test 010 (2026-11-06), ejercicio 7*
@@ -3361,3 +3361,75 @@ x/2 + x/3 = 35. ¿Cuánto vale x?
 - D) 84
 
 **Respuesta: C.** x/2 + x/3 = 5x/6 = 35 ⇒ x = 35×6/5 = 42.
+
+## c01ed4b8a9 · media · ecuacion
+*Test 066 (2027-01-01), ejercicio 4*
+
+La suma de tres números consecutivos es 102. ¿Cuál es el mayor?
+
+- A) 45
+- B) 36
+- C) 35
+- D) 25
+
+**Respuesta: C.** El de en medio es la media: 102 ÷ 3 = 34. El mayor es 35.
+
+## 5484dac672 · fácil · mas_que
+*Test 066 (2027-01-01), ejercicio 6*
+
+Marta tiene 20 años más que Pablo, y entre los dos suman 82. ¿Cuántos tiene Pablo?
+
+- A) 31
+- B) 21
+- C) 41
+- D) 62
+
+**Respuesta: A.** Quita la diferencia al total: 82 − 20 = 62, a medias = 31 (el menor). El mayor es 31 + 20 = 51.
+
+## b5ec3800e7 · difícil · edades
+*Test 066 (2027-01-01), ejercicio 24*
+
+Ahora una madre tiene 6 veces la edad de su hija. Dentro de 4 años tendrá 2 veces la edad de su hija. ¿Qué edad tiene la hija hoy?
+
+- A) 5
+- B) 6
+- C) 4
+- D) 1
+
+**Respuesta: D.** Con x = edad de la hija: 6x + 4 = 2(x + 4) ⇒ 4x = 4 ⇒ x = 1. Comprobación: madre 6, dentro de 4 años 10 = 2×5.
+
+## 24acf770da · fácil · cabezas_patas
+*Test 066 (2027-01-01), ejercicio 25*
+
+En una granja hay patos y vacas. En total hay 25 cabezas y 56 patas. ¿Cuántos patos hay?
+
+- A) 22
+- B) 25
+- C) 3
+- D) 28
+
+**Respuesta: A.** Supón que todos son del tipo menor (4): 25×4 = 100. Sobran -44, y cada cambio añade -2. -44 ÷ -2 = 22 patos.
+
+## 026242bb32 · fácil · cabezas_patas
+*Test 066 (2027-01-01), ejercicio 28*
+
+En un taller hay bicicletas y triciclos. En total hay 19 vehículos y 49 ruedas. ¿Cuántos triciclos hay?
+
+- A) 8
+- B) 16
+- C) 15
+- D) 11
+
+**Respuesta: D.** Supón que todos son del tipo menor (2): 19×2 = 38. Sobran 11, y cada cambio añade 1. 11 ÷ 1 = 11 triciclos.
+
+## f7e20b2af0 · media · veces
+*Test 066 (2027-01-01), ejercicio 29*
+
+Un padre tiene 2 veces los años de su hijo y entre los dos suman 12. ¿Cuántos años tiene el padre?
+
+- A) 10
+- B) 6
+- C) 4
+- D) 8
+
+**Respuesta: D.** El total son 2+1 = 3 partes iguales: 12 ÷ 3 = 4 (hijo). Padre: 2×4 = 8.

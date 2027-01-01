@@ -1,6 +1,6 @@
 # Figuras desplegables
 
-117 ejercicios · fácil: 17 · media: 28 · difícil: 72
+121 ejercicios · fácil: 17 · media: 28 · difícil: 76
 
 ## f0b0d7ff66 · difícil · figura
 *Test 012 (2026-11-08), ejercicio 33*
@@ -1052,5 +1052,41 @@
 ¿Qué desarrollo forma esta figura? (pirámide cuadrada)
 
 ![ejercicio](img/33dd9d5958.png)
+
+**Respuesta: C.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## ec84790e47 · difícil · figura
+*Test 066 (2027-01-01), ejercicio 30*
+
+¿Qué figura se forma al plegar este desarrollo? (pirámide cuadrada)
+
+![ejercicio](img/ec84790e47.png)
+
+**Respuesta: A.** Elige dos caras que compartan arista en el desarrollo y comprueba si en la figura esas dos caras están juntas y con el mismo giro; así descartas opciones rápido. Las caras opuestas nunca se ven a la vez.
+
+## 1a2ab4ad34 · difícil · figura
+*Test 066 (2027-01-01), ejercicio 32*
+
+¿Qué desarrollo forma esta figura? (tetraedro)
+
+![ejercicio](img/1a2ab4ad34.png)
+
+**Respuesta: B.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 09a6ce4088 · difícil · figura
+*Test 066 (2027-01-01), ejercicio 33*
+
+¿Qué desarrollo forma esta figura? (tetraedro)
+
+![ejercicio](img/09a6ce4088.png)
+
+**Respuesta: D.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.
+
+## 47b8cc7472 · difícil · figura
+*Test 066 (2027-01-01), ejercicio 36*
+
+¿Qué desarrollo forma esta figura? (pirámide cuadrada)
+
+![ejercicio](img/47b8cc7472.png)
 
 **Respuesta: C.** Localiza en la figura dos caras vecinas con un símbolo orientado (líneas, dominó…) y busca el desarrollo donde esas caras estén pegadas con ese mismo giro. Las caras opuestas no pueden estar pegadas en el desarrollo.

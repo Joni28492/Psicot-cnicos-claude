@@ -1,6 +1,6 @@
 # Codificación
 
-167 ejercicios · fácil: 64 · media: 77 · difícil: 26
+172 ejercicios · fácil: 66 · media: 79 · difícil: 27
 
 ## b81eff21ec · fácil · valor_palabra
 *Test 012 (2026-11-08), ejercicio 2*
@@ -2005,3 +2005,63 @@ Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…
 - D) ILOU
 
 **Respuesta: A.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## 73337205c6 · fácil · cesar
+*Test 066 (2027-01-01), ejercicio 14*
+
+En un código, PLATO se escribe ÑJYRN. Con el mismo código, ¿cómo se escribe NIÑO?
+
+- A) KFLM
+- B) MHNÑ
+- C) LGMN
+- D) LGÑM
+
+**Respuesta: C.** Cada letra se desplaza -2 posiciones. Usa el alfabeto español de 27 letras: la Ñ cuenta (entre N y O).
+
+## fef44f457a · media · espejo
+*Test 066 (2027-01-01), ejercicio 15*
+
+Cada letra se sustituye por su simétrica en el alfabeto (A↔Z, B↔Y, C↔X…). ¿Cómo se escribe FLOR?
+
+- A) VPMJ
+- B) TÑKH
+- C) UOLI
+- D) ILOU
+
+**Respuesta: C.** Con 27 letras la pareja de la posición n es la 28−n: A(1)↔Z(27), M(13)↔Ñ(15), y la N(14) se queda en N.
+
+## 5eb54b7c46 · difícil · renombrar
+*Test 066 (2027-01-01), ejercicio 18*
+
+Llamamos blanco al negro, amarillo al blanco y negro al amarillo. Con esos nombres, ¿de qué color es el carbón?
+
+- A) verde
+- B) blanco
+- C) rojo
+- D) azul
+
+**Respuesta: B.** El carbón es negro de verdad, y a ese color ahora lo llamamos blanco.
+
+## be536af64a · media · digitos
+*Test 066 (2027-01-01), ejercicio 19*
+
+En un código, ICHT = 1576 y CTMR = 5694. Con el mismo código, ¿cómo se escribe IMRT?
+
+- A) 1946
+- B) 6491
+- C) 9146
+- D) 1947
+
+**Respuesta: A.** Anota qué cifra corresponde a cada letra usando las dos palabras de ejemplo y sustituye en orden: C=5, H=7, I=1, M=9, R=4, T=6.
+
+## 3fac5d365e · fácil · valor_palabra
+*Test 066 (2027-01-01), ejercicio 27*
+
+Si A=1, B=2, C=3… (27 letras, con Ñ=15), ¿cuánto vale la palabra OJO?
+
+- A) 42
+- B) 40
+- C) 41
+- D) 43
+
+**Respuesta: A.** Posiciones: 16(O) + 10(J) + 16(O) = 42. A partir de la O, cada letra vale 1 más que en un alfabeto de 26.

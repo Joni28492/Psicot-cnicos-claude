@@ -1,6 +1,6 @@
 # Comprensión lectora
 
-112 ejercicios · fácil: 15 · media: 43 · difícil: 54
+119 ejercicios · fácil: 15 · media: 48 · difícil: 56
 
 ## d88a0ae217 · fácil · cifras
 *Test 030 (2026-11-26), ejercicio 21*
@@ -1829,3 +1829,115 @@ Según el texto, ¿cuántos trabajadores tenía el área de Hortalizas en 2022?
 - D) 1
 
 **Respuesta: B.** Comprueba cada caso con la norma: Iván: sí (familia numerosa); Lucía: sí (familia numerosa); Sara: sí (familia numerosa); Pedro: sí (familia numerosa).
+
+## a6d563c0e0 · media · texto_largo
+*Test 066 (2027-01-01), ejercicio 7*
+
+> El Hospital Comarcal de Valverde del Sur, fundado en 1973, organiza su actividad en cuatro áreas: Radiología, Traumatología, Pediatría y Urgencias. Cada año la dirección publica una memoria en la que repasa plantilla, presupuesto, actividad y opinión de los pacientes, y la edición de 2022 dedica un apartado extenso a explicar qué ha cambiado respecto a 2021. La dirección advierte de que las cifras no son comparables con las de ejercicios anteriores a 2021, porque entonces se contabilizaba de otro modo.
+
+> En 2021, el área de Radiología contaba con 80 profesionales. El área de Traumatología tenía 20 profesionales menos que el área de Radiología. El área de Pediatría tenía 30 profesionales menos que el área de Radiología. El área de Urgencias tenía 20 profesionales menos que el área de Pediatría. Estas plantillas se mantuvieron estables durante la primera mitad del año, y fue después cuando se produjeron los movimientos que se detallan a continuación.
+
+> Durante 2022, la plantilla evolucionó de forma desigual: el área de Radiología redujo su plantilla un 20%; el área de Traumatología redujo su plantilla un 10%; el área de Pediatría mantuvo su plantilla; el área de Urgencias redujo su plantilla un 10%. La dirección atribuye estos movimientos a jubilaciones, traslados y nuevas contrataciones, y reconoce que no todas las vacantes pudieron cubrirse a tiempo.
+
+> El presupuesto total de 2022 fue de 16 millones de euros. Su reparto fue el siguiente: el área de Radiología recibió tres octavos, el área de Traumatología recibió una cuarta parte, el área de Pediatría recibió un octavo, y el resto se destinó al área de Urgencias. La dirección subraya que el reparto responde a necesidades estructurales y no a la evolución de la plantilla.
+
+> En cuanto a la actividad de 2022, medida en atenciones, el área de Radiología alcanzó 512, el área de Traumatología alcanzó 270, el área de Pediatría alcanzó 650, el área de Urgencias alcanzó 108. En conjunto, la actividad total de 2022 fue un 10% superior a la de 2021. Según la memoria, el aumento se debe sobre todo a la mejora de la organización interna.
+
+> La memoria incluye también una reflexión sobre los retos pendientes. La dirección admite que la formación de los profesionales de nueva incorporación se ha retrasado, que el área de Traumatología depende en exceso de contratos temporales y que prevé revisar el criterio de refuerzo en 2024, aunque no antes. Añade que cualquier cambio de criterio deberá comunicarse a las áreas con seis meses de antelación.
+
+> Con vistas al ejercicio siguiente, la dirección fijó un criterio para reforzar la plantilla: solo recibirán refuerzo las áreas que cumplan a la vez dos condiciones, haber registrado en 2022 más de 5 atenciones por cada profesional y contar con un presupuesto inferior a 4 millones de euros. El criterio se aplicará de manera automática, sin excepciones.
+
+> Por último, la memoria recoge la opinión de 800 pacientes encuestados: el 70% se declaró satisfecho con la atención recibida y, de entre estos, el 50% la calificó de «excelente». La junta que aprobó la memoria se celebró el martes 22 de marzo de 2022; la auditoría externa comenzó 45 días después de la junta, y el informe de la auditoría se entregó 10 días después de su comienzo.
+
+¿Cuántos pacientes encuestados no se declararon satisfechos con la atención recibida?
+
+- A) 280
+- B) 240
+- C) 560
+- D) 520
+
+**Respuesta: B.** 70% de 800 = 560 satisfechos; el resto: 800 − 560 = 240.
+
+## 88dc82dfe8 · media · texto_largo
+*Test 066 (2027-01-01), ejercicio 8*
+
+*(Pregunta sobre el texto del grupo bddddeb2, más arriba.)*
+
+¿Cuál de las siguientes afirmaciones es cierta según el texto?
+
+- A) El área de Traumatología registró más atenciones en total que el área de Radiología.
+- B) La dirección asegura que la formación de los profesionales nuevos se completó sin retrasos.
+- C) El área de Traumatología registró más atenciones en total que el área de Pediatría.
+- D) El área de Pediatría registró más atenciones en total que el área de Urgencias.
+
+**Respuesta: D.** Comprobando con las cifras del texto, solo es cierta: «El área de Pediatría registró más atenciones en total que el área de Urgencias.»
+
+## b6314ee559 · difícil · texto_largo
+*Test 066 (2027-01-01), ejercicio 9*
+
+*(Pregunta sobre el texto del grupo bddddeb2, más arriba.)*
+
+Aplicando el criterio de la dirección, ¿qué área recibirá refuerzo de plantilla?
+
+- A) Traumatología
+- B) Urgencias
+- C) Pediatría
+- D) Radiología
+
+**Respuesta: C.** Hay que cumplir las dos condiciones: más de 5 por profesional y menos de 4 millones. Radiología: 8 y 6 M€; Traumatología: 5 y 4 M€; Pediatría: 13 y 2 M€; Urgencias: 4 y 4 M€. Solo las cumple Pediatría.
+
+## 7e6917f109 · difícil · texto_largo
+*Test 066 (2027-01-01), ejercicio 10*
+
+*(Pregunta sobre el texto del grupo bddddeb2, más arriba.)*
+
+¿Qué área registró más actividad por cada profesional en el año?
+
+- A) Pediatría
+- B) Traumatología
+- C) Urgencias
+- D) Radiología
+
+**Respuesta: A.** Actividad ÷ plantilla actual: Radiología 512÷64 = 8; Traumatología 270÷54 = 5; Pediatría 650÷50 = 13; Urgencias 108÷27 = 4.
+
+## 3f14156077 · media · texto_largo
+*Test 066 (2027-01-01), ejercicio 11*
+
+*(Pregunta sobre el texto del grupo bddddeb2, más arriba.)*
+
+¿Cuántos profesionales sumaban las cuatro áreas al terminar 2022?
+
+- A) 215
+- B) 185
+- C) 195
+- D) 220
+
+**Respuesta: C.** Suma de las plantillas actualizadas: 64 + 54 + 50 + 27 = 195.
+
+## 5294e8590d · media · texto_largo
+*Test 066 (2027-01-01), ejercicio 12*
+
+*(Pregunta sobre el texto del grupo bddddeb2, más arriba.)*
+
+¿Qué cantidad, en millones de euros, recibió el área de Urgencias?
+
+- A) 4
+- B) 5
+- C) 12
+- D) 2
+
+**Respuesta: A.** Las tres primeras áreas suman 12 de 16; el resto, 4 millones.
+
+## 5497f51328 · media · texto_largo
+*Test 066 (2027-01-01), ejercicio 13*
+
+*(Pregunta sobre el texto del grupo bddddeb2, más arriba.)*
+
+¿Cuántos profesionales tenía el área de Urgencias al terminar 2022?
+
+- A) 30
+- B) 27
+- C) 37
+- D) 33
+
+**Respuesta: B.** En 2021 tenía 30 y su plantilla varió un -10%: 27.

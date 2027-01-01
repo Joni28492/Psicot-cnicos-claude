@@ -1,6 +1,6 @@
 # Series de fichas
 
-133 ejercicios · fácil: 53 · media: 27 · difícil: 53
+137 ejercicios · fácil: 54 · media: 27 · difícil: 56
 
 ## c8c6dc22f1 · fácil · domino_fila
 *Test 010 (2026-11-06), ejercicio 33*
@@ -1198,3 +1198,39 @@
 ![ejercicio](img/ccac5f1283.png)
 
 **Respuesta: A.** Mira cada mitad por separado: la mitad izquierda se queda igual y la derecha sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 5–0.
+
+## 96e707bcac · difícil · domino_espiral
+*Test 066 (2027-01-01), ejercicio 31*
+
+¿Qué ficha de dominó continúa la serie? (en espiral, desde la ficha de inicio hacia fuera)
+
+![ejercicio](img/96e707bcac.png)
+
+**Respuesta: B.** Mira cada mitad por separado: la mitad izquierda se queda igual y la derecha sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 0–0.
+
+## ddfb2bcfe0 · difícil · domino_circulo
+*Test 066 (2027-01-01), ejercicio 34*
+
+¿Qué ficha de dominó continúa la serie? (en círculo, en el sentido de las agujas del reloj desde la ficha de inicio)
+
+![ejercicio](img/ddfb2bcfe0.png)
+
+**Respuesta: C.** Mira cada mitad por separado: la mitad izquierda se queda igual y la derecha sube 1 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 2–6.
+
+## 63e38a8c85 · difícil · domino_espiral
+*Test 066 (2027-01-01), ejercicio 35*
+
+¿Qué ficha de dominó continúa la serie? (en espiral, desde la ficha de inicio hacia fuera)
+
+![ejercicio](img/63e38a8c85.png)
+
+**Respuesta: A.** Mira cada mitad por separado: la mitad izquierda sube 2 y la derecha se queda igual en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 0–1.
+
+## 2b8f471246 · fácil · domino_fila_vertical
+*Test 066 (2027-01-01), ejercicio 41*
+
+¿Qué ficha de dominó continúa la serie? (en fila, con las fichas de pie, de izquierda a derecha)
+
+![ejercicio](img/2b8f471246.png)
+
+**Respuesta: C.** Mira cada mitad por separado: la mitad superior se queda igual y la inferior baja 3 en cada paso (los puntos vuelven a 0 después del 6). La ficha que falta es 0–0.

@@ -1,6 +1,6 @@
 # Reglas de tres
 
-210 ejercicios · fácil: 65 · media: 97 · difícil: 48
+215 ejercicios · fácil: 67 · media: 100 · difícil: 48
 
 ## ac86b2db52 · media · inversa
 *Test 012 (2026-11-08), ejercicio 4*
@@ -2521,3 +2521,63 @@ En un mapa, 8 cm equivalen a 20 km. ¿A cuántos km equivalen 14 cm?
 - D) 26 km
 
 **Respuesta: A.** Busca el valor de una unidad: 20 ÷ 8 = 2,5; luego ×14. No sumes la diferencia (6) al resultado.
+
+## 1b809f2013 · fácil · directa
+*Test 066 (2027-01-01), ejercicio 2*
+
+Un grifo vierte 16 litros en 8 minutos. ¿Cuántos litros vierte en 3 minutos?
+
+- A) 32 litros
+- B) 11 litros
+- C) 7 litros
+- D) 6 litros
+
+**Respuesta: D.** Busca el valor de una unidad: 16 ÷ 8 = 2; luego ×3. No sumes la diferencia (-5) al resultado.
+
+## ebdb77df3d · fácil · directa
+*Test 066 (2027-01-01), ejercicio 3*
+
+En un mapa, 3 cm equivalen a 12 km. ¿A cuántos km equivalen 4 cm?
+
+- A) 16 km
+- B) 9 km
+- C) 13 km
+- D) 17 km
+
+**Respuesta: A.** Busca el valor de una unidad: 12 ÷ 3 = 4; luego ×4. No sumes la diferencia (1) al resultado.
+
+## 17fc1c340a · media · compuesta
+*Test 066 (2027-01-01), ejercicio 5*
+
+2 máquinas fabrican 56 piezas en 4 horas. ¿Cuántas piezas fabrican 8 máquinas en 7 horas?
+
+- A) 391
+- B) 98
+- C) 392
+- D) 224
+
+**Respuesta: C.** Piezas por máquina y hora: 56 ÷ (2×4) = 7. Luego 8×7×7 = 392.
+
+## 55deb5d90c · media · compuesta
+*Test 066 (2027-01-01), ejercicio 16*
+
+5 máquinas fabrican 210 piezas en 6 horas. ¿Cuántas piezas fabrican 6 máquinas en 3 horas?
+
+- A) 252
+- B) 124
+- C) 126
+- D) 105
+
+**Respuesta: C.** Piezas por máquina y hora: 210 ÷ (5×6) = 7. Luego 6×3×7 = 126.
+
+## 68943fd7d9 · media · inversa
+*Test 066 (2027-01-01), ejercicio 17*
+
+Un tren a 4 km/h tarda 10 h en llegar. ¿Cuántas horas tardará a 5 km/h?
+
+- A) 8 h
+- B) 11 h
+- C) 10 h
+- D) 9 h
+
+**Respuesta: A.** Es inversa (más recursos ⇒ menos tiempo): el producto se mantiene. 4 × 10 = 40; 40 ÷ 5 = 8.
