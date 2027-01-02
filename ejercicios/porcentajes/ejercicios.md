@@ -1,6 +1,6 @@
 # Porcentajes
 
-220 ejercicios · fácil: 62 · media: 131 · difícil: 27
+240 ejercicios · fácil: 69 · media: 137 · difícil: 34
 
 ## 2dec76844b · media · iva
 *Test 010 (2026-11-06), ejercicio 1*
@@ -2641,3 +2641,243 @@ Un valor pasa de 24 a 16. ¿En qué porcentaje disminuye?
 - D) 16⅔%
 
 **Respuesta: B.** Diferencia 8 sobre el valor de partida (24): 1/3 = 33⅓%. Siempre se divide entre el valor inicial.
+
+## 037555ae01 · fácil · que_porcentaje
+*Test 067 (2027-01-02), ejercicio 1*
+
+¿Qué porcentaje de 400 es 360?
+
+- A) 11,11%
+- B) 360%
+- C) 10%
+- D) 90%
+
+**Respuesta: D.** 360/400 se simplifica a 9/10 = 90%.
+
+## f44826daa4 · fácil · que_porcentaje
+*Test 067 (2027-01-02), ejercicio 2*
+
+¿Qué porcentaje de 165 es 55?
+
+- A) 200%
+- B) 55%
+- C) 33⅓%
+- D) 66⅔%
+
+**Respuesta: C.** 55/165 se simplifica a 1/3 = 33⅓%.
+
+## d76a8ce145 · fácil · porcentaje_de
+*Test 067 (2027-01-02), ejercicio 3*
+
+¿Cuánto es el 5% de 480?
+
+- A) 19
+- B) 22
+- C) 456
+- D) 24
+
+**Respuesta: D.** 5% = 1/20. 480 ÷ 20 × 1 = 24.
+
+## e957b0f7c7 · fácil · porcentaje_de
+*Test 067 (2027-01-02), ejercicio 4*
+
+¿Cuánto es el 12,5% de 304?
+
+- A) 266
+- B) 35
+- C) 33
+- D) 38
+
+**Respuesta: D.** 12,5% = 1/8. 304 ÷ 8 × 1 = 38.
+
+## 155452751b · fácil · porcentaje_de
+*Test 067 (2027-01-02), ejercicio 5*
+
+¿Cuánto es el 87,5% de 24?
+
+- A) 16
+- B) 3
+- C) 21
+- D) 20
+
+**Respuesta: C.** 87,5% = 7/8. 24 ÷ 8 × 7 = 21.
+
+## 9f9af63981 · fácil · que_porcentaje
+*Test 067 (2027-01-02), ejercicio 6*
+
+¿Qué porcentaje de 32 es 28?
+
+- A) 12,5%
+- B) 87,5%
+- C) 28%
+- D) 14,29%
+
+**Respuesta: B.** 28/32 se simplifica a 7/8 = 87,5%.
+
+## 3641d0c70b · fácil · que_porcentaje
+*Test 067 (2027-01-02), ejercicio 7*
+
+¿Qué porcentaje de 75 es 45?
+
+- A) 40%
+- B) 60%
+- C) 66⅔%
+- D) 45%
+
+**Respuesta: B.** 45/75 se simplifica a 3/5 = 60%.
+
+## 75c515a3dd · media · variacion
+*Test 067 (2027-01-02), ejercicio 8*
+
+Un valor pasa de 144 a 126. ¿En qué porcentaje disminuye?
+
+- A) 14,29%
+- B) 12,5%
+- C) 6,25%
+- D) 25%
+
+**Respuesta: B.** Diferencia 18 sobre el valor de partida (144): 1/8 = 12,5%. Siempre se divide entre el valor inicial.
+
+## 2d438335eb · media · descuentos
+*Test 067 (2027-01-02), ejercicio 9*
+
+Una chaqueta de 200 € tiene un 20% de descuento y, sobre el nuevo precio, otro 10%. ¿Cuánto cuesta?
+
+- A) 160 €
+- B) 148 €
+- C) 140 €
+- D) 144 €
+
+**Respuesta: D.** No se suman (30%): se multiplican 80% × 90% = 72% del precio ⇒ 144 €.
+
+## 8b6079f64b · media · variacion
+*Test 067 (2027-01-02), ejercicio 10*
+
+Un valor pasa de 72 a 18. ¿En qué porcentaje disminuye?
+
+- A) 150%
+- B) 37,5%
+- C) 300%
+- D) 75%
+
+**Respuesta: D.** Diferencia 54 sobre el valor de partida (72): 3/4 = 75%. Siempre se divide entre el valor inicial.
+
+## 868e1dcf09 · media · iva
+*Test 067 (2027-01-02), ejercicio 11*
+
+Un producto cuesta 99 € con un IVA del 10%. ¿Cuánto costaba sin IVA?
+
+- A) 90 €
+- B) 89 €
+- C) 88 €
+- D) 100 €
+
+**Respuesta: A.** El precio con IVA es el 110% del original: 99 ÷ 1,1 = 90. Restar el 10% al precio final es el error típico.
+
+## ca66185bd9 · media · porcentaje_inverso
+*Test 067 (2027-01-02), ejercicio 12*
+
+El 60% de un número es 63. ¿Cuál es el número?
+
+- A) 42
+- B) 252
+- C) 105
+- D) 126
+
+**Respuesta: C.** 60% = 3/5: 63 son 3 partes de 5. Una parte = 21; el total = 105.
+
+## f947db5148 · media · iva
+*Test 067 (2027-01-02), ejercicio 13*
+
+Un producto cuesta 150 € con un IVA del 25%. ¿Cuánto costaba sin IVA?
+
+- A) 112 €
+- B) 111 €
+- C) 120 €
+- D) 130 €
+
+**Respuesta: C.** El precio con IVA es el 125% del original: 150 ÷ 1,25 = 120. Restar el 25% al precio final es el error típico.
+
+## 9e347c2ada · difícil · porcentaje_de_porcentaje
+*Test 067 (2027-01-02), ejercicio 15*
+
+En una clase de 160 alumnos, el 10% son chicas y de ellas el 25% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 56
+- B) 4
+- C) 16
+- D) 6
+
+**Respuesta: B.** 1/10 de 160 = 16; 1/4 de eso = 4. Se multiplican las fracciones, no se suman.
+
+## 8ffc8ee440 · difícil · porcentaje_de_porcentaje
+*Test 067 (2027-01-02), ejercicio 16*
+
+En una clase de 120 alumnos, el 25% son chicas y de ellas el 10% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 42
+- B) 30
+- C) 3
+- D) 13
+
+**Respuesta: C.** 1/4 de 120 = 30; 1/10 de eso = 3. Se multiplican las fracciones, no se suman.
+
+## eb01e65fa9 · difícil · porcentaje_de_porcentaje
+*Test 067 (2027-01-02), ejercicio 17*
+
+En una clase de 200 alumnos, el 75% son chicas y de ellas el 50% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 250
+- B) 150
+- C) 70
+- D) 75
+
+**Respuesta: D.** 3/4 de 200 = 150; 1/2 de eso = 75. Se multiplican las fracciones, no se suman.
+
+## 3c36490ba1 · difícil · porcentaje_de_porcentaje
+*Test 067 (2027-01-02), ejercicio 18*
+
+En una clase de 80 alumnos, el 75% son chicas y de ellas el 25% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 60
+- B) 80
+- C) 15
+- D) 16
+
+**Respuesta: C.** 3/4 de 80 = 60; 1/4 de eso = 15. Se multiplican las fracciones, no se suman.
+
+## fd4e2492b6 · difícil · porcentaje_de_porcentaje
+*Test 067 (2027-01-02), ejercicio 19*
+
+En una clase de 40 alumnos, el 10% son chicas y de ellas el 25% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 1
+- B) 4
+- C) 14
+- D) 6
+
+**Respuesta: A.** 1/10 de 40 = 4; 1/4 de eso = 1. Se multiplican las fracciones, no se suman.
+
+## c19b8786cf · difícil · porcentaje_de_porcentaje
+*Test 067 (2027-01-02), ejercicio 20*
+
+En una clase de 80 alumnos, el 20% son chicas y de ellas el 75% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 13
+- B) 76
+- C) 12
+- D) 16
+
+**Respuesta: C.** 1/5 de 80 = 16; 3/4 de eso = 12. Se multiplican las fracciones, no se suman.
+
+## e92e32e66c · difícil · porcentaje_de_porcentaje
+*Test 067 (2027-01-02), ejercicio 21*
+
+En una clase de 120 alumnos, el 75% son chicas y de ellas el 40% lleva gafas. ¿Cuántas chicas llevan gafas?
+
+- A) 138
+- B) 90
+- C) 39
+- D) 36
+
+**Respuesta: D.** 3/4 de 120 = 90; 2/5 de eso = 36. Se multiplican las fracciones, no se suman.
